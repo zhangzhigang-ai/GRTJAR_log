@@ -1,0 +1,738 @@
+{
+ "date": "2026-11-27",
+ "window": {
+  "start": "2026-11-27 09:23",
+  "end": "2026-11-28 11:23"
+ },
+ "counts": {
+  "raw": 598,
+  "in_window": 175,
+  "after_dedupe": 175,
+  "selected": 35
+ },
+ "source_stats": {
+  "Semiconductor Engineering": 10,
+  "Semiconductor Digest": 100,
+  "EE Times": 10,
+  "Mining.com": 36,
+  "International Mining": 12,
+  "Coal Age": 10,
+  "Utility Dive": 10,
+  "POWER Magazine": 10,
+  "Renewable Energy World": 10,
+  "Electrek": 150,
+  "InsideEVs": 20,
+  "Automotive World": 20,
+  "CNBC": 30,
+  "MarketWatch Top Stories": 10,
+  "WSJ Markets": 20,
+  "Hellenic Shipping News": 20,
+  "新浪财经 7×24": 60,
+  "华尔街见闻快讯": 60
+ },
+ "by_industry": {
+  "semiconductor": [
+   {
+    "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
+    "url": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
+    "published": "2026-11-27 22:22",
+    "summary": "The proposed MATCH Act exposes a strategic vulnerability extending beyond ASML to the technologies that determine manufacturing productivity and yield. The post Beyond Lithography: The Battle for Semiconductor Manufacturing Yield appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "Penguin Revives Retired DDR4 for AI Servers",
+    "url": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
+    "published": "2026-11-28 03:17",
+    "summary": "Hyperscalers are already reclaiming older DRAM, but enterprises have been slower to reuse DDR4 to meet their memory expansion demands. The post Penguin Revives Retired DDR4 for AI Servers appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "Huawei’s Next Big AI Move: HBM Workaround",
+    "url": "https://www.eetimes.com/huawei-next-big-ai-move-hbm-workaround/",
+    "published": "2026-11-27 16:56",
+    "summary": "The Shenzhen-based tech firm will provide details about its custom HBM design at ISSCC 2027 in San Francisco early next year. The post Huawei’s Next Big AI Move: HBM Workaround appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+    "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+    "published": "2026-11-27 22:48",
+    "summary": "Elon Musk says Tesla’s cars don’t need the next-generation AI5 chip, so it’s going to Optimus first. A new report from Taiwan’s chip supply chain gives a more practical reason: Tesla won’t have enough AI5 chips for its cars until 2028. According to Commercial Times, Tesla’s chip design partner Globa",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "semiconductor",
+     "power",
+     "auto"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+    "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "published": "2026-11-28 07:30",
+    "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
+    "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
+    "published": "2026-11-28 04:16",
+    "summary": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "GTA: Grand Three Assumptions",
+    "url": "https://www.eetimes.com/gta-grand-three-assumptions/",
+    "published": "2026-11-28 10:00",
+    "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.2
+   },
+   {
+    "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+    "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+    "published": "2026-11-27 18:13",
+    "summary": "Chinese stocks rebounded sharply after a rare intraday state media readout cheered investors as top policymakers pledged market liquidity support.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 1,
+    "score": 6.7
+   }
+  ],
+  "mining": [
+   {
+    "title": "Trafigura poaches Codelco commercial executive in fresh shakeup",
+    "url": "https://www.mining.com/trafigura-poaches-codelco-commercial-executive-in-fresh-shakeup/",
+    "published": "2026-11-27 18:05",
+    "summary": "Chile’s state-owned copper giant has reshuffled its leadership as volatile metal markets and mounting operational woes bite.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 12.3
+   },
+   {
+    "title": "China’s Sunward signs surface drill deal with Thiess; showcases mining offering at bauma CHINA",
+    "url": "https://im-mining.com/2026/11/27/chinas-sunward-signs-surface-drill-deal-with-thiess-showcases-mining-offering-at-bauma-china/",
+    "published": "2026-11-28 03:23",
+    "summary": "At bauma CHINA 2026, Sunward Intelligent Equipment’s Smart Mine solution was unveiled. During the same week, Hunan Shanhe Mining and Rock Equipment, a wholly-owned subsidiary of Sunward Intelligent, simultaneously held its 2026 Customer Festival in Shanghai, inviting more than 200 customers at home ",
+    "source": "International Mining",
+    "region": "UK",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "EACON announces significant ORCASTRA upgrades plus new mining AI agent",
+    "url": "https://im-mining.com/2026/11/27/eacon-announces-significant-orcastra-upgrades-plus-new-mining-ai-agent/",
+    "published": "2026-11-27 14:00",
+    "summary": "Autonomous mining has reached an important stage in its development. The industry has established the ability to operate autonomous mining trucks at scale; the next challenge is to make the technology easier to deploy, more adaptable to different site conditions and increasingly cost-effective over ",
+    "source": "International Mining",
+    "region": "UK",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Zoomlion shows off SIXTY electrified, AI equipment assets at bauma 2026",
+    "url": "https://electrek.co/2026/11/27/zoomlion-shows-off-sixty-electrified-ai-equipment-assets-at-bauma-2026/",
+    "published": "2026-11-28 04:13",
+    "summary": "Wit more than sixty (60!) new-energy models spanning everything from driverless excavators to cabless loaders and hybrid-electric mining trucks, the next generation of Zoomlion machinery is wowing everyone at bauma 2026. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "power",
+     "auto"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Barrick gives mine managers more say on targets",
+    "url": "https://www.mining.com/barrick-gives-mine-managers-more-say-on-targets/",
+    "published": "2026-11-28 04:38",
+    "summary": "Barrick has given mine managers more responsibility in setting and meeting production targets after years of missed forecasts eroded investor confidence.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 9.9
+   },
+   {
+    "title": "Entrée, Mongolia target March 31 for Oyu Tolgoi deal",
+    "url": "https://www.mining.com/entree-mongolia-target-march-31-for-oyu-tolgoi-deal/",
+    "published": "2026-11-28 04:50",
+    "summary": "At issue is whether the state takes a stake of up to 34% in Entrée LLC, the subsidiary that holds the Shivee Tolgoi and Javkhlant mining licences.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Copper price jumps most since January as short sellers retreat",
+    "url": "https://www.mining.com/copper-price-jumps-most-since-january-as-short-sellers-retreat/",
+    "published": "2026-11-28 01:48",
+    "summary": "Traders who had bet on further declines were forced to buy back copper as the rebound in US shares lifted sentiment.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Rio Tinto ships first Simandou iron ore cargo to Europe",
+    "url": "https://www.mining.com/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/",
+    "published": "2026-11-27 19:03",
+    "summary": "A ship with 79,081 tonnes of iron ore fines left Simandou and will arrive in Dunkirk, France, in early December.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 9.6
+   }
+  ],
+  "power": [
+   {
+    "title": "Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry",
+    "url": "https://www.powermag.com/babcock-wilcox-brillit-named-2026-best-places-to-work-in-the-power-industry/",
+    "published": "2026-11-28 01:50",
+    "summary": "There is a stark difference between the histories of the two companies named 2026 Best Places to Work in the Power Industry. Babcock & Wilcox (B&W) was founded in 1867 by two friends who designed the The post Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry appeared fir",
+    "source": "POWER Magazine",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 6.0
+   },
+   {
+    "title": "Italy Taking Steps to Revive Use of Nuclear Power",
+    "url": "https://www.powermag.com/italy-taking-steps-to-revive-use-of-nuclear-power/",
+    "published": "2026-11-27 22:13",
+    "summary": "Lawmakers in Italy are paving the way to again have nuclear power as part of the country's energy mix. The post Italy Taking Steps to Revive Use of Nuclear Power appeared first on POWER Magazine.",
+    "source": "POWER Magazine",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 6.0
+   },
+   {
+    "title": "俄总统特别代表德米特里耶夫：德国和英国的能源系统实际上已被摧毁。 德国放弃了核能发电，从而实际上扼杀了其发展人工智能的潜力。 在英国，人均发电量比1970年还少。",
+    "url": "https://wallstreetcn.com/livenews/3207265",
+    "published": "2026-11-28 04:29",
+    "summary": "俄总统特别代表德米特里耶夫：德国和英国的能源系统实际上已被摧毁。 德国放弃了核能发电，从而实际上扼杀了其发展人工智能的潜力。 在英国，人均发电量比1970年还少。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "power",
+     "general"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 5.2
+   }
+  ],
+  "auto": [
+   {
+    "title": "Elli launches EnBW Boost fast-charging tariff for all EVs",
+    "url": "https://www.automotiveworld.com/news/elli-launches-enbw-boost-fast-charging-tariff-for-all-evs/",
+    "published": "2026-11-27 13:55",
+    "summary": "EnBW Boost shows Elli trying to become the default charging app for German drivers, whatever brand of electric car they drive The post Elli launches EnBW Boost fast-charging tariff for all EVs appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto",
+     "macro"
+    ],
+    "primary": "auto",
+    "impact_hits": 1,
+    "score": 13.5
+   },
+   {
+    "title": "Asian vehicle imports drive Suardiaz expansion in Gijón",
+    "url": "https://www.automotiveworld.com/news/asian-vehicle-imports-drive-suardiaz-expansion-in-gijon/",
+    "published": "2026-11-27 13:45",
+    "summary": "With eight terminals now in its network, Suardiaz is building an integrated alternative for automakers moving cars around Europe The post Asian vehicle imports drive Suardiaz expansion in Gijón appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027",
+    "url": "https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/",
+    "published": "2026-11-28 01:18",
+    "summary": "The Toyota Highlander 9X will go on sale in early 2027 as the brand’s first extended-range electric vehicle with advanced new tech from Huawei and CATL. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Stellantis cuts Mopar part prices for discontinued models",
+    "url": "https://www.automotiveworld.com/news/stellantis-cuts-mopar-part-prices-for-discontinued-models/",
+    "published": "2026-11-27 13:25",
+    "summary": "Insurers weighing repair costs against vehicle value are pushing Stellantis to price its parts according to the age of the car The post Stellantis cuts Mopar part prices for discontinued models appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 1,
+    "score": 9.9
+   },
+   {
+    "title": "Renault Group opens Boulogne-Billancourt headquarters",
+    "url": "https://www.automotiveworld.com/news/renault-group-opens-boulogne-billancourt-headquarters/",
+    "published": "2026-11-27 14:15",
+    "summary": "Renault Group’s new headquarters puts its French identity on display, as the only global automaker it says is still based in France The post Renault Group opens Boulogne-Billancourt headquarters appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
+    "url": "https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend/",
+    "published": "2026-11-28 08:20",
+    "summary": "IONNA has a great deal for Thanksgiving EV road-trippers: Charging across its entire fast-charging network is half off until thep=[]””” end of Sunday, November 29. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Prevost unveils Electric coach bus: 600 hp, 540 kWh, 250-mile range",
+    "url": "https://electrek.co/2026/11/27/prevost-h3-45-electric-coach-540-kwh-mcs/",
+    "published": "2026-11-28 01:23",
+    "summary": "Prevost, the Quebec coach builder owned by Volvo Group, has unveiled the H3-45 Electric, its first battery-electric motorcoach. It gets a 540 kWh Volvo battery, 450 kW (600 hp) from two electric motors, and both CCS1 and MCS charging as standard. The H3-45 is Prevost’s flagship and one of the most c",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more",
+    "url": "https://electrek.co/2026/11/27/wheel-e-podcast-juiced-scrambler-mini-also-pauses-e-bikes-more/",
+    "published": "2026-11-27 21:56",
+    "summary": "This week on Electrek’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes new e-bikes from Juiced and Amflow, ALSO pauses deliveries of its TM-B e-bikes amid issues, Congress passed an e-bik",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.8
+   }
+  ],
+  "macro": [
+   {
+    "title": "标普：下调法国评级的展望至负面",
+    "url": "https://wallstreetcn.com/livenews/3207273",
+    "published": "2026-11-28 05:14",
+    "summary": "标普：确认法国A+/A-评级，前景展望由稳定下调至负面——原因是预算整顿风险。 反映出在经济增长前景低迷的背景下政府债务不断上升。 认为2027年总统选举后政治碎片化持续存在的高风险较大，将继续制约政策有效性。 预计法国赤字仍将承压。 在连续两年经济表现疲软之后，法国2027年实际GDP增长可能仍将低迷。 法国政府债务将在整个预测期内持续增加，到2029年利息支出将逐步上升。 法国持续的政治两极分化可能继续制约减赤措施和促增长改革的实施。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 2,
+    "score": 8.2
+   },
+   {
+    "title": "加拿大将向受关税重创的软木行业追加数十亿援助",
+    "url": "https://wallstreetcn.com/livenews/3207261",
+    "published": "2026-11-28 04:15",
+    "summary": "加拿大公布了一项援助其软木生产商的计划，该行业是受美国总统唐纳德·特朗普关税政策重创的多个行业之一。 加拿大联邦能源与自然资源部长蒂姆·霍奇森（Tim Hodgson）近日表示，虽然省级政府对资源行业负有主要责任，但“鉴于挑战的规模，我们认为采取协调一致的方法将对全国林业有所帮助”。该计划和资金规模构成了“联邦政府对林业有史以来最大的承诺”。他于周五在不列颠哥伦比亚省鲍威尔里弗（Powell River）宣布了这项国家林业战略的详情。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 2,
+    "score": 8.2
+   },
+   {
+    "title": "欧洲央行副行长：下月利率决议或符合市场加息预期",
+    "url": "https://wallstreetcn.com/livenews/3207262",
+    "published": "2026-11-28 04:22",
+    "summary": "欧洲央行副行长Vujcic表示，欧洲央行下一次利率决议很可能与市场预期一致，即再次加息。当被问及下个月的货币政策会议时，Vujcic与欧洲央行管委Kocher对奥地利信使报Kurier表态称：“按照目前的情况来看，我认为市场预期很可能会成为现实，前提是在此期间不发生任何意外情况。” 这番表态暗示，只要未来数周没有出现重大经济或金融市场冲击，欧洲央行下月加息的可能性较大，与当前市场定价基本一致。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "加拿大首份林业战略将美国关税列为关键挑战",
+    "url": "https://wallstreetcn.com/livenews/3207309",
+    "published": "2026-11-28 10:41",
+    "summary": "加拿大能源与自然资源部长蒂姆·霍奇森11月27日宣布，该国发布首份联邦林业战略。该战略将美国关税列为关键挑战。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 6.7
+   }
+  ],
+  "general": [
+   {
+    "title": "内蒙古百亿元基金投向106个项目，带动项目总投资3792.25亿元",
+    "url": "https://wallstreetcn.com/livenews/3207313",
+    "published": "2026-11-28 11:20",
+    "summary": "今年，内蒙古自治区发展和改革委员会会同3家政策性银行内蒙古分行组成联合工作组，加强谋划储备新型政策性金融工具项目。2026年内蒙古共获得投放基金197.22亿元，比2025年增长131%。今年，内蒙古依托联审联批工作机制全面推动重大项目前期推进工作。截至目前，基金共投向内蒙古106个项目，带动项目总投资3792.25亿元，撬动作用明显。（内蒙古日报）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "上汽集团MG事业部：2027年1月1日起在中国大陆停产纯燃油车型",
+    "url": "https://wallstreetcn.com/livenews/3207304",
+    "published": "2026-11-28 09:48",
+    "summary": "上汽集团MG品牌发布声明称，自2027年1月1日起，面向中国大陆市场停产在售版本纯燃油车型，同步加快新能源产品布局与服务体系建设。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "秘鲁一架军用直升机坠毁 致8人死亡",
+    "url": "https://wallstreetcn.com/livenews/3207300",
+    "published": "2026-11-28 09:14",
+    "summary": "据秘鲁方面消息，当地时间11月27日，秘鲁中部地区一架秘鲁空军MI-17型军用直升机发生坠毁事故，造成8名军人死亡、1人幸存。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "每人每月补助5000元，澳门居民珠海养老服务落地",
+    "url": "https://wallstreetcn.com/livenews/3207293",
+    "published": "2026-11-28 08:46",
+    "summary": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老。澳门社会工作局本月推出《澳门长者跨境养老服务计划》，首阶段选定珠海金湾颐养园作为试点院舍，该院同步获批成为全国首家澳门官方跨境养老合作机构，为澳门人开辟跨境养老新路径。11月起，澳门社会工作局面向符合资格的澳门居民开辟澳门以外养老新渠道。参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保。符合资格的居民经澳门社工局评估通过并正式入住后，每人每月可获澳门社工局发放的5000元人民币院费补助，补助基本覆盖双人房独立床位、膳食、健康监测、用药管理、紧急呼援和24小时护理等配套和服务。（央视新闻）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   }
+  ]
+ },
+ "industries": {
+  "semiconductor": "半导体/芯片",
+  "mining": "矿业/金属",
+  "power": "电力/火电/煤炭",
+  "auto": "汽车/新能源车",
+  "macro": "全球宏观/市场",
+  "general": "综合财经"
+ }
+}

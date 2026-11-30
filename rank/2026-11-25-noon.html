@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午间两档 TOP5 · 2026-11-25</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23151a20'/%3E%3Cpath d='M8 22V14M8 12v-2M8 22v2M16 24V18M16 16v-3M16 24v1M24 20V9M24 7v-1M24 20v3' stroke='%23b5342a' stroke-width='2'/%3E%3Crect x='6' y='12' width='4' height='10' fill='none' stroke='%23b5342a' stroke-width='1.4'/%3E%3Crect x='14' y='16' width='4' height='8' fill='none' stroke='%23b5342a' stroke-width='1.4'/%3E%3Crect x='22' y='7' width='4' height='13' fill='none' stroke='%23b5342a' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root{
+  --paper:#f2f3f4; --card:#fbfbfa; --ink:#161b22; --ink-2:#4a525c; --ink-3:#8a919b;
+  --line:#d8dbdf; --line-2:#e7e9ec;
+  --up:#b5342a; --down:#1f6f5c; --watch:#8a6d3b;
+  --serif:"Noto Serif SC","Songti SC",Georgia,serif;
+  --sans:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:15px;line-height:1.62;font-feature-settings:"tnum" 1,"lnum" 1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px 72px}
+
+/* ==== 报头 ==== */
+.mast{padding:34px 0 18px;border-bottom:2px solid var(--ink)}
+.kicker{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;letter-spacing:.14em;color:var(--ink-3)}
+.mast h1{font-family:var(--serif);font-size:clamp(30px,5.4vw,52px);line-height:1.14;
+  margin:14px 0 10px;font-weight:900;letter-spacing:-.01em}
+.mast h1 span{color:var(--up)}
+.lede{color:var(--ink-2);font-size:14.5px;max-width:62ch}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:22px;
+  border:1px solid var(--line);background:var(--card)}
+.stat{padding:12px 14px 13px;border-right:1px solid var(--line-2)}
+.stat:last-child{border-right:0}
+.stat small{display:block;font-size:11.5px;color:var(--ink-3);letter-spacing:.04em}
+.stat b{font-family:var(--serif);font-size:22px;font-weight:700;display:block;margin-top:2px}
+
+/* ==== 模型条 ==== */
+.model{margin-top:26px;padding:16px 18px;background:var(--card);border:1px solid var(--line);
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px}
+.model code{font-family:"SF Mono",ui-monospace,Menlo,monospace;font-size:13px;
+  display:block;color:var(--ink);background:#eef0f2;padding:9px 11px;border-left:3px solid var(--up)}
+.model p{margin:8px 0 0;font-size:12.5px;color:var(--ink-2)}
+.model .cav{font-size:12.5px;color:var(--ink-2);border-left:1px solid var(--line);
+  padding-left:20px}
+
+/* ==== 章节 ==== */
+.sec{margin-top:44px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:18px;
+  padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.sec-h h2{font-family:var(--serif);font-size:clamp(21px,3vw,28px);margin:0;font-weight:700}
+.sub{margin:4px 0 0;font-size:12.5px;color:var(--ink-3)}
+.note{margin:12px 0 0;font-size:12.5px;color:var(--watch);background:#f6f2e8;
+  border-left:3px solid var(--watch);padding:8px 12px}
+
+/* ==== 表格 ==== */
+.tw{margin-top:16px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tbl{width:100%;border-collapse:collapse;table-layout:fixed;min-width:640px;background:var(--card)}
+.tbl th{font-size:11px;font-weight:500;color:var(--ink-3);text-align:right;
+  padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl td{padding:10px 8px;border-bottom:1px solid var(--line-2);vertical-align:middle}
+.tbl tr.watch td{background:#f7f4ec}
+.c-rank{width:4%} .c-mkt{width:5%} .c-cap{width:9%} .c-lk{width:15%;text-align:right}
+.c-name{width:22%;text-align:left} .c-evt{width:11%;text-align:left}
+.c-chg{width:8%;text-align:right}
+td.c-chg{text-align:right;font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hz{display:inline-flex;flex-direction:column;align-items:flex-end;line-height:1.25}
+.hz b{font-size:13px;font-weight:600} .hz em{font-style:normal;font-size:12px}
+.tbl td.c-rank{text-align:center;font-family:var(--serif);font-size:17px;color:var(--ink-3)}
+.tbl th.c-name,.tbl th.c-evt,.tbl th.c-mkt{text-align:left}
+.tbl th.c-rank{text-align:center}
+td.c-name strong{display:block;font-size:15px;font-weight:700;line-height:1.3}
+td.c-name em{font-style:normal;font-size:11.5px;color:var(--ink-3);letter-spacing:.03em}
+td.c-evt{font-size:12px;color:var(--ink-2);line-height:1.45}
+td.c-num,.tbl td.c-cap,.tbl td.c-lk,.tbl td.c-ev{text-align:right;font-size:13.5px;white-space:nowrap}
+.mk{display:inline-block;font-size:10.5px;padding:1px 5px;border:1px solid var(--line);
+  color:var(--ink-3);letter-spacing:.02em}
+.up{color:var(--up)} .down{color:var(--down)}
+td.ev{font-weight:700;font-size:15px;font-family:var(--serif)}
+.wtag{display:inline-block;margin-left:5px;font-size:10px;font-weight:400;color:var(--watch);
+  border:1px solid #d9cba8;padding:0 4px;vertical-align:1px}
+.lk b{font-family:var(--serif);font-size:15px;font-weight:700}
+.lk em{font-style:normal;font-size:11.5px;color:var(--ink-3);margin-left:5px}
+
+/* ==== 个股 ==== */
+.mlist{display:none;margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.mlist li{padding:11px 0 12px;border-bottom:1px solid var(--line-2)}
+.mlist li.watch{background:#f7f4ec;padding-left:8px;margin-left:-8px}
+.m-l1{display:flex;align-items:baseline;gap:8px}
+.m-l1 b{font-family:var(--serif);font-size:15px;color:var(--ink-3);font-weight:500;min-width:14px}
+.m-l1 .nm{font-size:16px;font-weight:700}
+.m-l1 code{font-size:11px;color:var(--ink-3);font-style:normal}
+.m-l2{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-top:3px}
+.m-lk{font-family:var(--serif);font-size:16px;font-weight:700}
+.m-lk em{font-style:normal;font-size:11px;color:var(--ink-3);margin-left:4px;font-family:var(--sans);font-weight:400}
+.m-ev{font-family:var(--serif);font-size:15px;font-weight:700}
+.m-cap{font-size:11.5px;color:var(--ink-3);margin-left:auto}
+.m-l3{font-size:11.5px;color:var(--ink-2);margin-top:2px}
+.stks{margin-top:6px}
+.stk{display:grid;grid-template-columns:196px minmax(0,1fr);gap:26px;
+  padding:22px 0;border-bottom:1px solid var(--line-2)}
+.stk.cliff{background:linear-gradient(90deg,#f7f4ec 0,#f7f4ec 210px,transparent 210px)}
+.stk-id{min-width:0}
+.sid-top{display:flex;align-items:center;gap:7px}
+.badge{font-size:10.5px;letter-spacing:.1em;color:var(--paper);background:var(--ink);padding:1px 5px}
+.stk-id h3{font-family:var(--serif);font-size:20px;margin:7px 0 0;font-weight:700;line-height:1.25;
+  word-break:break-word}
+.code{margin:2px 0 10px;font-size:11.5px;color:var(--ink-3);letter-spacing:.03em}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0;font-size:12px}
+.kv dt{color:var(--ink-3);white-space:nowrap}
+.kv dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.stk-lk{margin-top:12px;padding-top:9px;border-top:1px solid var(--line);display:flex;
+  align-items:baseline;justify-content:space-between}
+.stk-lk small{font-size:11px;color:var(--ink-3)}
+.stk-lk span{font-family:var(--serif);font-size:19px;font-weight:700}
+.stk-lk em{font-style:normal;font-size:11.5px;color:var(--ink-3);margin-left:5px;
+  font-family:var(--sans);font-weight:400}
+.stk-ev{margin-top:8px;display:flex;align-items:baseline;justify-content:space-between}
+.stk-ev small{font-size:11px;color:var(--ink-3)}
+.stk-ev span{font-family:var(--serif);font-size:19px;font-weight:700}
+.stk-body{min-width:0;display:grid;gap:14px}
+.blk h4{margin:0 0 5px;font-size:10.5px;letter-spacing:.12em;color:var(--ink-3);font-weight:500}
+.blk ul{margin:0;padding:0;list-style:none}
+.blk li{font-size:13px;line-height:1.6;color:var(--ink);padding-left:12px;position:relative;margin-bottom:3px}
+.blk li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:1px;background:var(--ink-3)}
+.rs li{color:var(--ink)}
+.iv li{color:var(--watch)}
+.iv li::before{background:var(--watch)}
+.sc li a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);
+  word-break:break-word}
+.sc li a:hover{border-bottom-color:var(--up);color:var(--up)}
+.sc li .sm{display:block;font-size:11px;color:var(--ink-3);margin-top:1px}
+
+/* ==== 尾注 ==== */
+.foot{margin-top:46px;border-top:1px solid var(--ink);padding-top:18px;
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px}
+.foot h4{font-family:var(--serif);font-size:16px;margin:0 0 8px}
+.foot p{margin:0 0 8px;font-size:12.5px;color:var(--ink-2)}
+.foot .disc{font-size:12px;color:var(--ink-3);border-left:1px solid var(--line);padding-left:20px}
+.rule{font-size:12.5px;color:var(--ink-2);margin:0 0 6px;padding-left:14px;position:relative}
+.rule::before{content:"—";position:absolute;left:0;color:var(--ink-3)}
+
+@media (max-width:760px){
+  .wrap{padding:0 14px 48px}
+  .tw{display:none}
+  .mlist{display:block}
+  .mast h1{font-size:30px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{border-bottom:1px solid var(--line-2)}
+  .stat:nth-child(2n){border-right:0}
+  .model{grid-template-columns:1fr;gap:12px}
+  .model .cav{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}
+  .stk{grid-template-columns:1fr;gap:14px}
+  .stk.cliff{background:#f7f4ec}
+  .stk-id{display:grid;grid-template-columns:1fr auto;align-items:start;gap:12px}
+  .stk-id h3{grid-column:1}
+  .code{grid-column:1}
+  .kv{grid-column:1/-1}
+  .stk-lk{grid-column:2;grid-row:1;margin:0;padding:0;border:0;display:block;text-align:right}
+  .stk-lk small{display:block}
+  .stk-ev{grid-column:2;grid-row:2;margin:0;padding:0;border:0;display:block;text-align:right}
+  .kv{grid-template-columns:auto 1fr auto 1fr auto 1fr;gap:2px 8px;font-size:11.5px}
+  .foot{grid-template-columns:1fr}
+  .foot .disc{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:12px}
+}
+@media print{
+  body{background:#fff} .tw{overflow:visible} .stk{break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <div class="kicker">
+    <span>盘前事件雷达 · 两档分层</span>
+    <span>2026-11-25 周三 · 午间版</span>
+  </div>
+  <h1>未来 3 个交易日最可能怎么走 · <span>6 只</span>　+ 常驻 1 只</h1>
+  <p class="lede">每只只给两个数：3 个交易日内最可能的方向（涨或跌、累计幅度、撑住这个方向的可能性）与期望值 EV。方向取概率高的那一支，不是幅度大的那一支。</p>
+  <div class="stats">
+    <div class="stat"><small>候选池 / 可评分</small><b>95 / 17</b></div>
+    <div class="stat"><small>全池正期望</small><b>16 只</b></div>
+    <div class="stat"><small>上证近 5 日</small><b class="up">+1.39%</b></div>
+    <div class="stat"><small>口径</small><b>3 个交易日（T+1~T+3）</b></div>
+  </div>
+</header>
+
+<div class="model">
+  <div>
+    <code>EV = P × 涨时幅度 − (1−P) × 跌时幅度</code>
+    <p>报价里的「涨时幅度 / 跌时幅度」是条件幅度：只描述那一种情形下的涨跌幅，不等于它接下来会涨这么多。真正用来排序的是 EV。方向取概率更高的那一支——所以一只股票完全可能「最可能跌」，同时 EV 也为负；也完全可能「最可能跌」但 EV 为正（跌得少、涨得多），那种才是值得赌的。</p>
+  </div>
+  <div class="cav">
+    <p><b>概率是什么</b>：P_up 为 3 个交易日（T+1~T+3）内上涨的模型先验：0.5×该股近60日上涨天数占比 + 0.25，再按事件强度/事件持续性/行业新闻/均线位置/三日累计涨幅/冲高回落/量能/大盘状态调整，区间截断在 35%–80%。非历史回测频率。E_up 基准 0.75×ATR20×√3、E_down 0.80×ATR20×√3，中性标的理论 EV 为负，只有真实优势才算正期望。</p>
+    <p><b>怎么读</b>：EV 是排序工具，不是收益承诺。单日期望值 +0.5%~+2% 属正常；出现两位数说明参数出了问题。</p>
+  </div>
+</div>
+
+<section class="sec" id="top-large">
+<header class="sec-h"><div><h2>大盘档</h2><p class="sub">市值 ≥ 100 亿人民币 · 流动性可承接 · 事件消化较慢</p></div></header>
+<p class="note">该档今日合格标的仅 4 只，余下候选为流程披露（申报稿、进展公告、回购进度、关联交易）或 3 日期望值为负 —— 宁缺毋滥，不以凑数标的补满 5 席。</p>
+<div class="tw"><table class="tbl"><thead><tr>
+<th class="c-rank">#</th><th class="c-name">标的</th><th class="c-mkt">市</th>
+<th class="c-cap c-num">市值(亿)</th>
+<th class="c-lk c-num">1 日<br>涨概率｜EV</th>
+<th class="c-lk c-num">3 日<br>涨概率｜EV</th>
+<th class="c-lk c-num">2 周<br>涨概率｜EV</th><th class="c-chg c-num">上午涨跌</th><th class="c-evt">事件</th>
+</tr></thead><tbody><tr class="">
+<td class="c-rank"><span>1</span></td>
+<td class="c-name"><strong>ST人福</strong><em>600079</em></td>
+<td class="c-mkt"><span class="mk">A</span></td>
+<td class="c-cap c-num">322.9</td>
+<td class="c-lk c-num"><span class="hz"><b>72%</b><em class="up">+0.88%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>69%</b><em class="up">+1.32%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>64%</b><em class="up">+1.81%</em></span></td>
+<td class="c-chg c-num"><span class="down">-0.50%</span></td><td class="c-evt">药品/器械获批</td>
+</tr><tr class="">
+<td class="c-rank"><span>2</span></td>
+<td class="c-name"><strong>丽珠集团</strong><em>000513</em></td>
+<td class="c-mkt"><span class="mk">A</span></td>
+<td class="c-cap c-num">262.0</td>
+<td class="c-lk c-num"><span class="hz"><b>57%</b><em class="up">+0.31%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>56%</b><em class="up">+0.47%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>54%</b><em class="up">+0.63%</em></span></td>
+<td class="c-chg c-num"><span class="up">+1.03%</span></td><td class="c-evt">药品/器械获批</td>
+</tr><tr class="">
+<td class="c-rank"><span>3</span></td>
+<td class="c-name"><strong>神州数码</strong><em>000034</em></td>
+<td class="c-mkt"><span class="mk">A</span></td>
+<td class="c-cap c-num">192.8</td>
+<td class="c-lk c-num"><span class="hz"><b>53%</b><em class="up">+0.25%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>53%</b><em class="up">+0.39%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>52%</b><em class="up">+0.57%</em></span></td>
+<td class="c-chg c-num"><span class="up">+0.53%</span></td><td class="c-evt">重大合同/中标</td>
+</tr><tr class="">
+<td class="c-rank"><span>4</span></td>
+<td class="c-name"><strong>健康元</strong><em>600380</em></td>
+<td class="c-mkt"><span class="mk">A</span></td>
+<td class="c-cap c-num">186.1</td>
+<td class="c-lk c-num"><span class="hz"><b>57%</b><em class="up">+0.23%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>56%</b><em class="up">+0.34%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>55%</b><em class="up">+0.45%</em></span></td>
+<td class="c-chg c-num"><span class="up">+0.69%</span></td><td class="c-evt">分红派息/特别股息、药品/器械获批</td>
+</tr></tbody></table></div>
+<ul class="mlist"><li class="">
+<div class="m-l1"><b>1</b><span class="nm">ST人福</span><code>600079</code></div>
+<div class="m-l2">
+  <span class="m-lk">1日 <b>72%</b><em>+0.88%</em></span>
+  <span class="m-lk">3日 <b>69%</b><em>+1.32%</em></span>
+  <span class="m-lk">2周 <b>64%</b><em>+1.81%</em></span>
+  <span class="m-cap">322.9 亿</span>
+</div>
+<div class="m-l3">药品/器械获批 · 当日 <span class="down">-0.50%</span></div>
+</li><li class="">
+<div class="m-l1"><b>2</b><span class="nm">丽珠集团</span><code>000513</code></div>
+<div class="m-l2">
+  <span class="m-lk">1日 <b>57%</b><em>+0.31%</em></span>
+  <span class="m-lk">3日 <b>56%</b><em>+0.47%</em></span>
+  <span class="m-lk">2周 <b>54%</b><em>+0.63%</em></span>
+  <span class="m-cap">262.0 亿</span>
+</div>
+<div class="m-l3">药品/器械获批 · 当日 <span class="up">+1.03%</span></div>
+</li><li class="">
+<div class="m-l1"><b>3</b><span class="nm">神州数码</span><code>000034</code></div>
+<div class="m-l2">
+  <span class="m-lk">1日 <b>53%</b><em>+0.25%</em></span>
+  <span class="m-lk">3日 <b>53%</b><em>+0.39%</em></span>
+  <span class="m-lk">2周 <b>52%</b><em>+0.57%</em></span>
+  <span class="m-cap">192.8 亿</span>
+</div>
+<div class="m-l3">重大合同/中标 · 当日 <span class="up">+0.53%</span></div>
+</li><li class="">
+<div class="m-l1"><b>4</b><span class="nm">健康元</span><code>600380</code></div>
+<div class="m-l2">
+  <span class="m-lk">1日 <b>57%</b><em>+0.23%</em></span>
+  <span class="m-lk">3日 <b>56%</b><em>+0.34%</em></span>
+  <span class="m-lk">2周 <b>55%</b><em>+0.45%</em></span>
+  <span class="m-cap">186.1 亿</span>
+</div>
+<div class="m-l3">分红派息/特别股息、药品/器械获批 · 当日 <span class="up">+0.69%</span></div>
+</li></ul>
+<div class="stks"><article class="stk ">
+<div class="stk-id">
+  <div class="sid-top"><span class="badge">大-1</span><span class="mk">A股</span></div>
+  <h3>ST人福</h3>
+  <p class="code">600079 · 行业未取得</p>
+  <dl class="kv">
+    <dt>市值</dt><dd>322.9 亿</dd>
+    <dt>现价</dt><dd>19.78</dd>
+    <dt>当日</dt><dd class="down">-0.50%</dd>
+    <dt>成交额</dt><dd>10823 万</dd>
+    <dt>20日振幅</dt><dd>2.1%</dd>
+  </dl>
+  <div class="stk-ev"><small>1 日</small><span class="up">涨 72% · EV +0.88%</span></div>
+  <div class="stk-ev"><small>3 日</small><span class="up">涨 69% · EV +1.32%</span></div>
+  <div class="stk-ev"><small>2 周</small><span class="up">涨 64% · EV +1.81%</span></div>
+</div>
+<div class="stk-body">
+  <div class="blk"><h4>为什么列入</h4><ul class="rs"><li>公告事件：药品/器械获批</li><li>行业印证：当日无同行业强信号，纯公司级事件</li><li>量价：当日涨跌 -0.5%，3 日累计 +1.5%，距20日均线 +0.8%，在均线上方，量能持平，20日振幅均值 2.1%</li><li>续期：事件持续性 0.8/1.0，当日收盘位于振幅 46% 处（日内最高 +0.2%、收 -0.5%，无冲高回落）</li></ul></div>
+  <div class="blk"><h4>什么时候算判断错了</h4><ul class="iv"><li>3 个交易日内若跌破事件日最低价，视作事件失效</li></ul></div>
+  <div class="blk"><h4>信息来源</h4><ul class="sc"><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225685300.PDF" target="_blank" rel="noopener">关于磷酸奥司他韦干混悬剂获得药品注册证书的公告</a><span class="sm">2026-11-25 00:00 · 公告</span></li></ul></div>
+</div>
+</article><article class="stk ">
+<div class="stk-id">
+  <div class="sid-top"><span class="badge">大-2</span><span class="mk">A股</span></div>
+  <h3>丽珠集团</h3>
+  <p class="code">000513 · 行业未取得</p>
+  <dl class="kv">
+    <dt>市值</dt><dd>262.0 亿</dd>
+    <dt>现价</dt><dd>29.51</dd>
+    <dt>当日</dt><dd class="up">+1.03%</dd>
+    <dt>成交额</dt><dd>16625 万</dd>
+    <dt>20日振幅</dt><dd>3.0%</dd>
+  </dl>
+  <div class="stk-ev"><small>1 日</small><span class="up">涨 57% · EV +0.31%</span></div>
+  <div class="stk-ev"><small>3 日</small><span class="up">涨 56% · EV +0.47%</span></div>
+  <div class="stk-ev"><small>2 周</small><span class="up">涨 54% · EV +0.63%</span></div>
+</div>
+<div class="stk-body">
+  <div class="blk"><h4>为什么列入</h4><ul class="rs"><li>公告事件：药品/器械获批</li><li>行业印证：当日无同行业强信号，纯公司级事件</li><li>量价：当日涨跌 1.03%，3 日累计 -0.3%，距20日均线 -0.1%，在均线下方，量能持平，20日振幅均值 3.0%</li><li>续期：事件持续性 0.8/1.0，当日收盘位于振幅 57% 处（日内最高 +2.5%、收 +1.0%，无冲高回落）</li></ul></div>
+  <div class="blk"><h4>什么时候算判断错了</h4><ul class="iv"><li>股价在20日均线下方，属左侧，需等站上均线确认</li></ul></div>
+  <div class="blk"><h4>信息来源</h4><ul class="sc"><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225685879.PDF" target="_blank" rel="noopener">关于获得药物临床试验批准通知书的公告</a><span class="sm">2026-11-25 00:00 · 公告</span></li></ul></div>
+</div>
+</article><article class="stk ">
+<div class="stk-id">
+  <div class="sid-top"><span class="badge">大-3</span><span class="mk">A股</span></div>
+  <h3>神州数码</h3>
+  <p class="code">000034 · 行业未取得</p>
+  <dl class="kv">
+    <dt>市值</dt><dd>192.8 亿</dd>
+    <dt>现价</dt><dd>18.96</dd>
+    <dt>当日</dt><dd class="up">+0.53%</dd>
+    <dt>成交额</dt><dd>24940 万</dd>
+    <dt>20日振幅</dt><dd>4.5%</dd>
+  </dl>
+  <div class="stk-ev"><small>1 日</small><span class="up">涨 53% · EV +0.25%</span></div>
+  <div class="stk-ev"><small>3 日</small><span class="up">涨 53% · EV +0.39%</span></div>
+  <div class="stk-ev"><small>2 周</small><span class="up">涨 52% · EV +0.57%</span></div>
+</div>
+<div class="stk-body">
+  <div class="blk"><h4>为什么列入</h4><ul class="rs"><li>公告事件：重大合同/中标</li><li>行业印证：当日无同行业强信号，纯公司级事件</li><li>量价：当日涨跌 0.53%，3 日累计 +1.0%，距20日均线 -8.1%，在均线下方，量能持平，20日振幅均值 4.5%</li><li>续期：事件持续性 0.9/1.0，当日收盘位于振幅 10% 处（日内最高 +3.2%、收 +0.5%，无冲高回落）</li></ul></div>
+  <div class="blk"><h4>什么时候算判断错了</h4><ul class="iv"><li>股价在20日均线下方，属左侧，需等站上均线确认</li></ul></div>
+  <div class="blk"><h4>信息来源</h4><ul class="sc"><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225686665.PDF" target="_blank" rel="noopener">关于收到中标通知书的公告</a><span class="sm">2026-11-25 00:00 · 公告</span></li></ul></div>
+</div>
+</article><article class="stk ">
+<div class="stk-id">
+  <div class="sid-top"><span class="badge">大-4</span><span class="mk">A股</span></div>
+  <h3>健康元</h3>
+  <p class="code">600380 · 行业未取得</p>
+  <dl class="kv">
+    <dt>市值</dt><dd>186.1 亿</dd>
+    <dt>现价</dt><dd>10.17</dd>
+    <dt>当日</dt><dd class="up">+0.69%</dd>
+    <dt>成交额</dt><dd>5796 万</dd>
+    <dt>20日振幅</dt><dd>2.1%</dd>
+  </dl>
+  <div class="stk-ev"><small>1 日</small><span class="up">涨 57% · EV +0.23%</span></div>
+  <div class="stk-ev"><small>3 日</small><span class="up">涨 56% · EV +0.34%</span></div>
+  <div class="stk-ev"><small>2 周</small><span class="up">涨 55% · EV +0.45%</span></div>
+</div>
+<div class="stk-body">
+  <div class="blk"><h4>为什么列入</h4><ul class="rs"><li>公告事件：分红派息/特别股息、药品/器械获批</li><li>行业印证：当日无同行业强信号，纯公司级事件</li><li>量价：当日涨跌 0.69%，3 日累计 -0.2%，距20日均线 -1.4%，在均线下方，量能持平，20日振幅均值 2.1%</li><li>续期：事件持续性 0.8/1.0，当日收盘位于振幅 36% 处（日内最高 +1.4%、收 +0.7%，无冲高回落）</li></ul></div>
+  <div class="blk"><h4>什么时候算判断错了</h4><ul class="iv"><li>股价在20日均线下方，属左侧，需等站上均线确认</li></ul></div>
+  <div class="blk"><h4>信息来源</h4><ul class="sc"><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225686542.PDF" target="_blank" rel="noopener">健康元药业集团股份有限公司2026年第三季度权益分派实施公告</a><span class="sm">2026-11-25 00:00 · 公告</span></li><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225686539.PDF" target="_blank" rel="noopener">健康元药业集团股份有限公司关于获得药物临床试验批准通知书的公告</a><span class="sm">2026-11-25 00:00 · 公告</span></li></ul></div>
+</div>
+</article></div>
+</section>
+<section class="sec" id="top-small">
+<header class="sec-h"><div><h2>小盘档</h2><p class="sub">市值 10–100 亿人民币 · 弹性大 · 失败幅度同比例放大</p></div></header>
+<p class="note">本档期望值为正的不满 5 只，负期望标的仅作为「观察级」列示——它们不代表模型认为值得买。</p>
+<div class="tw"><table class="tbl"><thead><tr>
+<th class="c-rank">#</th><th class="c-name">标的</th><th class="c-mkt">市</th>
+<th class="c-cap c-num">市值(亿)</th>
+<th class="c-lk c-num">1 日<br>涨概率｜EV</th>
+<th class="c-lk c-num">3 日<br>涨概率｜EV</th>
+<th class="c-lk c-num">2 周<br>涨概率｜EV</th><th class="c-chg c-num">上午涨跌</th><th class="c-evt">事件</th>
+</tr></thead><tbody><tr class="">
+<td class="c-rank"><span>1</span></td>
+<td class="c-name"><strong>建研院</strong><em>603183</em></td>
+<td class="c-mkt"><span class="mk">A</span></td>
+<td class="c-cap c-num">22.5</td>
+<td class="c-lk c-num"><span class="hz"><b>59%</b><em class="up">+0.51%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>58%</b><em class="up">+0.78%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>56%</b><em class="up">+1.07%</em></span></td>
+<td class="c-chg c-num"><span class="up">+0.67%</span></td><td class="c-evt">并购重组/资产注入</td>
+</tr><tr class="watch">
+<td class="c-rank"><span>2</span></td>
+<td class="c-name"><strong>青鸟智控</strong><em>002960</em></td>
+<td class="c-mkt"><span class="mk">A</span></td>
+<td class="c-cap c-num">90.5</td>
+<td class="c-lk c-num"><span class="hz"><b>47%</b><em class="down">-0.28%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>47%</b><em class="down">-0.44%</em><span class="wtag">观察级</span></span></td>
+<td class="c-lk c-num"><span class="hz"><b>48%</b><em class="down">-0.65%</em></span></td>
+<td class="c-chg c-num"><span class="down">-1.26%</span></td><td class="c-evt">回购/股东增持</td>
+</tr></tbody></table></div>
+<ul class="mlist"><li class="">
+<div class="m-l1"><b>1</b><span class="nm">建研院</span><code>603183</code></div>
+<div class="m-l2">
+  <span class="m-lk">1日 <b>59%</b><em>+0.51%</em></span>
+  <span class="m-lk">3日 <b>58%</b><em>+0.78%</em></span>
+  <span class="m-lk">2周 <b>56%</b><em>+1.07%</em></span>
+  <span class="m-cap">22.5 亿</span>
+</div>
+<div class="m-l3">并购重组/资产注入 · 当日 <span class="up">+0.67%</span></div>
+</li><li class="watch">
+<div class="m-l1"><b>2</b><span class="nm">青鸟智控</span><code>002960</code></div>
+<div class="m-l2">
+  <span class="m-lk">1日 <b>47%</b><em>-0.28%</em></span>
+  <span class="m-lk">3日 <b>47%</b><em>-0.44%</em></span>
+  <span class="m-lk">2周 <b>48%</b><em>-0.65%</em><em class="wtag">观察级</em></span>
+  <span class="m-cap">90.5 亿</span>
+</div>
+<div class="m-l3">回购/股东增持 · 当日 <span class="down">-1.26%</span></div>
+</li></ul>
+<div class="stks"><article class="stk ">
+<div class="stk-id">
+  <div class="sid-top"><span class="badge">小-1</span><span class="mk">A股</span></div>
+  <h3>建研院</h3>
+  <p class="code">603183 · 行业未取得</p>
+  <dl class="kv">
+    <dt>市值</dt><dd>22.5 亿</dd>
+    <dt>现价</dt><dd>4.53</dd>
+    <dt>当日</dt><dd class="up">+0.67%</dd>
+    <dt>成交额</dt><dd>2419 万</dd>
+    <dt>20日振幅</dt><dd>3.4%</dd>
+  </dl>
+  <div class="stk-ev"><small>1 日</small><span class="up">涨 59% · EV +0.51%</span></div>
+  <div class="stk-ev"><small>3 日</small><span class="up">涨 58% · EV +0.78%</span></div>
+  <div class="stk-ev"><small>2 周</small><span class="up">涨 56% · EV +1.07%</span></div>
+</div>
+<div class="stk-body">
+  <div class="blk"><h4>为什么列入</h4><ul class="rs"><li>公告事件：并购重组/资产注入</li><li>行业印证：当日无同行业强信号，纯公司级事件</li><li>量价：当日涨跌 0.67%，3 日累计 +0.0%，距20日均线 -1.8%，在均线下方，量能持平，20日振幅均值 3.4%</li><li>续期：事件持续性 1.0/1.0，当日收盘位于振幅 75% 处（日内最高 +1.1%、收 +0.7%，无冲高回落）</li></ul></div>
+  <div class="blk"><h4>什么时候算判断错了</h4><ul class="iv"><li>股价在20日均线下方，属左侧，需等站上均线确认</li></ul></div>
+  <div class="blk"><h4>信息来源</h4><ul class="sc"><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225685726.PDF" target="_blank" rel="noopener">董事会关于江苏瀚启投资有限公司要约收购公司股份事宜致全体股东的报告书</a><span class="sm">2026-11-25 00:00 · 公告</span></li><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225685723.PDF" target="_blank" rel="noopener">关于江苏瀚启投资有限公司要约收购公司股份的第一次提示性公告</a><span class="sm">2026-11-25 00:00 · 公告</span></li></ul></div>
+</div>
+</article><article class="stk cliff">
+<div class="stk-id">
+  <div class="sid-top"><span class="badge">小-2</span><span class="mk">A股</span></div>
+  <h3>青鸟智控</h3>
+  <p class="code">002960 · 行业未取得</p>
+  <dl class="kv">
+    <dt>市值</dt><dd>90.5 亿</dd>
+    <dt>现价</dt><dd>8.59</dd>
+    <dt>当日</dt><dd class="down">-1.26%</dd>
+    <dt>成交额</dt><dd>4333 万</dd>
+    <dt>20日振幅</dt><dd>3.6%</dd>
+  </dl>
+  <div class="stk-ev"><small>1 日</small><span class="down">涨 47% · EV -0.28%</span></div>
+  <div class="stk-ev"><small>3 日</small><span class="down">涨 47% · EV -0.44%</span></div>
+  <div class="stk-ev"><small>2 周</small><span class="down">涨 48% · EV -0.65%</span></div>
+</div>
+<div class="stk-body">
+  <div class="blk"><h4>为什么列入</h4><ul class="rs"><li>公告事件：回购/股东增持</li><li>行业印证：当日无同行业强信号，纯公司级事件</li><li>量价：当日涨跌 -1.26%，3 日累计 +5.3%，距20日均线 -0.8%，在均线下方，量能持平，20日振幅均值 3.6%</li><li>续期：事件持续性 0.5/1.0，当日收盘位于振幅 29% 处（日内最高 -0.1%、收 -1.3%，无冲高回落）</li></ul></div>
+  <div class="blk"><h4>什么时候算判断错了</h4><ul class="iv"><li>股价在20日均线下方，属左侧，需等站上均线确认</li></ul></div>
+  <div class="blk"><h4>信息来源</h4><ul class="sc"><li><a href="http://static.cninfo.com.cn/finalpage/2026-11-25/1225686348.PDF" target="_blank" rel="noopener">关于回购股份比例达到2%暨回购进展公告</a><span class="sm">2026-11-25 00:00 · 公告</span></li></ul></div>
+</div>
+</article></div>
+</section>
+<section class="sec" id="top-watch">
+<header class="sec-h"><div><h2>常驻观察</h2><p class="sub">每日固定跟踪，不参与两档排序 · 无事件时 EV 只反映技术面与波动率</p></div></header>
+<p class="note">这一栏每天固定算一次 1 日 / 3 日 / 2 周的「涨概率｜EV」，用于和两档榜单做同一把尺子的横向参照。它不受「进榜规则」约束：期望值为负时照实显示为负，也不因为 EV 高就自动算作推荐——没有实质公告支撑的标的，EV 只代表技术面与波动率。</p>
+<div class="tw"><table class="tbl"><thead><tr>
+<th class="c-rank">#</th><th class="c-name">标的</th><th class="c-mkt">市</th>
+<th class="c-cap c-num">市值(亿)</th>
+<th class="c-lk c-num">1 日<br>涨概率｜EV</th>
+<th class="c-lk c-num">3 日<br>涨概率｜EV</th>
+<th class="c-lk c-num">2 周<br>涨概率｜EV</th><th class="c-chg c-num">上午涨跌</th><th class="c-evt">事件</th>
+</tr></thead><tbody><tr class="watch">
+<td class="c-rank"><span>1</span></td>
+<td class="c-name"><strong>小米集团-W</strong><em>01810</em></td>
+<td class="c-mkt"><span class="mk">HK</span></td>
+<td class="c-cap c-num">6550.3</td>
+<td class="c-lk c-num"><span class="hz"><b>35%</b><em class="down">-1.16%</em></span></td>
+<td class="c-lk c-num"><span class="hz"><b>37%</b><em class="down">-1.84%</em><span class="wtag">观察级</span></span></td>
+<td class="c-lk c-num"><span class="hz"><b>40%</b><em class="down">-2.61%</em></span></td>
+<td class="c-chg c-num"><span class="up">+4.38%</span></td><td class="c-evt">常驻跟踪 · 无个股事件基准</td>
+</tr></tbody></table></div>
+<ul class="mlist"><li class="watch">
+<div class="m-l1"><b>1</b><span class="nm">小米集团-W</span><code>01810</code></div>
+<div class="m-l2">
+  <span class="m-lk">1日 <b>35%</b><em>-1.16%</em></span>
+  <span class="m-lk">3日 <b>37%</b><em>-1.84%</em></span>
+  <span class="m-lk">2周 <b>40%</b><em>-2.61%</em><em class="wtag">观察级</em></span>
+  <span class="m-cap">6550.3 亿</span>
+</div>
+<div class="m-l3">常驻跟踪 · 无个股事件基准 · 当日 <span class="up">+4.38%</span></div>
+</li></ul>
+<div class="stks"><article class="stk cliff">
+<div class="stk-id">
+  <div class="sid-top"><span class="badge">常-1</span><span class="mk">港股</span></div>
+  <h3>小米集团-W</h3>
+  <p class="code">01810 · 消费电子</p>
+  <dl class="kv">
+    <dt>市值</dt><dd>6550.3 亿</dd>
+    <dt>现价</dt><dd>27.66</dd>
+    <dt>当日</dt><dd class="up">+4.38%</dd>
+    <dt>成交额</dt><dd>407231 万</dd>
+    <dt>20日振幅</dt><dd>4.2%</dd>
+  </dl>
+  <div class="stk-ev"><small>1 日</small><span class="down">涨 35% · EV -1.16%</span></div>
+  <div class="stk-ev"><small>3 日</small><span class="down">涨 37% · EV -1.84%</span></div>
+  <div class="stk-ev"><small>2 周</small><span class="down">涨 40% · EV -2.61%</span></div>
+</div>
+<div class="stk-body">
+  <div class="blk"><h4>为什么列入</h4><ul class="rs"><li>常驻跟踪：当日无个股公告，按最新行情与 20 日波动率计算（未叠加事件加成）</li><li>行业印证：当日无同行业强信号，纯公司级事件</li><li>量价：当日涨跌 4.38%，3 日累计 -0.2%，距20日均线 -4.1%，在均线下方，量能持平，20日振幅均值 4.2%</li><li>续期：事件持续性 0.2/1.0，当日收盘位于振幅 40% 处（日内最高 +8.2%、收 +4.1%，无冲高回落）</li></ul></div>
+  <div class="blk"><h4>什么时候算判断错了</h4><ul class="iv"><li>无事件支撑，EV 只反映技术面与波动率；出现实质公告后需重算</li></ul></div>
+  <div class="blk"><h4>信息来源</h4><ul class="sc"></ul></div>
+</div>
+</article></div>
+</section>
+
+<footer class="foot">
+  <div>
+    <h4>筛选约束</h4>
+    <p class="rule">每档 5 只，档内按 EV 排序，不跨档比较</p>
+    <p class="rule">同一事件类型每档最多 3 只，避免单一题材刷榜</p>
+    <p class="rule">同一公司的 A 股与港股只取一只（繁简同名已归一）</p>
+    <p class="rule">期望值不为正的按顺序保留位次，但标「观察级」，不算推荐</p>
+    <p class="rule">市值低于 10 亿、成交额过低的标的直接剔除</p>
+  </div>
+  <div class="disc">
+    <p>港股行情与市值来自公开行情接口，市值按 1 HKD≈0.92 CNY 折算，属近似值；行业字段部分港股未返回，已标注。</p>
+    <p>公告来源为巨潮资讯与港交所披露易原文，新闻来源逐条附链接。本文为公开信息整理与量化排序，不构成投资建议；概率与涨幅均为模型估计，未经历史回测验证。</p>
+    <p>生成时间 2026-11-25 · 数据口径 3 个交易日（T+1~T+3） 表现</p>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

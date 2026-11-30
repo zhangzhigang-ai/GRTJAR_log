@@ -1,0 +1,4268 @@
+{
+ "date": "2026-11-30",
+ "tag": "am",
+ "model": {
+  "formula": "EV = P_up * E_up - (1-P_up) * E_down",
+  "p_up_note": "P_up 为 3 个交易日（T+1~T+3）内上涨的模型先验：0.5×该股近60日上涨天数占比 + 0.25，再按事件强度/事件持续性/行业新闻/均线位置/三日累计涨幅/冲高回落/量能/大盘状态调整，区间截断在 35%–80%。非历史回测频率。E_up 基准 0.75×ATR20×√3、E_down 0.80×ATR20×√3，中性标的理论 EV 为负，只有真实优势才算正期望。",
+  "horizon": "3 个交易日（T+1~T+3）",
+  "regime": {
+   "idx_chg5": 2.09,
+   "neg": 0
+  },
+  "review_policy": {
+   "enabled": true,
+   "prob_cap": 0.7,
+   "e_up_mult": 0.95,
+   "e_down_mult": 1.0,
+   "reason": "Brier 0.3039 > 0.30；概率上限压到 70%，E_up 保守 5%",
+   "updated": "2026-11-26",
+   "prediction_dates": [
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26"
+   ],
+   "n_obs": 170,
+   "hit_rate": 0.2143,
+   "brier": 0.3039
+  }
+ },
+ "universe": 95,
+ "scored": 22,
+ "short_lived_excluded": [
+  {
+   "code": "00708",
+   "name": "恒大汽車",
+   "mktcap": 16.9,
+   "ev": 7.66,
+   "reason": "冲高回落：日内最高 +27.4%、收于 +1.2%，回吐 26.2pt，属分钟级动量，3 日内无延续性"
+  },
+  {
+   "code": "002445",
+   "name": "中南文化",
+   "mktcap": 83.4,
+   "ev": 0.77,
+   "reason": "单日已涨 10.0%，3 日空间被提前透支，追高胜率不划算"
+  },
+  {
+   "code": "300054",
+   "name": "鼎龙股份",
+   "mktcap": 602.5,
+   "ev": 0.43,
+   "reason": "3 日已涨 18.2%，事件强度不足以支撑第 4 日继续上行"
+  },
+  {
+   "code": "300398",
+   "name": "飞凯材料",
+   "mktcap": 168.9,
+   "ev": 0.33,
+   "reason": "3 日已涨 20.4%，事件强度不足以支撑第 4 日继续上行"
+  },
+  {
+   "code": "605178",
+   "name": "时空科技",
+   "mktcap": 54.0,
+   "ev": 0.24,
+   "reason": "单日已涨 10.0%，3 日空间被提前透支，追高胜率不划算"
+  },
+  {
+   "code": "300346",
+   "name": "南大光电",
+   "mktcap": 307.1,
+   "ev": 0.22,
+   "reason": "3 日已涨 18.4%，事件强度不足以支撑第 4 日继续上行"
+  },
+  {
+   "code": "300151",
+   "name": "昌红科技",
+   "mktcap": 78.7,
+   "ev": 0.21,
+   "reason": "3 日已涨 19.0%，事件强度不足以支撑第 4 日继续上行"
+  },
+  {
+   "code": "003041",
+   "name": "真爱美家",
+   "mktcap": 49.0,
+   "ev": 0.14,
+   "reason": "冲高回落：日内最高 +3.4%、收于 -1.0%，回吐 4.3pt，属分钟级动量，3 日内无延续性"
+  },
+  {
+   "code": "301396",
+   "name": "宏景科技",
+   "mktcap": 259.4,
+   "ev": -0.12,
+   "reason": "3 日已涨 27.6%，事件强度不足以支撑第 4 日继续上行"
+  },
+  {
+   "code": "000034",
+   "name": "神州数码",
+   "mktcap": 238.8,
+   "ev": -0.3,
+   "reason": "单日已涨 10.0%，3 日空间被提前透支，追高胜率不划算"
+  },
+  {
+   "code": "600938",
+   "name": "中国海油",
+   "mktcap": 14625.0,
+   "ev": -0.78,
+   "reason": "事件本身持续性弱（非并购/中标/获批/盈喜类）且股价在均线下方，3 日内难有延续"
+  },
+  {
+   "code": "601808",
+   "name": "中海油服",
+   "mktcap": 573.5,
+   "ev": -0.99,
+   "reason": "事件本身持续性弱（非并购/中标/获批/盈喜类）且股价在均线下方，3 日内难有延续"
+  }
+ ],
+ "bearish_excluded": [
+  {
+   "code": "01635",
+   "name": "大眾公用",
+   "mktcap": 43.1,
+   "p_up": 0.495,
+   "ev": -0.07
+  },
+  {
+   "code": "000931",
+   "name": "中 关 村",
+   "mktcap": 25.5,
+   "p_up": 0.49,
+   "ev": -0.15
+  },
+  {
+   "code": "300439",
+   "name": "美康生物",
+   "mktcap": 33.0,
+   "p_up": 0.493,
+   "ev": -0.15
+  },
+  {
+   "code": "605199",
+   "name": "ST葫芦娃",
+   "mktcap": 19.6,
+   "p_up": 0.49,
+   "ev": -0.15
+  },
+  {
+   "code": "600420",
+   "name": "国药现代",
+   "mktcap": 100.7,
+   "p_up": 0.46,
+   "ev": -0.23
+  },
+  {
+   "code": "603429",
+   "name": "*ST集友",
+   "mktcap": 31.4,
+   "p_up": 0.49,
+   "ev": -0.25
+  },
+  {
+   "code": "600635",
+   "name": "大众公用",
+   "mktcap": 107.2,
+   "p_up": 0.465,
+   "ev": -0.27
+  },
+  {
+   "code": "300808",
+   "name": "久量股份",
+   "mktcap": 25.4,
+   "p_up": 0.478,
+   "ev": -0.29
+  }
+ ],
+ "positive_ev": 20,
+ "buckets": {
+  "large": ">=100亿人民币",
+  "small": "10–100亿人民币"
+ },
+ "top_large": [
+  {
+   "code": "688009",
+   "name": "中国通号",
+   "market": "A",
+   "industry": "—",
+   "price": 5.23,
+   "chg_pct": 0.77,
+   "mktcap_rmb": 553.9,
+   "turnover_wan": 8918.0,
+   "mktcap_yi": 553.9,
+   "event_score": 85.0,
+   "final_score": 95.0,
+   "p_up": 0.7,
+   "e_up": 3.44,
+   "e_down": 3.2,
+   "ev": 1.3,
+   "atr20": 2.31,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.7,
+    "pct": 3.44
+   },
+   "range": [
+    2.75,
+    4.13
+   ],
+   "features": {
+    "atr20": 2.31,
+    "ma20": 5.098,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.0,
+    "close_pos": 1.0,
+    "chg3": 0.58,
+    "high_chg": 0.96,
+    "close_chg": 0.96,
+    "fade_pt": 0.0,
+    "up_rate60": 0.508,
+    "chg5": 3.557,
+    "dist_ma20": 2.785,
+    "last_close": 5.24,
+    "turnover": 8941.822,
+    "vol_avg_wan": 16639.468,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.77%，3 日累计 +0.6%，距20日均线 +2.8%，在均线上方，量能持平，20日振幅均值 2.3%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 100% 处（日内最高 +1.0%、收 +1.0%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于自愿披露轨道交通市场重要项目中标的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693029.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.9,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.7,
+     "e_up": 1.99,
+     "e_down": 1.85,
+     "ev": 0.84,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.7,
+      "pct": 1.99
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.678,
+     "e_up": 3.44,
+     "e_down": 3.2,
+     "ev": 1.3,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.678,
+      "pct": 3.44
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.628,
+     "e_up": 6.29,
+     "e_down": 5.84,
+     "ev": 1.77,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.628,
+      "pct": 6.29
+     }
+    }
+   },
+   "event_score_eff": 85.0,
+   "cycle": 1.0,
+   "confirm": "ok",
+   "events": [
+    "重大合同/中标"
+   ],
+   "event_key": "major_order",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "002655",
+   "name": "共达电声",
+   "market": "A",
+   "industry": "—",
+   "price": 27.91,
+   "chg_pct": 2.27,
+   "mktcap_rmb": 102.6,
+   "turnover_wan": 40004.0,
+   "mktcap_yi": 102.6,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.565,
+   "e_up": 11.15,
+   "e_down": 11.06,
+   "ev": 1.28,
+   "atr20": 7.98,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.565,
+    "pct": 11.15
+   },
+   "range": [
+    8.76,
+    13.54
+   ],
+   "features": {
+    "atr20": 7.983,
+    "ma20": 26.021,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.541,
+    "close_pos": 0.459,
+    "chg3": 14.57,
+    "high_chg": 4.95,
+    "close_chg": 2.27,
+    "fade_pt": 2.67,
+    "up_rate60": 0.441,
+    "chg5": 15.474,
+    "dist_ma20": 7.26,
+    "last_close": 27.91,
+    "turnover": 40111.872,
+    "vol_avg_wan": 59343.258,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 2.27%，3 日累计 +14.6%，距20日均线 +7.3%，在均线上方，量能持平，20日振幅均值 8.0%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 46% 处（日内最高 +5.0%、收 +2.3%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "共达电声股份有限公司关于控股股东的一致行动人增持公司股份权益变动触及1%整数倍暨增持计划进展情况的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692272.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.565,
+     "e_up": 6.44,
+     "e_down": 6.39,
+     "ev": 0.86,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.565,
+      "pct": 6.44
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.555,
+     "e_up": 11.15,
+     "e_down": 11.06,
+     "ev": 1.28,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.555,
+      "pct": 11.15
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.539,
+     "e_up": 20.36,
+     "e_down": 20.19,
+     "ev": 1.67,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.539,
+      "pct": 20.36
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "03969",
+   "name": "中國通號",
+   "market": "HK",
+   "industry": "港股（行业接口未返回）",
+   "price": 2.99,
+   "chg_pct": 0.17,
+   "mktcap_rmb": 291.3,
+   "turnover_wan": 90.0,
+   "mktcap_yi": 316.6,
+   "event_score": 85.0,
+   "final_score": 95.0,
+   "p_up": 0.674,
+   "e_up": 2.81,
+   "e_down": 2.61,
+   "ev": 0.95,
+   "atr20": 1.88,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.674,
+    "pct": 2.81
+   },
+   "range": [
+    2.24,
+    3.38
+   ],
+   "features": {
+    "atr20": 1.884,
+    "ma20": 2.919,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.625,
+    "close_pos": 0.375,
+    "chg3": 3.46,
+    "high_chg": 1.01,
+    "close_chg": 0.17,
+    "fade_pt": 0.84,
+    "up_rate60": 0.424,
+    "chg5": 4.181,
+    "dist_ma20": 2.441,
+    "last_close": 2.99,
+    "turnover": 0.0,
+    "vol_avg_wan": 0.0,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.17%，3 日累计 +3.5%，距20日均线 +2.4%，在均线上方，量能持平，20日振幅均值 1.9%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 38% 处（日内最高 +1.0%、收 +0.2%，无冲高回落）"
+   ],
+   "invalid": [
+    "成交额偏低，滑点与流动性风险较高"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "軌道交通市場重要項目中標公告",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701682_c.pdf",
+     "time": "2026-11-27 20:42",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.9,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.682,
+     "e_up": 1.62,
+     "e_down": 1.51,
+     "ev": 0.63,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.682,
+      "pct": 1.62
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.656,
+     "e_up": 2.81,
+     "e_down": 2.61,
+     "ev": 0.95,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.656,
+      "pct": 2.81
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.613,
+     "e_up": 5.13,
+     "e_down": 4.76,
+     "ev": 1.3,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.613,
+      "pct": 5.13
+     }
+    }
+   },
+   "event_score_eff": 85.0,
+   "cycle": 1.0,
+   "confirm": "ok",
+   "events": [
+    "重大合同/中标"
+   ],
+   "event_key": "major_order",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "002080",
+   "name": "中材科技",
+   "market": "A",
+   "industry": "—",
+   "price": 34.25,
+   "chg_pct": 3.57,
+   "mktcap_rmb": 604.6,
+   "turnover_wan": 140971.0,
+   "mktcap_yi": 604.6,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.525,
+   "e_up": 8.67,
+   "e_down": 8.6,
+   "ev": 0.41,
+   "atr20": 6.21,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.525,
+    "pct": 8.67
+   },
+   "range": [
+    6.81,
+    10.53
+   ],
+   "features": {
+    "atr20": 6.207,
+    "ma20": 32.204,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.268,
+    "close_pos": 0.732,
+    "chg3": 15.32,
+    "high_chg": 4.84,
+    "close_chg": 3.57,
+    "fade_pt": 1.27,
+    "up_rate60": 0.441,
+    "chg5": 9.776,
+    "dist_ma20": 6.355,
+    "last_close": 34.25,
+    "turnover": 141067.517,
+    "vol_avg_wan": 160547.151,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 3.57%，3 日累计 +15.3%，距20日均线 +6.4%，在均线上方，量能持平，20日振幅均值 6.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 73% 处（日内最高 +4.8%、收 +3.6%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692012.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 5.01,
+     "e_down": 4.97,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 5.01
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.521,
+     "e_up": 8.67,
+     "e_down": 8.6,
+     "ev": 0.41,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.521,
+      "pct": 8.67
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.515,
+     "e_up": 15.83,
+     "e_down": 15.7,
+     "ev": 0.54,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.515,
+      "pct": 15.83
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "300319",
+   "name": "麦捷科技",
+   "market": "A",
+   "industry": "—",
+   "price": 13.78,
+   "chg_pct": 1.7,
+   "mktcap_rmb": 122.3,
+   "turnover_wan": 54138.0,
+   "mktcap_yi": 122.3,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.525,
+   "e_up": 8.48,
+   "e_down": 8.41,
+   "ev": 0.4,
+   "atr20": 6.07,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.525,
+    "pct": 8.48
+   },
+   "range": [
+    6.66,
+    10.3
+   ],
+   "features": {
+    "atr20": 6.07,
+    "ma20": 13.408,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.51,
+    "close_pos": 0.49,
+    "chg3": 16.47,
+    "high_chg": 3.69,
+    "close_chg": 1.77,
+    "fade_pt": 1.92,
+    "up_rate60": 0.441,
+    "chg5": 8.412,
+    "dist_ma20": 2.849,
+    "last_close": 13.79,
+    "turnover": 54317.947,
+    "vol_avg_wan": 69462.805,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 1.7%，3 日累计 +16.5%，距20日均线 +2.8%，在均线上方，量能持平，20日振幅均值 6.1%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 49% 处（日内最高 +3.7%、收 +1.8%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于调整回购股份价格上限的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225693510.PDF",
+     "time": "2026-11-27 18:58",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 4.9,
+     "e_down": 4.86,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 4.9
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.521,
+     "e_up": 8.48,
+     "e_down": 8.41,
+     "ev": 0.4,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.521,
+      "pct": 8.48
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.515,
+     "e_up": 15.48,
+     "e_down": 15.36,
+     "ev": 0.53,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.515,
+      "pct": 15.48
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  }
+ ],
+ "top_small": [
+  {
+   "code": "03816",
+   "name": "ＫＦＭ金德",
+   "market": "HK",
+   "industry": "港股（行业接口未返回）",
+   "price": 3.44,
+   "chg_pct": 6.17,
+   "mktcap_rmb": 19.0,
+   "turnover_wan": 71.0,
+   "mktcap_yi": 20.6,
+   "event_score": 92.0,
+   "final_score": 102.0,
+   "p_up": 0.667,
+   "e_up": 11.49,
+   "e_down": 10.6,
+   "ev": 3.81,
+   "atr20": 7.65,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.667,
+    "pct": 11.49
+   },
+   "range": [
+    9.2,
+    13.78
+   ],
+   "features": {
+    "atr20": 7.646,
+    "ma20": 3.432,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.636,
+    "close_pos": 0.364,
+    "chg3": 14.67,
+    "high_chg": 9.41,
+    "close_chg": 6.17,
+    "fade_pt": 3.24,
+    "up_rate60": 0.525,
+    "chg5": 8.861,
+    "dist_ma20": 0.226,
+    "last_close": 3.44,
+    "turnover": 71.918,
+    "vol_avg_wan": 164.054,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 6.17%，3 日累计 +14.7%，距20日均线 +0.2%，在均线上方，量能持平，20日振幅均值 7.6%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 36% 处（日内最高 +9.4%、收 +6.2%，无冲高回落）"
+   ],
+   "invalid": [
+    "成交额偏低，滑点与流动性风险较高"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "根據收購守則規則3.8 作出之公告",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701390_c.pdf",
+     "time": "2026-11-27 19:18",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 1.0,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.677,
+     "e_up": 6.64,
+     "e_down": 6.12,
+     "ev": 2.52,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.677,
+      "pct": 6.64
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.652,
+     "e_up": 11.49,
+     "e_down": 10.6,
+     "ev": 3.81,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.652,
+      "pct": 11.49
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.61,
+     "e_up": 20.99,
+     "e_down": 19.34,
+     "ev": 5.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.61,
+      "pct": 20.99
+     }
+    }
+   },
+   "event_score_eff": 83.5,
+   "cycle": 0.5,
+   "confirm": "ok",
+   "events": [
+    "并购重组/资产注入"
+   ],
+   "event_key": "ma_reorg",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "688378",
+   "name": "奥来德",
+   "market": "A",
+   "industry": "—",
+   "price": 36.86,
+   "chg_pct": 6.04,
+   "mktcap_rmb": 96.4,
+   "turnover_wan": 32832.0,
+   "mktcap_yi": 96.4,
+   "event_score": 85.0,
+   "final_score": 95.0,
+   "p_up": 0.557,
+   "e_up": 12.72,
+   "e_down": 11.83,
+   "ev": 1.83,
+   "atr20": 8.53,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.557,
+    "pct": 12.72
+   },
+   "range": [
+    10.16,
+    15.28
+   ],
+   "features": {
+    "atr20": 8.535,
+    "ma20": 36.313,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.36,
+    "close_pos": 0.64,
+    "chg3": 18.75,
+    "high_chg": 9.26,
+    "close_chg": 5.87,
+    "fade_pt": 3.39,
+    "up_rate60": 0.458,
+    "chg5": 12.366,
+    "dist_ma20": 1.34,
+    "last_close": 36.8,
+    "turnover": 32936.814,
+    "vol_avg_wan": 33237.901,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 6.04%，3 日累计 +18.8%，距20日均线 +1.3%，在均线上方，量能持平，20日振幅均值 8.5%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 64% 处（日内最高 +9.3%、收 +5.9%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于全资子公司收到中标通知书的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225691769.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.9,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.565,
+     "e_up": 7.35,
+     "e_down": 6.83,
+     "ev": 1.18,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.565,
+      "pct": 7.35
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.556,
+     "e_up": 12.72,
+     "e_down": 11.83,
+     "ev": 1.83,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.556,
+      "pct": 12.72
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.542,
+     "e_up": 23.23,
+     "e_down": 21.59,
+     "ev": 2.71,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.542,
+      "pct": 23.23
+     }
+    }
+   },
+   "event_score_eff": 85.0,
+   "cycle": 1.0,
+   "confirm": "ok",
+   "events": [
+    "重大合同/中标"
+   ],
+   "event_key": "major_order",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "603360",
+   "name": "百傲化学",
+   "market": "A",
+   "industry": "—",
+   "price": 11.62,
+   "chg_pct": -2.43,
+   "mktcap_rmb": 82.1,
+   "turnover_wan": 30782.0,
+   "mktcap_yi": 82.1,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.578,
+   "e_up": 8.66,
+   "e_down": 8.59,
+   "ev": 1.19,
+   "atr20": 6.2,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.578,
+    "pct": 8.66
+   },
+   "range": [
+    6.8,
+    10.52
+   ],
+   "features": {
+    "atr20": 6.201,
+    "ma20": 10.064,
+    "trend": 1,
+    "vol_surge": 1,
+    "fade": 0.377,
+    "close_pos": 0.623,
+    "chg3": 9.94,
+    "high_chg": -0.84,
+    "close_chg": -2.52,
+    "fade_pt": 1.68,
+    "up_rate60": 0.424,
+    "chg5": 32.99,
+    "dist_ma20": 15.362,
+    "last_close": 11.61,
+    "turnover": 30873.985,
+    "vol_avg_wan": 19245.04,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -2.43%，3 日累计 +9.9%，距20日均线 +15.4%，在均线上方，放量，20日振幅均值 6.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 62% 处（日内最高 -0.8%、收 -2.5%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "大连百傲化学股份有限公司关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693081.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.578,
+     "e_up": 5.0,
+     "e_down": 4.96,
+     "ev": 0.8,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.578,
+      "pct": 5.0
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.567,
+     "e_up": 8.66,
+     "e_down": 8.59,
+     "ev": 1.19,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.567,
+      "pct": 8.66
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.547,
+     "e_up": 15.81,
+     "e_down": 15.69,
+     "ev": 1.55,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.547,
+      "pct": 15.81
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "fail",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "603281",
+   "name": "江瀚新材",
+   "market": "A",
+   "industry": "—",
+   "price": 16.51,
+   "chg_pct": 2.99,
+   "mktcap_rmb": 85.6,
+   "turnover_wan": 3664.0,
+   "mktcap_yi": 85.6,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.616,
+   "e_up": 5.04,
+   "e_down": 5.0,
+   "ev": 1.01,
+   "atr20": 3.61,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.616,
+    "pct": 5.04
+   },
+   "range": [
+    3.96,
+    6.12
+   ],
+   "features": {
+    "atr20": 3.606,
+    "ma20": 16.264,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.406,
+    "close_pos": 0.594,
+    "chg3": 9.32,
+    "high_chg": 4.8,
+    "close_chg": 3.18,
+    "fade_pt": 1.62,
+    "up_rate60": 0.492,
+    "chg5": 2.099,
+    "dist_ma20": 1.697,
+    "last_close": 16.54,
+    "turnover": 3686.496,
+    "vol_avg_wan": 3357.61,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 2.99%，3 日累计 +9.3%，距20日均线 +1.7%，在均线上方，量能持平，20日振幅均值 3.6%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 59% 处（日内最高 +4.8%、收 +3.2%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于实际控制人、董事长提议公司回购股份的提示性公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692224.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    },
+    {
+     "type": "公告",
+     "title": "关于以集中竞价交易方式回购股份的回购报告书",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692196.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.616,
+     "e_up": 2.91,
+     "e_down": 2.88,
+     "ev": 0.68,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.616,
+      "pct": 2.91
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.598,
+     "e_up": 5.04,
+     "e_down": 5.0,
+     "ev": 1.01,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.598,
+      "pct": 5.04
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.569,
+     "e_up": 9.2,
+     "e_down": 9.12,
+     "ev": 1.31,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.569,
+      "pct": 9.2
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "301270",
+   "name": "汉仪股份",
+   "market": "A",
+   "industry": "—",
+   "price": 27.52,
+   "chg_pct": 1.29,
+   "mktcap_rmb": 27.5,
+   "turnover_wan": 2574.0,
+   "mktcap_yi": 27.5,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.579,
+   "e_up": 7.28,
+   "e_down": 7.22,
+   "ev": 1.0,
+   "atr20": 5.21,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.579,
+    "pct": 7.28
+   },
+   "range": [
+    5.72,
+    8.84
+   ],
+   "features": {
+    "atr20": 5.211,
+    "ma20": 26.471,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.272,
+    "close_pos": 0.728,
+    "chg3": 13.44,
+    "high_chg": 2.21,
+    "close_chg": 1.29,
+    "fade_pt": 0.92,
+    "up_rate60": 0.475,
+    "chg5": 12.235,
+    "dist_ma20": 3.963,
+    "last_close": 27.52,
+    "turnover": 2577.449,
+    "vol_avg_wan": 5468.211,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 1.29%，3 日累计 +13.4%，距20日均线 +4.0%，在均线上方，量能持平，20日振幅均值 5.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 73% 处（日内最高 +2.2%、收 +1.3%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225691993.PDF",
+     "time": "2026-11-27 16:54",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.579,
+     "e_up": 4.2,
+     "e_down": 4.17,
+     "ev": 0.68,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.579,
+      "pct": 4.2
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.567,
+     "e_up": 7.28,
+     "e_down": 7.22,
+     "ev": 1.0,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.567,
+      "pct": 7.28
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.547,
+     "e_up": 13.29,
+     "e_down": 13.18,
+     "ev": 1.31,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.547,
+      "pct": 13.29
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  }
+ ],
+ "watchlist": [
+  {
+   "code": "01810",
+   "name": "小米集团-W",
+   "market": "HK",
+   "industry": "消费电子",
+   "price": 26.28,
+   "chg_pct": -5.47,
+   "mktcap_rmb": 6223.5,
+   "turnover_wan": 228923.0,
+   "mktcap_yi": 6764.7,
+   "event_score": 60.0,
+   "final_score": null,
+   "p_up": 0.35,
+   "e_up": 5.13,
+   "e_down": 6.21,
+   "ev": -2.05,
+   "atr20": 4.48,
+   "likely": {
+    "dir": "跌",
+    "prob": 0.65,
+    "pct": 6.21
+   },
+   "range": [
+    3.79,
+    6.47
+   ],
+   "features": {
+    "atr20": 4.482,
+    "ma20": 28.714,
+    "trend": 0,
+    "vol_surge": 0,
+    "fade": 0.988,
+    "close_pos": 0.012,
+    "chg3": -2.03,
+    "high_chg": -0.36,
+    "close_chg": -6.4,
+    "fade_pt": 6.04,
+    "up_rate60": 0.441,
+    "chg5": -5.451,
+    "dist_ma20": -9.382,
+    "last_close": 26.02,
+    "turnover": 296532.976,
+    "vol_avg_wan": 496107.796,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "常驻跟踪：当日无个股公告，按最新行情与 20 日波动率计算（未叠加事件加成）",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -5.47%，3 日累计 -2.0%，距20日均线 -9.4%，在均线下方，量能持平，20日振幅均值 4.5%",
+    "续期：事件持续性 0.2/1.0，当日收盘位于振幅 1% 处（日内最高 -0.4%、收 -6.4%，冲高回落）"
+   ],
+   "invalid": [
+    "无事件支撑，EV 只反映技术面与波动率；出现实质公告后需重算"
+   ],
+   "sources": [],
+   "days": 3,
+   "persist": 0.2,
+   "veto": "事件本身持续性弱（非并购/中标/获批/盈喜类）且股价在均线下方，3 日内难有延续",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.35,
+     "e_up": 2.96,
+     "e_down": 3.59,
+     "ev": -1.29,
+     "likely": {
+      "dir": "跌",
+      "prob": 0.65,
+      "pct": 3.59
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.366,
+     "e_up": 5.13,
+     "e_down": 6.21,
+     "ev": -2.05,
+     "likely": {
+      "dir": "跌",
+      "prob": 0.633,
+      "pct": 6.21
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.404,
+     "e_up": 9.37,
+     "e_down": 11.34,
+     "ev": -2.97,
+     "likely": {
+      "dir": "跌",
+      "prob": 0.596,
+      "pct": 11.34
+     }
+    }
+   },
+   "event_score_eff": 60.0,
+   "cycle": 1.0,
+   "confirm": "pending",
+   "events": [],
+   "event_key": "",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null,
+   "basis": "no_event",
+   "watch": true
+  }
+ ],
+ "top": [
+  {
+   "code": "688009",
+   "name": "中国通号",
+   "market": "A",
+   "industry": "—",
+   "price": 5.23,
+   "chg_pct": 0.77,
+   "mktcap_rmb": 553.9,
+   "turnover_wan": 8918.0,
+   "mktcap_yi": 553.9,
+   "event_score": 85.0,
+   "final_score": 95.0,
+   "p_up": 0.7,
+   "e_up": 3.44,
+   "e_down": 3.2,
+   "ev": 1.3,
+   "atr20": 2.31,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.7,
+    "pct": 3.44
+   },
+   "range": [
+    2.75,
+    4.13
+   ],
+   "features": {
+    "atr20": 2.31,
+    "ma20": 5.098,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.0,
+    "close_pos": 1.0,
+    "chg3": 0.58,
+    "high_chg": 0.96,
+    "close_chg": 0.96,
+    "fade_pt": 0.0,
+    "up_rate60": 0.508,
+    "chg5": 3.557,
+    "dist_ma20": 2.785,
+    "last_close": 5.24,
+    "turnover": 8941.822,
+    "vol_avg_wan": 16639.468,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.77%，3 日累计 +0.6%，距20日均线 +2.8%，在均线上方，量能持平，20日振幅均值 2.3%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 100% 处（日内最高 +1.0%、收 +1.0%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于自愿披露轨道交通市场重要项目中标的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693029.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.9,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.7,
+     "e_up": 1.99,
+     "e_down": 1.85,
+     "ev": 0.84,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.7,
+      "pct": 1.99
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.678,
+     "e_up": 3.44,
+     "e_down": 3.2,
+     "ev": 1.3,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.678,
+      "pct": 3.44
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.628,
+     "e_up": 6.29,
+     "e_down": 5.84,
+     "ev": 1.77,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.628,
+      "pct": 6.29
+     }
+    }
+   },
+   "event_score_eff": 85.0,
+   "cycle": 1.0,
+   "confirm": "ok",
+   "events": [
+    "重大合同/中标"
+   ],
+   "event_key": "major_order",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "002655",
+   "name": "共达电声",
+   "market": "A",
+   "industry": "—",
+   "price": 27.91,
+   "chg_pct": 2.27,
+   "mktcap_rmb": 102.6,
+   "turnover_wan": 40004.0,
+   "mktcap_yi": 102.6,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.565,
+   "e_up": 11.15,
+   "e_down": 11.06,
+   "ev": 1.28,
+   "atr20": 7.98,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.565,
+    "pct": 11.15
+   },
+   "range": [
+    8.76,
+    13.54
+   ],
+   "features": {
+    "atr20": 7.983,
+    "ma20": 26.021,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.541,
+    "close_pos": 0.459,
+    "chg3": 14.57,
+    "high_chg": 4.95,
+    "close_chg": 2.27,
+    "fade_pt": 2.67,
+    "up_rate60": 0.441,
+    "chg5": 15.474,
+    "dist_ma20": 7.26,
+    "last_close": 27.91,
+    "turnover": 40111.872,
+    "vol_avg_wan": 59343.258,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 2.27%，3 日累计 +14.6%，距20日均线 +7.3%，在均线上方，量能持平，20日振幅均值 8.0%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 46% 处（日内最高 +5.0%、收 +2.3%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "共达电声股份有限公司关于控股股东的一致行动人增持公司股份权益变动触及1%整数倍暨增持计划进展情况的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692272.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.565,
+     "e_up": 6.44,
+     "e_down": 6.39,
+     "ev": 0.86,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.565,
+      "pct": 6.44
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.555,
+     "e_up": 11.15,
+     "e_down": 11.06,
+     "ev": 1.28,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.555,
+      "pct": 11.15
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.539,
+     "e_up": 20.36,
+     "e_down": 20.19,
+     "ev": 1.67,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.539,
+      "pct": 20.36
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "03969",
+   "name": "中國通號",
+   "market": "HK",
+   "industry": "港股（行业接口未返回）",
+   "price": 2.99,
+   "chg_pct": 0.17,
+   "mktcap_rmb": 291.3,
+   "turnover_wan": 90.0,
+   "mktcap_yi": 316.6,
+   "event_score": 85.0,
+   "final_score": 95.0,
+   "p_up": 0.674,
+   "e_up": 2.81,
+   "e_down": 2.61,
+   "ev": 0.95,
+   "atr20": 1.88,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.674,
+    "pct": 2.81
+   },
+   "range": [
+    2.24,
+    3.38
+   ],
+   "features": {
+    "atr20": 1.884,
+    "ma20": 2.919,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.625,
+    "close_pos": 0.375,
+    "chg3": 3.46,
+    "high_chg": 1.01,
+    "close_chg": 0.17,
+    "fade_pt": 0.84,
+    "up_rate60": 0.424,
+    "chg5": 4.181,
+    "dist_ma20": 2.441,
+    "last_close": 2.99,
+    "turnover": 0.0,
+    "vol_avg_wan": 0.0,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.17%，3 日累计 +3.5%，距20日均线 +2.4%，在均线上方，量能持平，20日振幅均值 1.9%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 38% 处（日内最高 +1.0%、收 +0.2%，无冲高回落）"
+   ],
+   "invalid": [
+    "成交额偏低，滑点与流动性风险较高"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "軌道交通市場重要項目中標公告",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701682_c.pdf",
+     "time": "2026-11-27 20:42",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.9,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.682,
+     "e_up": 1.62,
+     "e_down": 1.51,
+     "ev": 0.63,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.682,
+      "pct": 1.62
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.656,
+     "e_up": 2.81,
+     "e_down": 2.61,
+     "ev": 0.95,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.656,
+      "pct": 2.81
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.613,
+     "e_up": 5.13,
+     "e_down": 4.76,
+     "ev": 1.3,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.613,
+      "pct": 5.13
+     }
+    }
+   },
+   "event_score_eff": 85.0,
+   "cycle": 1.0,
+   "confirm": "ok",
+   "events": [
+    "重大合同/中标"
+   ],
+   "event_key": "major_order",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "002080",
+   "name": "中材科技",
+   "market": "A",
+   "industry": "—",
+   "price": 34.25,
+   "chg_pct": 3.57,
+   "mktcap_rmb": 604.6,
+   "turnover_wan": 140971.0,
+   "mktcap_yi": 604.6,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.525,
+   "e_up": 8.67,
+   "e_down": 8.6,
+   "ev": 0.41,
+   "atr20": 6.21,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.525,
+    "pct": 8.67
+   },
+   "range": [
+    6.81,
+    10.53
+   ],
+   "features": {
+    "atr20": 6.207,
+    "ma20": 32.204,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.268,
+    "close_pos": 0.732,
+    "chg3": 15.32,
+    "high_chg": 4.84,
+    "close_chg": 3.57,
+    "fade_pt": 1.27,
+    "up_rate60": 0.441,
+    "chg5": 9.776,
+    "dist_ma20": 6.355,
+    "last_close": 34.25,
+    "turnover": 141067.517,
+    "vol_avg_wan": 160547.151,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 3.57%，3 日累计 +15.3%，距20日均线 +6.4%，在均线上方，量能持平，20日振幅均值 6.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 73% 处（日内最高 +4.8%、收 +3.6%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692012.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 5.01,
+     "e_down": 4.97,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 5.01
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.521,
+     "e_up": 8.67,
+     "e_down": 8.6,
+     "ev": 0.41,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.521,
+      "pct": 8.67
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.515,
+     "e_up": 15.83,
+     "e_down": 15.7,
+     "ev": 0.54,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.515,
+      "pct": 15.83
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "300319",
+   "name": "麦捷科技",
+   "market": "A",
+   "industry": "—",
+   "price": 13.78,
+   "chg_pct": 1.7,
+   "mktcap_rmb": 122.3,
+   "turnover_wan": 54138.0,
+   "mktcap_yi": 122.3,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.525,
+   "e_up": 8.48,
+   "e_down": 8.41,
+   "ev": 0.4,
+   "atr20": 6.07,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.525,
+    "pct": 8.48
+   },
+   "range": [
+    6.66,
+    10.3
+   ],
+   "features": {
+    "atr20": 6.07,
+    "ma20": 13.408,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.51,
+    "close_pos": 0.49,
+    "chg3": 16.47,
+    "high_chg": 3.69,
+    "close_chg": 1.77,
+    "fade_pt": 1.92,
+    "up_rate60": 0.441,
+    "chg5": 8.412,
+    "dist_ma20": 2.849,
+    "last_close": 13.79,
+    "turnover": 54317.947,
+    "vol_avg_wan": 69462.805,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 1.7%，3 日累计 +16.5%，距20日均线 +2.8%，在均线上方，量能持平，20日振幅均值 6.1%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 49% 处（日内最高 +3.7%、收 +1.8%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于调整回购股份价格上限的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225693510.PDF",
+     "time": "2026-11-27 18:58",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 4.9,
+     "e_down": 4.86,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 4.9
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.521,
+     "e_up": 8.48,
+     "e_down": 8.41,
+     "ev": 0.4,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.521,
+      "pct": 8.48
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.515,
+     "e_up": 15.48,
+     "e_down": 15.36,
+     "ev": 0.53,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.515,
+      "pct": 15.48
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  }
+ ],
+ "rest": [
+  {
+   "code": "300248",
+   "name": "新开普",
+   "market": "A",
+   "industry": "—",
+   "price": 7.68,
+   "chg_pct": 1.99,
+   "mktcap_rmb": 36.6,
+   "turnover_wan": 4169.0,
+   "mktcap_yi": 36.6,
+   "event_score": 74.0,
+   "final_score": 84.0,
+   "p_up": 0.558,
+   "e_up": 5.82,
+   "e_down": 5.78,
+   "ev": 0.6,
+   "atr20": 4.17,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.558,
+    "pct": 5.82
+   },
+   "range": [
+    4.57,
+    7.07
+   ],
+   "features": {
+    "atr20": 4.168,
+    "ma20": 7.647,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.207,
+    "close_pos": 0.793,
+    "chg3": 11.59,
+    "high_chg": 3.05,
+    "close_chg": 2.26,
+    "fade_pt": 0.8,
+    "up_rate60": 0.424,
+    "chg5": 9.065,
+    "dist_ma20": 0.7,
+    "last_close": 7.7,
+    "turnover": 0.0,
+    "vol_avg_wan": 0.0,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 1.99%，3 日累计 +11.6%，距20日均线 +0.7%，在均线上方，量能持平，20日振幅均值 4.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 79% 处（日内最高 +3.0%、收 +2.3%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "回购股份报告书",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225693569.PDF",
+     "time": "2026-11-27 19:16",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.5,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.558,
+     "e_up": 3.36,
+     "e_down": 3.33,
+     "ev": 0.41,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.558,
+      "pct": 3.36
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.55,
+     "e_up": 5.82,
+     "e_down": 5.78,
+     "ev": 0.6,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.55,
+      "pct": 5.82
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 10.63,
+     "e_down": 10.54,
+     "ev": 0.79,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 10.63
+     }
+    }
+   },
+   "event_score_eff": 74.3,
+   "cycle": 0.7,
+   "confirm": "ok",
+   "events": [
+    "回购/股东增持"
+   ],
+   "event_key": "buyback_hold",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "603797",
+   "name": "联泰环保",
+   "market": "A",
+   "industry": "—",
+   "price": 3.52,
+   "chg_pct": -1.95,
+   "mktcap_rmb": 20.3,
+   "turnover_wan": 2568.0,
+   "mktcap_yi": 20.3,
+   "event_score": 92.0,
+   "final_score": 102.0,
+   "p_up": 0.542,
+   "e_up": 6.32,
+   "e_down": 6.54,
+   "ev": 0.48,
+   "atr20": 4.72,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.542,
+    "pct": 6.32
+   },
+   "range": [
+    4.9,
+    7.74
+   ],
+   "features": {
+    "atr20": 4.723,
+    "ma20": 3.81,
+    "trend": 0,
+    "vol_surge": 0,
+    "fade": 0.692,
+    "close_pos": 0.308,
+    "chg3": 5.69,
+    "high_chg": 0.84,
+    "close_chg": -1.67,
+    "fade_pt": 2.51,
+    "up_rate60": 0.288,
+    "chg5": 0.857,
+    "dist_ma20": -7.349,
+    "last_close": 3.53,
+    "turnover": 2568.247,
+    "vol_avg_wan": 5769.216,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -1.95%，3 日累计 +5.7%，距20日均线 -7.3%，在均线下方，量能持平，20日振幅均值 4.7%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 31% 处（日内最高 +0.8%、收 -1.7%，无冲高回落）"
+   ],
+   "invalid": [
+    "股价在20日均线下方，属左侧，需等站上均线确认"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于本次重大资产重组事项的进展公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225694367.PDF",
+     "time": "2026-11-30 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 1.0,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.552,
+     "e_up": 3.65,
+     "e_down": 3.78,
+     "ev": 0.32,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.552,
+      "pct": 3.65
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.546,
+     "e_up": 6.32,
+     "e_down": 6.54,
+     "ev": 0.48,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.546,
+      "pct": 6.32
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 11.54,
+     "e_down": 11.95,
+     "ev": 0.62,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 11.54
+     }
+    }
+   },
+   "event_score_eff": 83.5,
+   "cycle": 0.5,
+   "confirm": "pending",
+   "events": [
+    "并购重组/资产注入"
+   ],
+   "event_key": "ma_reorg",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "000037",
+   "name": "深南电A",
+   "market": "A",
+   "industry": "—",
+   "price": 7.65,
+   "chg_pct": 0.13,
+   "mktcap_rmb": 46.1,
+   "turnover_wan": 2316.0,
+   "mktcap_yi": 46.1,
+   "event_score": 92.0,
+   "final_score": 102.0,
+   "p_up": 0.542,
+   "e_up": 5.49,
+   "e_down": 5.68,
+   "ev": 0.41,
+   "atr20": 4.1,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.542,
+    "pct": 5.49
+   },
+   "range": [
+    4.26,
+    6.72
+   ],
+   "features": {
+    "atr20": 4.102,
+    "ma20": 8.095,
+    "trend": 0,
+    "vol_surge": 0,
+    "fade": 0.615,
+    "close_pos": 0.385,
+    "chg3": 4.65,
+    "high_chg": 1.18,
+    "close_chg": 0.13,
+    "fade_pt": 1.05,
+    "up_rate60": 0.39,
+    "chg5": 0.923,
+    "dist_ma20": -5.497,
+    "last_close": 7.65,
+    "turnover": 2330.776,
+    "vol_avg_wan": 10367.534,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.13%，3 日累计 +4.7%，距20日均线 -5.5%，在均线下方，量能持平，20日振幅均值 4.1%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 38% 处（日内最高 +1.2%、收 +0.1%，无冲高回落）"
+   ],
+   "invalid": [
+    "股价在20日均线下方，属左侧，需等站上均线确认"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于筹划重大资产重组的进展公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225691722.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 1.0,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.552,
+     "e_up": 3.17,
+     "e_down": 3.28,
+     "ev": 0.28,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.552,
+      "pct": 3.17
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.546,
+     "e_up": 5.49,
+     "e_down": 5.68,
+     "ev": 0.41,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.546,
+      "pct": 5.49
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 10.02,
+     "e_down": 10.38,
+     "ev": 0.54,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 10.02
+     }
+    }
+   },
+   "event_score_eff": 83.5,
+   "cycle": 0.5,
+   "confirm": "ok",
+   "events": [
+    "并购重组/资产注入"
+   ],
+   "event_key": "ma_reorg",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "601688",
+   "name": "华泰证券",
+   "market": "A",
+   "industry": "半导体/芯片",
+   "price": 17.61,
+   "chg_pct": 0.17,
+   "mktcap_rmb": 1589.6,
+   "turnover_wan": 50727.0,
+   "mktcap_yi": 1589.6,
+   "event_score": 68.0,
+   "final_score": 78.0,
+   "p_up": 0.553,
+   "e_up": 3.09,
+   "e_down": 2.95,
+   "ev": 0.31,
+   "atr20": 2.13,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.553,
+    "pct": 3.09
+   },
+   "range": [
+    2.45,
+    3.73
+   ],
+   "features": {
+    "atr20": 2.128,
+    "ma20": 17.395,
+    "trend": 1,
+    "vol_surge": 0,
+    "fade": 0.214,
+    "close_pos": 0.786,
+    "chg3": 3.65,
+    "high_chg": 0.57,
+    "close_chg": 0.23,
+    "fade_pt": 0.34,
+    "up_rate60": 0.373,
+    "chg5": 1.673,
+    "dist_ma20": 1.293,
+    "last_close": 17.62,
+    "turnover": 0.0,
+    "vol_avg_wan": 0.0,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "新闻驱动：半导体/芯片（华尔街见闻快讯，2026-11-30 08:07）",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.17%，3 日累计 +3.6%，距20日均线 +1.3%，在均线上方，量能持平，20日振幅均值 2.1%",
+    "续期：事件持续性 0.2/1.0，当日收盘位于振幅 79% 处（日内最高 +0.6%、收 +0.2%，无冲高回落）"
+   ],
+   "invalid": [
+    "3 个交易日内若跌破事件日最低价，视作事件失效"
+   ],
+   "sources": [
+    {
+     "type": "news",
+     "title": "华泰证券：A股市场情绪修复，后续进一步反弹可期",
+     "url": "https://wallstreetcn.com/livenews/3207508",
+     "time": "2026-11-30 08:07",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "days": 3,
+   "persist": 0.2,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.547,
+     "e_up": 1.79,
+     "e_down": 1.7,
+     "ev": 0.21,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.547,
+      "pct": 1.79
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.539,
+     "e_up": 3.09,
+     "e_down": 2.95,
+     "ev": 0.31,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.539,
+      "pct": 3.09
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.526,
+     "e_up": 5.65,
+     "e_down": 5.38,
+     "ev": 0.42,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.526,
+      "pct": 5.65
+     }
+    }
+   },
+   "event_score_eff": 68.0,
+   "cycle": 1.0,
+   "confirm": "pending",
+   "events": [
+    "行业新闻：半导体/芯片"
+   ],
+   "event_key": "news_catalyst",
+   "trigger": "news",
+   "news_score": 68,
+   "news_label": "半导体/芯片"
+  },
+  {
+   "code": "02238",
+   "name": "廣汽集團",
+   "market": "HK",
+   "industry": "港股（行业接口未返回）",
+   "price": 1.825,
+   "chg_pct": 0.27,
+   "mktcap_rmb": 171.2,
+   "turnover_wan": 372.0,
+   "mktcap_yi": 186.1,
+   "event_score": 92.0,
+   "final_score": 108.0,
+   "p_up": 0.542,
+   "e_up": 3.36,
+   "e_down": 3.48,
+   "ev": 0.25,
+   "atr20": 2.51,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.542,
+    "pct": 3.36
+   },
+   "range": [
+    2.61,
+    4.11
+   ],
+   "features": {
+    "atr20": 2.51,
+    "ma20": 1.907,
+    "trend": 0,
+    "vol_surge": 0,
+    "fade": 0.8,
+    "close_pos": 0.2,
+    "chg3": 3.7,
+    "high_chg": 1.1,
+    "close_chg": 0.0,
+    "fade_pt": 1.1,
+    "up_rate60": 0.373,
+    "chg5": 0.552,
+    "dist_ma20": -4.537,
+    "last_close": 1.82,
+    "turnover": 0.0,
+    "vol_avg_wan": 0.0,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：并购重组/资产注入、定增/配售/可转债进展",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.27%，3 日累计 +3.7%，距20日均线 -4.5%，在均线下方，量能持平，20日振幅均值 2.5%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 20% 处（日内最高 +1.1%、收 +0.0%，无冲高回落）"
+   ],
+   "invalid": [
+    "股价在20日均线下方，属左侧，需等站上均线确认",
+    "成交额偏低，滑点与流动性风险较高"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "海外監管公告  -《關於發行股份購買資產並募集配套資金暨關聯交易事項的進展公告》",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700706_c.pdf",
+     "time": "2026-11-27 17:12",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 1.0,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.552,
+     "e_up": 1.94,
+     "e_down": 2.01,
+     "ev": 0.17,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.552,
+      "pct": 1.94
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.546,
+     "e_up": 3.36,
+     "e_down": 3.48,
+     "ev": 0.25,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.546,
+      "pct": 3.36
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 6.13,
+     "e_down": 6.35,
+     "ev": 0.33,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 6.13
+     }
+    }
+   },
+   "event_score_eff": 83.5,
+   "cycle": 0.5,
+   "confirm": "ok",
+   "events": [
+    "并购重组/资产注入",
+    "定增/配售/可转债进展"
+   ],
+   "event_key": "ma_reorg",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "002528",
+   "name": "*ST英飞",
+   "market": "A",
+   "industry": "—",
+   "price": 5.17,
+   "chg_pct": -1.15,
+   "mktcap_rmb": 62.0,
+   "turnover_wan": 1821.0,
+   "mktcap_yi": 62.0,
+   "event_score": 92.0,
+   "final_score": 84.0,
+   "p_up": 0.515,
+   "e_up": 7.02,
+   "e_down": 7.27,
+   "ev": 0.2,
+   "atr20": 5.25,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.515,
+    "pct": 7.02
+   },
+   "range": [
+    5.45,
+    8.59
+   ],
+   "features": {
+    "atr20": 5.246,
+    "ma20": 5.494,
+    "trend": 0,
+    "vol_surge": 0,
+    "fade": 0.667,
+    "close_pos": 0.333,
+    "chg3": -5.66,
+    "high_chg": 0.76,
+    "close_chg": -1.15,
+    "fade_pt": 1.91,
+    "up_rate60": 0.407,
+    "chg5": -0.385,
+    "dist_ma20": -5.897,
+    "last_close": 5.17,
+    "turnover": 1831.792,
+    "vol_avg_wan": 4146.283,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：诉讼/债务/重整风险、并购重组/资产注入、立案/处罚/问询",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -1.15%，3 日累计 -5.7%，距20日均线 -5.9%，在均线下方，量能持平，20日振幅均值 5.2%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 33% 处（日内最高 +0.8%、收 -1.1%，无冲高回落）"
+   ],
+   "invalid": [
+    "同日存在利空公告，需先看利空是否被消化",
+    "股价在20日均线下方，属左侧，需等站上均线确认",
+    "成交额偏低，滑点与流动性风险较高"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "关于公司涉及重大诉讼的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693577.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    },
+    {
+     "type": "公告",
+     "title": "关于重大资产重组的进展暨本次交易获得控股股东同意的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693576.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 1.0,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 4.05,
+     "e_down": 4.2,
+     "ev": 0.13,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 4.05
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.523,
+     "e_up": 7.02,
+     "e_down": 7.27,
+     "ev": 0.2,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.523,
+      "pct": 7.02
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.519,
+     "e_up": 12.82,
+     "e_down": 13.27,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.519,
+      "pct": 12.82
+     }
+    }
+   },
+   "event_score_eff": 83.5,
+   "cycle": 0.5,
+   "confirm": "fail",
+   "events": [
+    "诉讼/债务/重整风险",
+    "并购重组/资产注入",
+    "立案/处罚/问询"
+   ],
+   "event_key": "lawsuit_debt",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "600380",
+   "name": "健康元",
+   "market": "A",
+   "industry": "—",
+   "price": 10.08,
+   "chg_pct": -2.8,
+   "mktcap_rmb": 184.4,
+   "turnover_wan": 12990.0,
+   "mktcap_yi": 184.4,
+   "event_score": 85.0,
+   "final_score": 95.0,
+   "p_up": 0.537,
+   "e_up": 3.02,
+   "e_down": 3.19,
+   "ev": 0.15,
+   "atr20": 2.3,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.537,
+    "pct": 3.02
+   },
+   "range": [
+    2.33,
+    3.71
+   ],
+   "features": {
+    "atr20": 2.303,
+    "ma20": 10.335,
+    "trend": 0,
+    "vol_surge": 0,
+    "fade": 0.551,
+    "close_pos": 0.449,
+    "chg3": -1.37,
+    "high_chg": -0.19,
+    "close_chg": -2.8,
+    "fade_pt": 2.6,
+    "up_rate60": 0.593,
+    "chg5": -1.176,
+    "dist_ma20": -2.467,
+    "last_close": 10.08,
+    "turnover": 12994.629,
+    "vol_avg_wan": 14621.12,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：药品/器械获批",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -2.8%，3 日累计 -1.4%，距20日均线 -2.5%，在均线下方，量能持平，20日振幅均值 2.3%",
+    "续期：事件持续性 0.8/1.0，当日收盘位于振幅 45% 处（日内最高 -0.2%、收 -2.8%，无冲高回落）"
+   ],
+   "invalid": [
+    "股价在20日均线下方，属左侧，需等站上均线确认"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "健康元药业集团股份有限公司关于获得《药品注册证书》的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692764.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 0.8,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.543,
+     "e_up": 1.74,
+     "e_down": 1.84,
+     "ev": 0.1,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.543,
+      "pct": 1.74
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.538,
+     "e_up": 3.02,
+     "e_down": 3.19,
+     "ev": 0.15,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.538,
+      "pct": 3.02
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.528,
+     "e_up": 5.51,
+     "e_down": 5.83,
+     "ev": 0.16,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.528,
+      "pct": 5.51
+     }
+    }
+   },
+   "event_score_eff": 85.0,
+   "cycle": 1.0,
+   "confirm": "fail",
+   "events": [
+    "药品/器械获批"
+   ],
+   "event_key": "drug_approval",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  },
+  {
+   "code": "603159",
+   "name": "上海亚虹",
+   "market": "A",
+   "industry": "—",
+   "price": 18.97,
+   "chg_pct": -2.37,
+   "mktcap_rmb": 26.6,
+   "turnover_wan": 2194.0,
+   "mktcap_yi": 26.6,
+   "event_score": 92.0,
+   "final_score": 102.0,
+   "p_up": 0.512,
+   "e_up": 4.3,
+   "e_down": 4.45,
+   "ev": 0.1,
+   "atr20": 3.21,
+   "likely": {
+    "dir": "涨",
+    "prob": 0.512,
+    "pct": 4.3
+   },
+   "range": [
+    3.34,
+    5.26
+   ],
+   "features": {
+    "atr20": 3.214,
+    "ma20": 19.62,
+    "trend": 0,
+    "vol_surge": 0,
+    "fade": 1.0,
+    "close_pos": 0.0,
+    "chg3": 1.77,
+    "high_chg": 0.15,
+    "close_chg": -2.42,
+    "fade_pt": 2.57,
+    "up_rate60": 0.39,
+    "chg5": -2.117,
+    "dist_ma20": -3.361,
+    "last_close": 18.96,
+    "turnover": 2195.896,
+    "vol_avg_wan": 4910.629,
+    "last_date": "2026-11-30"
+   },
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -2.37%，3 日累计 +1.8%，距20日均线 -3.4%，在均线下方，量能持平，20日振幅均值 3.2%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 0% 处（日内最高 +0.1%、收 -2.4%，无冲高回落）"
+   ],
+   "invalid": [
+    "股价在20日均线下方，属左侧，需等站上均线确认"
+   ],
+   "sources": [
+    {
+     "type": "公告",
+     "title": "上海亚虹模具股份有限公司关于上海飞科投资有限公司要约收购公司股份的第一次提示性公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692466.PDF",
+     "time": "2026-11-28 00:00",
+     "source": ""
+    }
+   ],
+   "days": 3,
+   "persist": 1.0,
+   "veto": "",
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.522,
+     "e_up": 2.48,
+     "e_down": 2.57,
+     "ev": 0.07,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.522,
+      "pct": 2.48
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.52,
+     "e_up": 4.3,
+     "e_down": 4.45,
+     "ev": 0.1,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.52,
+      "pct": 4.3
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.517,
+     "e_up": 7.85,
+     "e_down": 8.13,
+     "ev": 0.14,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.517,
+      "pct": 7.85
+     }
+    }
+   },
+   "event_score_eff": 83.5,
+   "cycle": 0.5,
+   "confirm": "fail",
+   "events": [
+    "并购重组/资产注入"
+   ],
+   "event_key": "ma_reorg",
+   "trigger": "announcement",
+   "news_score": null,
+   "news_label": null
+  }
+ ],
+ "all_scored": [
+  {
+   "code": "03816",
+   "name": "ＫＦＭ金德",
+   "market": "HK",
+   "mktcap": 19.0,
+   "p_up": 0.667,
+   "ev": 3.81,
+   "event": "ma_reorg",
+   "chg": 6.17,
+   "chg3": 14.67,
+   "ma": 0.226,
+   "fade": 3.24,
+   "atr": 7.646,
+   "amt": null,
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 6.17%，3 日累计 +14.7%，距20日均线 +0.2%，在均线上方，量能持平，20日振幅均值 7.6%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 36% 处（日内最高 +9.4%、收 +6.2%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.677,
+     "e_up": 6.64,
+     "e_down": 6.12,
+     "ev": 2.52,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.677,
+      "pct": 6.64
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.652,
+     "e_up": 11.49,
+     "e_down": 10.6,
+     "ev": 3.81,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.652,
+      "pct": 11.49
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.61,
+     "e_up": 20.99,
+     "e_down": 19.34,
+     "ev": 5.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.61,
+      "pct": 20.99
+     }
+    }
+   }
+  },
+  {
+   "code": "688378",
+   "name": "奥来德",
+   "market": "A",
+   "mktcap": 96.4,
+   "p_up": 0.557,
+   "ev": 1.83,
+   "event": "major_order",
+   "chg": 5.87,
+   "chg3": 18.75,
+   "ma": 1.34,
+   "fade": 3.39,
+   "atr": 8.535,
+   "amt": null,
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 6.04%，3 日累计 +18.8%，距20日均线 +1.3%，在均线上方，量能持平，20日振幅均值 8.5%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 64% 处（日内最高 +9.3%、收 +5.9%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.565,
+     "e_up": 7.35,
+     "e_down": 6.83,
+     "ev": 1.18,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.565,
+      "pct": 7.35
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.556,
+     "e_up": 12.72,
+     "e_down": 11.83,
+     "ev": 1.83,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.556,
+      "pct": 12.72
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.542,
+     "e_up": 23.23,
+     "e_down": 21.59,
+     "ev": 2.71,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.542,
+      "pct": 23.23
+     }
+    }
+   }
+  },
+  {
+   "code": "688009",
+   "name": "中国通号",
+   "market": "A",
+   "mktcap": 553.9,
+   "p_up": 0.7,
+   "ev": 1.3,
+   "event": "major_order",
+   "chg": 0.96,
+   "chg3": 0.58,
+   "ma": 2.785,
+   "fade": 0.0,
+   "atr": 2.31,
+   "amt": null,
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.77%，3 日累计 +0.6%，距20日均线 +2.8%，在均线上方，量能持平，20日振幅均值 2.3%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 100% 处（日内最高 +1.0%、收 +1.0%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.7,
+     "e_up": 1.99,
+     "e_down": 1.85,
+     "ev": 0.84,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.7,
+      "pct": 1.99
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.678,
+     "e_up": 3.44,
+     "e_down": 3.2,
+     "ev": 1.3,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.678,
+      "pct": 3.44
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.628,
+     "e_up": 6.29,
+     "e_down": 5.84,
+     "ev": 1.77,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.628,
+      "pct": 6.29
+     }
+    }
+   }
+  },
+  {
+   "code": "002655",
+   "name": "共达电声",
+   "market": "A",
+   "mktcap": 102.6,
+   "p_up": 0.565,
+   "ev": 1.28,
+   "event": "buyback_hold",
+   "chg": 2.27,
+   "chg3": 14.57,
+   "ma": 7.26,
+   "fade": 2.67,
+   "atr": 7.983,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 2.27%，3 日累计 +14.6%，距20日均线 +7.3%，在均线上方，量能持平，20日振幅均值 8.0%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 46% 处（日内最高 +5.0%、收 +2.3%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.565,
+     "e_up": 6.44,
+     "e_down": 6.39,
+     "ev": 0.86,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.565,
+      "pct": 6.44
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.555,
+     "e_up": 11.15,
+     "e_down": 11.06,
+     "ev": 1.28,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.555,
+      "pct": 11.15
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.539,
+     "e_up": 20.36,
+     "e_down": 20.19,
+     "ev": 1.67,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.539,
+      "pct": 20.36
+     }
+    }
+   }
+  },
+  {
+   "code": "603360",
+   "name": "百傲化学",
+   "market": "A",
+   "mktcap": 82.1,
+   "p_up": 0.578,
+   "ev": 1.19,
+   "event": "buyback_hold",
+   "chg": -2.52,
+   "chg3": 9.94,
+   "ma": 15.362,
+   "fade": 1.68,
+   "atr": 6.201,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -2.43%，3 日累计 +9.9%，距20日均线 +15.4%，在均线上方，放量，20日振幅均值 6.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 62% 处（日内最高 -0.8%、收 -2.5%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.578,
+     "e_up": 5.0,
+     "e_down": 4.96,
+     "ev": 0.8,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.578,
+      "pct": 5.0
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.567,
+     "e_up": 8.66,
+     "e_down": 8.59,
+     "ev": 1.19,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.567,
+      "pct": 8.66
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.547,
+     "e_up": 15.81,
+     "e_down": 15.69,
+     "ev": 1.55,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.547,
+      "pct": 15.81
+     }
+    }
+   }
+  },
+  {
+   "code": "603281",
+   "name": "江瀚新材",
+   "market": "A",
+   "mktcap": 85.6,
+   "p_up": 0.616,
+   "ev": 1.01,
+   "event": "buyback_hold",
+   "chg": 3.18,
+   "chg3": 9.32,
+   "ma": 1.697,
+   "fade": 1.62,
+   "atr": 3.606,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 2.99%，3 日累计 +9.3%，距20日均线 +1.7%，在均线上方，量能持平，20日振幅均值 3.6%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 59% 处（日内最高 +4.8%、收 +3.2%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.616,
+     "e_up": 2.91,
+     "e_down": 2.88,
+     "ev": 0.68,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.616,
+      "pct": 2.91
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.598,
+     "e_up": 5.04,
+     "e_down": 5.0,
+     "ev": 1.01,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.598,
+      "pct": 5.04
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.569,
+     "e_up": 9.2,
+     "e_down": 9.12,
+     "ev": 1.31,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.569,
+      "pct": 9.2
+     }
+    }
+   }
+  },
+  {
+   "code": "301270",
+   "name": "汉仪股份",
+   "market": "A",
+   "mktcap": 27.5,
+   "p_up": 0.579,
+   "ev": 1.0,
+   "event": "buyback_hold",
+   "chg": 1.29,
+   "chg3": 13.44,
+   "ma": 3.963,
+   "fade": 0.92,
+   "atr": 5.211,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 1.29%，3 日累计 +13.4%，距20日均线 +4.0%，在均线上方，量能持平，20日振幅均值 5.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 73% 处（日内最高 +2.2%、收 +1.3%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.579,
+     "e_up": 4.2,
+     "e_down": 4.17,
+     "ev": 0.68,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.579,
+      "pct": 4.2
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.567,
+     "e_up": 7.28,
+     "e_down": 7.22,
+     "ev": 1.0,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.567,
+      "pct": 7.28
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.547,
+     "e_up": 13.29,
+     "e_down": 13.18,
+     "ev": 1.31,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.547,
+      "pct": 13.29
+     }
+    }
+   }
+  },
+  {
+   "code": "03969",
+   "name": "中國通號",
+   "market": "HK",
+   "mktcap": 291.3,
+   "p_up": 0.674,
+   "ev": 0.95,
+   "event": "major_order",
+   "chg": 0.17,
+   "chg3": 3.46,
+   "ma": 2.441,
+   "fade": 0.84,
+   "atr": 1.884,
+   "amt": null,
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.17%，3 日累计 +3.5%，距20日均线 +2.4%，在均线上方，量能持平，20日振幅均值 1.9%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 38% 处（日内最高 +1.0%、收 +0.2%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.682,
+     "e_up": 1.62,
+     "e_down": 1.51,
+     "ev": 0.63,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.682,
+      "pct": 1.62
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.656,
+     "e_up": 2.81,
+     "e_down": 2.61,
+     "ev": 0.95,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.656,
+      "pct": 2.81
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.613,
+     "e_up": 5.13,
+     "e_down": 4.76,
+     "ev": 1.3,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.613,
+      "pct": 5.13
+     }
+    }
+   }
+  },
+  {
+   "code": "300248",
+   "name": "新开普",
+   "market": "A",
+   "mktcap": 36.6,
+   "p_up": 0.558,
+   "ev": 0.6,
+   "event": "buyback_hold",
+   "chg": 2.26,
+   "chg3": 11.59,
+   "ma": 0.7,
+   "fade": 0.8,
+   "atr": 4.168,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 1.99%，3 日累计 +11.6%，距20日均线 +0.7%，在均线上方，量能持平，20日振幅均值 4.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 79% 处（日内最高 +3.0%、收 +2.3%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.558,
+     "e_up": 3.36,
+     "e_down": 3.33,
+     "ev": 0.41,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.558,
+      "pct": 3.36
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.55,
+     "e_up": 5.82,
+     "e_down": 5.78,
+     "ev": 0.6,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.55,
+      "pct": 5.82
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 10.63,
+     "e_down": 10.54,
+     "ev": 0.79,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 10.63
+     }
+    }
+   }
+  },
+  {
+   "code": "603797",
+   "name": "联泰环保",
+   "market": "A",
+   "mktcap": 20.3,
+   "p_up": 0.542,
+   "ev": 0.48,
+   "event": "ma_reorg",
+   "chg": -1.67,
+   "chg3": 5.69,
+   "ma": -7.349,
+   "fade": 2.51,
+   "atr": 4.723,
+   "amt": null,
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -1.95%，3 日累计 +5.7%，距20日均线 -7.3%，在均线下方，量能持平，20日振幅均值 4.7%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 31% 处（日内最高 +0.8%、收 -1.7%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.552,
+     "e_up": 3.65,
+     "e_down": 3.78,
+     "ev": 0.32,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.552,
+      "pct": 3.65
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.546,
+     "e_up": 6.32,
+     "e_down": 6.54,
+     "ev": 0.48,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.546,
+      "pct": 6.32
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 11.54,
+     "e_down": 11.95,
+     "ev": 0.62,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 11.54
+     }
+    }
+   }
+  },
+  {
+   "code": "000037",
+   "name": "深南电A",
+   "market": "A",
+   "mktcap": 46.1,
+   "p_up": 0.542,
+   "ev": 0.41,
+   "event": "ma_reorg",
+   "chg": 0.13,
+   "chg3": 4.65,
+   "ma": -5.497,
+   "fade": 1.05,
+   "atr": 4.102,
+   "amt": null,
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.13%，3 日累计 +4.7%，距20日均线 -5.5%，在均线下方，量能持平，20日振幅均值 4.1%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 38% 处（日内最高 +1.2%、收 +0.1%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.552,
+     "e_up": 3.17,
+     "e_down": 3.28,
+     "ev": 0.28,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.552,
+      "pct": 3.17
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.546,
+     "e_up": 5.49,
+     "e_down": 5.68,
+     "ev": 0.41,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.546,
+      "pct": 5.49
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 10.02,
+     "e_down": 10.38,
+     "ev": 0.54,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 10.02
+     }
+    }
+   }
+  },
+  {
+   "code": "002080",
+   "name": "中材科技",
+   "market": "A",
+   "mktcap": 604.6,
+   "p_up": 0.525,
+   "ev": 0.41,
+   "event": "buyback_hold",
+   "chg": 3.57,
+   "chg3": 15.32,
+   "ma": 6.355,
+   "fade": 1.27,
+   "atr": 6.207,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 3.57%，3 日累计 +15.3%，距20日均线 +6.4%，在均线上方，量能持平，20日振幅均值 6.2%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 73% 处（日内最高 +4.8%、收 +3.6%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 5.01,
+     "e_down": 4.97,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 5.01
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.521,
+     "e_up": 8.67,
+     "e_down": 8.6,
+     "ev": 0.41,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.521,
+      "pct": 8.67
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.515,
+     "e_up": 15.83,
+     "e_down": 15.7,
+     "ev": 0.54,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.515,
+      "pct": 15.83
+     }
+    }
+   }
+  },
+  {
+   "code": "300319",
+   "name": "麦捷科技",
+   "market": "A",
+   "mktcap": 122.3,
+   "p_up": 0.525,
+   "ev": 0.4,
+   "event": "buyback_hold",
+   "chg": 1.77,
+   "chg3": 16.47,
+   "ma": 2.849,
+   "fade": 1.92,
+   "atr": 6.07,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 1.7%，3 日累计 +16.5%，距20日均线 +2.8%，在均线上方，量能持平，20日振幅均值 6.1%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 49% 处（日内最高 +3.7%、收 +1.8%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 4.9,
+     "e_down": 4.86,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 4.9
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.521,
+     "e_up": 8.48,
+     "e_down": 8.41,
+     "ev": 0.4,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.521,
+      "pct": 8.48
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.515,
+     "e_up": 15.48,
+     "e_down": 15.36,
+     "ev": 0.53,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.515,
+      "pct": 15.48
+     }
+    }
+   }
+  },
+  {
+   "code": "601688",
+   "name": "华泰证券",
+   "market": "A",
+   "mktcap": 1589.6,
+   "p_up": 0.553,
+   "ev": 0.31,
+   "event": "news_catalyst",
+   "chg": 0.23,
+   "chg3": 3.65,
+   "ma": 1.293,
+   "fade": 0.34,
+   "atr": 2.128,
+   "amt": null,
+   "reasons": [
+    "新闻驱动：半导体/芯片（华尔街见闻快讯，2026-11-30 08:07）",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.17%，3 日累计 +3.6%，距20日均线 +1.3%，在均线上方，量能持平，20日振幅均值 2.1%",
+    "续期：事件持续性 0.2/1.0，当日收盘位于振幅 79% 处（日内最高 +0.6%、收 +0.2%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.547,
+     "e_up": 1.79,
+     "e_down": 1.7,
+     "ev": 0.21,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.547,
+      "pct": 1.79
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.539,
+     "e_up": 3.09,
+     "e_down": 2.95,
+     "ev": 0.31,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.539,
+      "pct": 3.09
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.526,
+     "e_up": 5.65,
+     "e_down": 5.38,
+     "ev": 0.42,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.526,
+      "pct": 5.65
+     }
+    }
+   }
+  },
+  {
+   "code": "02238",
+   "name": "廣汽集團",
+   "market": "HK",
+   "mktcap": 171.2,
+   "p_up": 0.542,
+   "ev": 0.25,
+   "event": "ma_reorg",
+   "chg": 0.0,
+   "chg3": 3.7,
+   "ma": -4.537,
+   "fade": 1.1,
+   "atr": 2.51,
+   "amt": null,
+   "reasons": [
+    "公告事件：并购重组/资产注入、定增/配售/可转债进展",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.27%，3 日累计 +3.7%，距20日均线 -4.5%，在均线下方，量能持平，20日振幅均值 2.5%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 20% 处（日内最高 +1.1%、收 +0.0%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.552,
+     "e_up": 1.94,
+     "e_down": 2.01,
+     "ev": 0.17,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.552,
+      "pct": 1.94
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.546,
+     "e_up": 3.36,
+     "e_down": 3.48,
+     "ev": 0.25,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.546,
+      "pct": 3.36
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.535,
+     "e_up": 6.13,
+     "e_down": 6.35,
+     "ev": 0.33,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.535,
+      "pct": 6.13
+     }
+    }
+   }
+  },
+  {
+   "code": "002528",
+   "name": "*ST英飞",
+   "market": "A",
+   "mktcap": 62.0,
+   "p_up": 0.515,
+   "ev": 0.2,
+   "event": "lawsuit_debt",
+   "chg": -1.15,
+   "chg3": -5.66,
+   "ma": -5.897,
+   "fade": 1.91,
+   "atr": 5.246,
+   "amt": null,
+   "reasons": [
+    "公告事件：诉讼/债务/重整风险、并购重组/资产注入、立案/处罚/问询",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -1.15%，3 日累计 -5.7%，距20日均线 -5.9%，在均线下方，量能持平，20日振幅均值 5.2%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 33% 处（日内最高 +0.8%、收 -1.1%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.525,
+     "e_up": 4.05,
+     "e_down": 4.2,
+     "ev": 0.13,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.525,
+      "pct": 4.05
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.523,
+     "e_up": 7.02,
+     "e_down": 7.27,
+     "ev": 0.2,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.523,
+      "pct": 7.02
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.519,
+     "e_up": 12.82,
+     "e_down": 13.27,
+     "ev": 0.27,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.519,
+      "pct": 12.82
+     }
+    }
+   }
+  },
+  {
+   "code": "600380",
+   "name": "健康元",
+   "market": "A",
+   "mktcap": 184.4,
+   "p_up": 0.537,
+   "ev": 0.15,
+   "event": "drug_approval",
+   "chg": -2.8,
+   "chg3": -1.37,
+   "ma": -2.467,
+   "fade": 2.6,
+   "atr": 2.303,
+   "amt": null,
+   "reasons": [
+    "公告事件：药品/器械获批",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -2.8%，3 日累计 -1.4%，距20日均线 -2.5%，在均线下方，量能持平，20日振幅均值 2.3%",
+    "续期：事件持续性 0.8/1.0，当日收盘位于振幅 45% 处（日内最高 -0.2%、收 -2.8%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.543,
+     "e_up": 1.74,
+     "e_down": 1.84,
+     "ev": 0.1,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.543,
+      "pct": 1.74
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.538,
+     "e_up": 3.02,
+     "e_down": 3.19,
+     "ev": 0.15,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.538,
+      "pct": 3.02
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.528,
+     "e_up": 5.51,
+     "e_down": 5.83,
+     "ev": 0.16,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.528,
+      "pct": 5.51
+     }
+    }
+   }
+  },
+  {
+   "code": "603159",
+   "name": "上海亚虹",
+   "market": "A",
+   "mktcap": 26.6,
+   "p_up": 0.512,
+   "ev": 0.1,
+   "event": "ma_reorg",
+   "chg": -2.42,
+   "chg3": 1.77,
+   "ma": -3.361,
+   "fade": 2.57,
+   "atr": 3.214,
+   "amt": null,
+   "reasons": [
+    "公告事件：并购重组/资产注入",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -2.37%，3 日累计 +1.8%，距20日均线 -3.4%，在均线下方，量能持平，20日振幅均值 3.2%",
+    "续期：事件持续性 1.0/1.0，当日收盘位于振幅 0% 处（日内最高 +0.1%、收 -2.4%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.522,
+     "e_up": 2.48,
+     "e_down": 2.57,
+     "ev": 0.07,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.522,
+      "pct": 2.48
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.52,
+     "e_up": 4.3,
+     "e_down": 4.45,
+     "ev": 0.1,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.52,
+      "pct": 4.3
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.517,
+     "e_up": 7.85,
+     "e_down": 8.13,
+     "ev": 0.14,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.517,
+      "pct": 7.85
+     }
+    }
+   }
+  },
+  {
+   "code": "301575",
+   "name": "艾芬达",
+   "market": "A",
+   "mktcap": 43.1,
+   "p_up": 0.503,
+   "ev": 0.1,
+   "event": "buyback_hold",
+   "chg": 6.05,
+   "chg3": 14.66,
+   "ma": 40.743,
+   "fade": 2.22,
+   "atr": 7.666,
+   "amt": null,
+   "reasons": [
+    "公告事件：回购/股东增持",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 6.29%，3 日累计 +14.7%，距20日均线 +40.7%，在均线上方，量能持平，20日振幅均值 7.7%",
+    "续期：事件持续性 0.5/1.0，当日收盘位于振幅 79% 处（日内最高 +8.3%、收 +6.0%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.503,
+     "e_up": 6.18,
+     "e_down": 6.13,
+     "ev": 0.07,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.503,
+      "pct": 6.18
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.503,
+     "e_up": 10.71,
+     "e_down": 10.62,
+     "ev": 0.1,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.503,
+      "pct": 10.71
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.502,
+     "e_up": 19.55,
+     "e_down": 19.39,
+     "ev": 0.16,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.502,
+      "pct": 19.55
+     }
+    }
+   }
+  },
+  {
+   "code": "300880",
+   "name": "迦南智能",
+   "market": "A",
+   "mktcap": 26.4,
+   "p_up": 0.504,
+   "ev": 0.01,
+   "event": "major_order",
+   "chg": 1.05,
+   "chg3": 7.72,
+   "ma": -7.62,
+   "fade": 1.94,
+   "atr": 5.035,
+   "amt": null,
+   "reasons": [
+    "公告事件：重大合同/中标",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.97%，3 日累计 +7.7%，距20日均线 -7.6%，在均线下方，量能持平，20日振幅均值 5.0%",
+    "续期：事件持续性 0.9/1.0，当日收盘位于振幅 46% 处（日内最高 +3.0%、收 +1.1%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.512,
+     "e_up": 3.86,
+     "e_down": 4.03,
+     "ev": 0.01,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.512,
+      "pct": 3.86
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.512,
+     "e_up": 6.68,
+     "e_down": 6.98,
+     "ev": 0.01,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.512,
+      "pct": 6.68
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.511,
+     "e_up": 12.19,
+     "e_down": 12.74,
+     "ev": -0.01,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.511,
+      "pct": 12.19
+     }
+    }
+   }
+  },
+  {
+   "code": "000513",
+   "name": "丽珠集团",
+   "market": "A",
+   "mktcap": 260.8,
+   "p_up": 0.51,
+   "ev": 0.0,
+   "event": "drug_approval",
+   "chg": -0.34,
+   "chg3": 0.14,
+   "ma": -1.369,
+   "fade": 0.34,
+   "atr": 2.887,
+   "amt": null,
+   "reasons": [
+    "公告事件：药品/器械获批",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 -0.51%，3 日累计 +0.1%，距20日均线 -1.4%，在均线下方，量能持平，20日振幅均值 2.9%",
+    "续期：事件持续性 0.8/1.0，当日收盘位于振幅 82% 处（日内最高 +0.0%、收 -0.3%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.516,
+     "e_up": 2.18,
+     "e_down": 2.31,
+     "ev": 0.01,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.516,
+      "pct": 2.18
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.515,
+     "e_up": 3.78,
+     "e_down": 4.0,
+     "ev": 0.0,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.515,
+      "pct": 3.78
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.512,
+     "e_up": 6.9,
+     "e_down": 7.3,
+     "ev": -0.03,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.512,
+      "pct": 6.9
+     }
+    }
+   }
+  },
+  {
+   "code": "300595",
+   "name": "欧普康视",
+   "market": "A",
+   "mktcap": 87.6,
+   "p_up": 0.506,
+   "ev": -0.02,
+   "event": "drug_approval",
+   "chg": 0.72,
+   "chg3": 4.59,
+   "ma": -2.766,
+   "fade": 0.82,
+   "atr": 2.871,
+   "amt": null,
+   "reasons": [
+    "公告事件：药品/器械获批",
+    "行业印证：当日无同行业强信号，纯公司级事件",
+    "量价：当日涨跌 0.72%，3 日累计 +4.6%，距20日均线 -2.8%，在均线下方，量能持平，20日振幅均值 2.9%",
+    "续期：事件持续性 0.8/1.0，当日收盘位于振幅 64% 处（日内最高 +1.5%、收 +0.7%，无冲高回落）"
+   ],
+   "horizons": {
+    "1": {
+     "days": 1,
+     "p_up": 0.512,
+     "e_up": 2.17,
+     "e_down": 2.3,
+     "ev": -0.01,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.512,
+      "pct": 2.17
+     }
+    },
+    "3": {
+     "days": 3,
+     "p_up": 0.511,
+     "e_up": 3.76,
+     "e_down": 3.98,
+     "ev": -0.02,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.511,
+      "pct": 3.76
+     }
+    },
+    "10": {
+     "days": 10,
+     "p_up": 0.51,
+     "e_up": 6.86,
+     "e_down": 7.26,
+     "ev": -0.06,
+     "likely": {
+      "dir": "涨",
+      "prob": 0.51,
+      "pct": 6.86
+     }
+    }
+   }
+  }
+ ],
+ "data_gaps": []
+}
