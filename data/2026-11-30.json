@@ -7,11 +7,11 @@
   "end": "2026-11-30 05:00"
  },
  "counts": {
-  "raw_A": 2001,
-  "raw_HK": 856,
-  "event_flagged": 290,
-  "assessed": 203,
-  "news_seeds": 51,
+  "raw_A": 2211,
+  "raw_HK": 1251,
+  "event_flagged": 306,
+  "assessed": 215,
+  "news_seeds": 60,
   "candidates": 8
  },
  "candidates": [
@@ -51,15 +51,15 @@
    "quote": {
     "price": 46.38,
     "chg_pct": 20.0,
-    "turnover_wan": 83001.0,
+    "turnover_wan": 89496.0,
     "mktcap_yi": 187.2,
     "pe": 275.12,
     "pb": null,
     "industry": null
    },
-   "final_score": 108.0,
+   "final_score": 98.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -93,17 +93,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 1.825,
-    "chg_pct": 0.27,
-    "turnover_wan": 372.0,
-    "mktcap_yi": 186.1,
-    "pe": -1.91,
+    "price": 1.84,
+    "chg_pct": 1.1,
+    "turnover_wan": 1038.0,
+    "mktcap_yi": 187.6,
+    "pe": -1.93,
     "pb": null,
     "industry": null
    },
-   "final_score": 108.0,
+   "final_score": 98.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -133,15 +133,15 @@
    "quote": {
     "price": 3.51,
     "chg_pct": 10.03,
-    "turnover_wan": 35944.0,
+    "turnover_wan": 36762.0,
     "mktcap_yi": 83.4,
     "pe": 300.63,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -168,17 +168,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 7.65,
-    "chg_pct": 0.13,
-    "turnover_wan": 2316.0,
-    "mktcap_yi": 46.1,
-    "pe": 25.06,
+    "price": 7.8,
+    "chg_pct": 2.09,
+    "turnover_wan": 6114.0,
+    "mktcap_yi": 47.0,
+    "pe": 25.55,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -205,17 +205,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 15.88,
-    "chg_pct": -2.16,
-    "turnover_wan": 2161.0,
-    "mktcap_yi": 25.4,
-    "pe": -41.31,
+    "price": 16.13,
+    "chg_pct": -0.62,
+    "turnover_wan": 5092.0,
+    "mktcap_yi": 25.8,
+    "pe": -41.96,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -250,9 +250,9 @@
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -281,15 +281,15 @@
    "quote": {
     "price": 3.44,
     "chg_pct": 6.17,
-    "turnover_wan": 71.0,
+    "turnover_wan": 132.0,
     "mktcap_yi": 20.6,
     "pe": 25.28,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -316,17 +316,17 @@
    ],
    "score": 85,
    "quote": {
-    "price": 2.99,
-    "chg_pct": 0.17,
-    "turnover_wan": 90.0,
-    "mktcap_yi": 316.6,
-    "pe": 7.76,
+    "price": 3.015,
+    "chg_pct": 1.01,
+    "turnover_wan": 873.0,
+    "mktcap_yi": 319.3,
+    "pe": 7.82,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   }
@@ -356,7 +356,7 @@
    "quote": {
     "price": 1.5,
     "chg_pct": 3.45,
-    "turnover_wan": 3011.0,
+    "turnover_wan": 5511.0,
     "mktcap_yi": 16.2,
     "pe": -1.6,
     "pb": null,
@@ -386,13 +386,13 @@
     }
    ],
    "quote": {
-    "price": 1.55,
-    "chg_pct": 0.0,
-    "turnover_wan": 2076.0,
-    "mktcap_yi": 21.1,
-    "pe": -567,
-    "pb": 1.52,
-    "industry": "食品加工"
+    "price": 1.53,
+    "chg_pct": -1.29,
+    "turnover_wan": 4889.0,
+    "mktcap_yi": 20.8,
+    "pe": -3.12,
+    "pb": null,
+    "industry": null
    },
    "final_score": -50
   },
@@ -418,11 +418,11 @@
     }
    ],
    "quote": {
-    "price": 1.8,
-    "chg_pct": -1.1,
-    "turnover_wan": 1067.0,
-    "mktcap_yi": 21.2,
-    "pe": -5.3,
+    "price": 1.78,
+    "chg_pct": -2.2,
+    "turnover_wan": 2581.0,
+    "mktcap_yi": 21.0,
+    "pe": -5.24,
     "pb": null,
     "industry": null
    },
@@ -450,13 +450,13 @@
     }
    ],
    "quote": {
-    "price": 6.39,
-    "chg_pct": 0.16,
-    "turnover_wan": 955.0,
-    "mktcap_yi": 19.9,
-    "pe": 2147,
-    "pb": 1.56,
-    "industry": "通用设备"
+    "price": 6.4,
+    "chg_pct": 0.31,
+    "turnover_wan": 2163.0,
+    "mktcap_yi": 20.0,
+    "pe": 28.21,
+    "pb": null,
+    "industry": null
    },
    "final_score": -50
   },
@@ -482,13 +482,13 @@
     }
    ],
    "quote": {
-    "price": 2.88,
-    "chg_pct": 3.6,
-    "turnover_wan": 496.0,
-    "mktcap_yi": 14.6,
-    "pe": 63258,
-    "pb": 2.03,
-    "industry": "中药Ⅱ"
+    "price": 2.84,
+    "chg_pct": 2.16,
+    "turnover_wan": 1343.0,
+    "mktcap_yi": 14.4,
+    "pe": 138.38,
+    "pb": null,
+    "industry": null
    },
    "final_score": -50
   },
@@ -516,11 +516,11 @@
    "quote": {
     "price": 4.1,
     "chg_pct": 3.27,
-    "turnover_wan": 302.0,
+    "turnover_wan": 792.0,
     "mktcap_yi": 24.4,
-    "pe": -3017,
-    "pb": 5.45,
-    "industry": "装修装饰Ⅱ"
+    "pe": -12.46,
+    "pb": null,
+    "industry": null
    },
    "final_score": -50
   }
@@ -562,15 +562,15 @@
    "quote": {
     "price": 46.38,
     "chg_pct": 20.0,
-    "turnover_wan": 83001.0,
+    "turnover_wan": 89496.0,
     "mktcap_yi": 187.2,
     "pe": 275.12,
     "pb": null,
     "industry": null
    },
-   "final_score": 108.0,
+   "final_score": 98.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -604,17 +604,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 1.825,
-    "chg_pct": 0.27,
-    "turnover_wan": 372.0,
-    "mktcap_yi": 186.1,
-    "pe": -1.91,
+    "price": 1.84,
+    "chg_pct": 1.1,
+    "turnover_wan": 1038.0,
+    "mktcap_yi": 187.6,
+    "pe": -1.93,
     "pb": null,
     "industry": null
    },
-   "final_score": 108.0,
+   "final_score": 98.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -644,15 +644,15 @@
    "quote": {
     "price": 3.51,
     "chg_pct": 10.03,
-    "turnover_wan": 35944.0,
+    "turnover_wan": 36762.0,
     "mktcap_yi": 83.4,
     "pe": 300.63,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -679,17 +679,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 7.65,
-    "chg_pct": 0.13,
-    "turnover_wan": 2316.0,
-    "mktcap_yi": 46.1,
-    "pe": 25.06,
+    "price": 7.8,
+    "chg_pct": 2.09,
+    "turnover_wan": 6114.0,
+    "mktcap_yi": 47.0,
+    "pe": 25.55,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -716,17 +716,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 15.88,
-    "chg_pct": -2.16,
-    "turnover_wan": 2161.0,
-    "mktcap_yi": 25.4,
-    "pe": -41.31,
+    "price": 16.13,
+    "chg_pct": -0.62,
+    "turnover_wan": 5092.0,
+    "mktcap_yi": 25.8,
+    "pe": -41.96,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -753,17 +753,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 3.52,
-    "chg_pct": -1.95,
-    "turnover_wan": 2568.0,
-    "mktcap_yi": 20.3,
-    "pe": 15.44,
+    "price": 3.57,
+    "chg_pct": -0.56,
+    "turnover_wan": 5239.0,
+    "mktcap_yi": 20.6,
+    "pe": 15.66,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -797,15 +797,15 @@
    "quote": {
     "price": 52.79,
     "chg_pct": 10.0,
-    "turnover_wan": 4083.0,
+    "turnover_wan": 4437.0,
     "mktcap_yi": 54.0,
     "pe": -33.16,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -832,17 +832,17 @@
    ],
    "score": 92,
    "quote": {
-    "price": 18.97,
-    "chg_pct": -2.37,
-    "turnover_wan": 2194.0,
-    "mktcap_yi": 26.6,
-    "pe": -300.6,
+    "price": 19.19,
+    "chg_pct": -1.24,
+    "turnover_wan": 4337.0,
+    "mktcap_yi": 26.9,
+    "pe": -304.08,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -877,9 +877,9 @@
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -908,15 +908,15 @@
    "quote": {
     "price": 3.44,
     "chg_pct": 6.17,
-    "turnover_wan": 71.0,
+    "turnover_wan": 132.0,
     "mktcap_yi": 20.6,
     "pe": 25.28,
     "pb": null,
     "industry": null
    },
-   "final_score": 102.0,
+   "final_score": 92.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -945,15 +945,15 @@
    "quote": {
     "price": 23.49,
     "chg_pct": 10.02,
-    "turnover_wan": 117775.0,
+    "turnover_wan": 122102.0,
     "mktcap_yi": 238.8,
     "pe": 37.74,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -980,17 +980,17 @@
    ],
    "score": 85,
    "quote": {
-    "price": 29.37,
-    "chg_pct": -0.51,
-    "turnover_wan": 9158.0,
-    "mktcap_yi": 260.8,
-    "pe": 16.75,
+    "price": 29.32,
+    "chg_pct": -0.68,
+    "turnover_wan": 19891.0,
+    "mktcap_yi": 260.3,
+    "pe": 16.72,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1017,17 +1017,17 @@
    ],
    "score": 85,
    "quote": {
-    "price": 3.63,
-    "chg_pct": -0.82,
-    "turnover_wan": 4862.0,
-    "mktcap_yi": 107.2,
-    "pe": 53.91,
+    "price": 3.71,
+    "chg_pct": 1.37,
+    "turnover_wan": 12248.0,
+    "mktcap_yi": 109.5,
+    "pe": 55.1,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1054,17 +1054,17 @@
    ],
    "score": 85,
    "quote": {
-    "price": 5.23,
-    "chg_pct": 0.77,
-    "turnover_wan": 8918.0,
-    "mktcap_yi": 553.9,
-    "pe": 16.18,
+    "price": 5.19,
+    "chg_pct": 0.0,
+    "turnover_wan": 20970.0,
+    "mktcap_yi": 549.6,
+    "pe": 16.06,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1091,17 +1091,17 @@
    ],
    "score": 85,
    "quote": {
-    "price": 59.2,
-    "chg_pct": -1.15,
-    "turnover_wan": 6381.0,
-    "mktcap_yi": 236.8,
-    "pe": -411.02,
+    "price": 62.12,
+    "chg_pct": 3.72,
+    "turnover_wan": 17782.0,
+    "mktcap_yi": 248.5,
+    "pe": -431.29,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1128,461 +1128,17 @@
    ],
    "score": 85,
    "quote": {
-    "price": 10.08,
-    "chg_pct": -2.8,
-    "turnover_wan": 12990.0,
-    "mktcap_yi": 184.4,
-    "pe": 16.31,
+    "price": 10.13,
+    "chg_pct": -2.31,
+    "turnover_wan": 27356.0,
+    "mktcap_yi": 185.3,
+    "pe": 16.39,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "600420",
-   "name": "国药现代",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于获得药品注册证书的公告",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225691661.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 7.51,
-    "chg_pct": -0.92,
-    "turnover_wan": 2860.0,
-    "mktcap_yi": 100.7,
-    "pe": 22.31,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "HK",
-   "code": "03969",
-   "name": "中國通號",
-   "events": {
-    "major_order": {
-     "name": "重大合同/中标",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "軌道交通市場重要項目中標公告",
-     "time": "2026-11-27 20:42",
-     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701682_c.pdf"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 2.99,
-    "chg_pct": 0.17,
-    "turnover_wan": 90.0,
-    "mktcap_yi": 316.6,
-    "pe": 7.76,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "000931",
-   "name": "中 关 村",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于下属公司北京华素盐酸丁螺环酮片通过一致性评价的公告",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693045.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 3.38,
-    "chg_pct": 0.3,
-    "turnover_wan": 1380.0,
-    "mktcap_yi": 25.5,
-    "pe": -51.3,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "002004",
-   "name": "华邦健康",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于全资子公司获得《药品注册证书》的公告",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692156.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 4.07,
-    "chg_pct": -1.93,
-    "turnover_wan": 8572.0,
-    "mktcap_yi": 80.6,
-    "pe": 14.08,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "300439",
-   "name": "美康生物",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于公司取得医疗器械注册证的公告",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692096.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 8.6,
-    "chg_pct": 0.58,
-    "turnover_wan": 1331.0,
-    "mktcap_yi": 33.0,
-    "pe": 32.84,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "002973",
-   "name": "侨银股份",
-   "events": {
-    "major_order": {
-     "name": "重大合同/中标",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于收到约4273万元广东省珠海市2026-2029年斗门区中转站管护和垃圾压缩转运服务项目中标通知书的公告",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225691956.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 8.29,
-    "chg_pct": -0.12,
-    "turnover_wan": 2418.0,
-    "mktcap_yi": 33.9,
-    "pe": 30.04,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "300595",
-   "name": "欧普康视",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于获得医疗器械注册证的公告",
-     "time": "2026-11-27 16:56",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225692101.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 9.79,
-    "chg_pct": 0.72,
-    "turnover_wan": 4062.0,
-    "mktcap_yi": 87.6,
-    "pe": 19.88,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "300948",
-   "name": "冠中生态",
-   "events": {
-    "major_order": {
-     "name": "重大合同/中标",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于日常经营重大合同的进展公告",
-     "time": "2026-11-27 16:46",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225692010.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 12.41,
-    "chg_pct": 1.22,
-    "turnover_wan": 3568.0,
-    "mktcap_yi": 20.4,
-    "pe": -36.86,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "300194",
-   "name": "福安药业",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于子公司收到药品注册证书的公告",
-     "time": "2026-11-27 16:08",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225691689.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 3.33,
-    "chg_pct": -0.6,
-    "turnover_wan": 2730.0,
-    "mktcap_yi": 39.6,
-    "pe": 114.02,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "300880",
-   "name": "迦南智能",
-   "events": {
-    "major_order": {
-     "name": "重大合同/中标",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于签署战略合作框架协议的公告",
-     "time": "2026-11-27 15:58",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225691690.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 13.52,
-    "chg_pct": 0.97,
-    "turnover_wan": 1857.0,
-    "mktcap_yi": 26.4,
-    "pe": 53.12,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "605199",
-   "name": "ST葫芦娃",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "海南葫芦娃药业集团股份有限公司关于获得沙库巴曲缬沙坦钠片药品注册证书的公告",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693857.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 4.91,
-    "chg_pct": 0.2,
-    "turnover_wan": 318.0,
-    "mktcap_yi": 19.6,
-    "pe": -4.66,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "603429",
-   "name": "*ST集友",
-   "events": {
-    "drug_approval": {
-     "name": "药品/器械获批",
-     "score": 85,
-     "dir": "pos",
-     "tier": "S"
-    }
-   },
-   "pos": 85,
-   "neg": 0,
-   "links": [
-    {
-     "title": "集友股份关于控股孙公司获得药品注册证书的公告",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692221.PDF"
-    }
-   ],
-   "score": 85,
-   "quote": {
-    "price": 5.98,
-    "chg_pct": 3.28,
-    "turnover_wan": 721.0,
-    "mktcap_yi": 31.4,
-    "pe": -83.88,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 95.0,
-   "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1609,17 +1165,461 @@
    ],
    "score": 85,
    "quote": {
-    "price": 36.86,
-    "chg_pct": 6.04,
-    "turnover_wan": 32832.0,
-    "mktcap_yi": 96.4,
-    "pe": 43.14,
+    "price": 39.67,
+    "chg_pct": 14.13,
+    "turnover_wan": 66431.0,
+    "mktcap_yi": 103.7,
+    "pe": 46.43,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600420",
+   "name": "国药现代",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于获得药品注册证书的公告",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225691661.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 7.59,
+    "chg_pct": 0.13,
+    "turnover_wan": 6529.0,
+    "mktcap_yi": 101.8,
+    "pe": 22.55,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "03969",
+   "name": "中國通號",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "軌道交通市場重要項目中標公告",
+     "time": "2026-11-27 20:42",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701682_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 3.015,
+    "chg_pct": 1.01,
+    "turnover_wan": 873.0,
+    "mktcap_yi": 319.3,
+    "pe": 7.82,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000931",
+   "name": "中 关 村",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于下属公司北京华素盐酸丁螺环酮片通过一致性评价的公告",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693045.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 3.45,
+    "chg_pct": 2.37,
+    "turnover_wan": 3101.0,
+    "mktcap_yi": 26.0,
+    "pe": -52.36,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002004",
+   "name": "华邦健康",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于全资子公司获得《药品注册证书》的公告",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692156.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 4.13,
+    "chg_pct": -0.48,
+    "turnover_wan": 25143.0,
+    "mktcap_yi": 81.8,
+    "pe": 14.29,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300439",
+   "name": "美康生物",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司取得医疗器械注册证的公告",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692096.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.78,
+    "chg_pct": 2.69,
+    "turnover_wan": 3030.0,
+    "mktcap_yi": 33.7,
+    "pe": 33.53,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002973",
+   "name": "侨银股份",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于收到约4273万元广东省珠海市2026-2029年斗门区中转站管护和垃圾压缩转运服务项目中标通知书的公告",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225691956.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.5,
+    "chg_pct": 2.41,
+    "turnover_wan": 6476.0,
+    "mktcap_yi": 34.8,
+    "pe": 30.8,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300595",
+   "name": "欧普康视",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于获得医疗器械注册证的公告",
+     "time": "2026-11-27 16:56",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225692101.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 9.9,
+    "chg_pct": 1.85,
+    "turnover_wan": 8886.0,
+    "mktcap_yi": 88.5,
+    "pe": 20.1,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300948",
+   "name": "冠中生态",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于日常经营重大合同的进展公告",
+     "time": "2026-11-27 16:46",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225692010.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 12.62,
+    "chg_pct": 2.94,
+    "turnover_wan": 9057.0,
+    "mktcap_yi": 20.7,
+    "pe": -37.49,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300194",
+   "name": "福安药业",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于子公司收到药品注册证书的公告",
+     "time": "2026-11-27 16:08",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225691689.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 3.37,
+    "chg_pct": 0.6,
+    "turnover_wan": 5770.0,
+    "mktcap_yi": 40.1,
+    "pe": 115.39,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300880",
+   "name": "迦南智能",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于签署战略合作框架协议的公告",
+     "time": "2026-11-27 15:58",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225691690.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 13.88,
+    "chg_pct": 3.66,
+    "turnover_wan": 4196.0,
+    "mktcap_yi": 27.1,
+    "pe": 54.53,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "605199",
+   "name": "ST葫芦娃",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "海南葫芦娃药业集团股份有限公司关于获得沙库巴曲缬沙坦钠片药品注册证书的公告",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693857.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 4.97,
+    "chg_pct": 1.43,
+    "turnover_wan": 740.0,
+    "mktcap_yi": 19.9,
+    "pe": -4.72,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603429",
+   "name": "*ST集友",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "集友股份关于控股孙公司获得药品注册证书的公告",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692221.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 5.88,
+    "chg_pct": 1.55,
+    "turnover_wan": 1425.0,
+    "mktcap_yi": 30.8,
+    "pe": -82.48,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1646,17 +1646,17 @@
    ],
    "score": 85,
    "quote": {
-    "price": 1.59,
-    "chg_pct": 0.63,
-    "turnover_wan": 380.0,
-    "mktcap_yi": 46.9,
-    "pe": 10.21,
+    "price": 1.64,
+    "chg_pct": 3.8,
+    "turnover_wan": 1375.0,
+    "mktcap_yi": 48.4,
+    "pe": 10.53,
     "pb": null,
     "industry": null
    },
-   "final_score": 95.0,
+   "final_score": 85.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1699,17 +1699,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 307.02,
-    "chg_pct": 0.66,
-    "turnover_wan": 149140.0,
-    "mktcap_yi": 1443.1,
-    "pe": -602.39,
+    "price": 317.9,
+    "chg_pct": 4.23,
+    "turnover_wan": 256096.0,
+    "mktcap_yi": 1494.2,
+    "pe": -623.73,
     "pb": null,
     "industry": null
    },
-   "final_score": 90.0,
+   "final_score": 80.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -1748,17 +1748,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 83.07,
-    "chg_pct": -7.91,
-    "turnover_wan": 83684.0,
-    "mktcap_yi": 366.4,
-    "pe": 32.1,
+    "price": 88.0,
+    "chg_pct": -2.45,
+    "turnover_wan": 185783.0,
+    "mktcap_yi": 388.1,
+    "pe": 34.0,
     "pb": null,
     "industry": null
    },
-   "final_score": 90.0,
+   "final_score": 80.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -1797,17 +1797,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 10.14,
-    "chg_pct": 1.0,
-    "turnover_wan": 3912.0,
-    "mktcap_yi": 30.6,
-    "pe": 29.36,
+    "price": 10.35,
+    "chg_pct": 3.09,
+    "turnover_wan": 10110.0,
+    "mktcap_yi": 31.2,
+    "pe": 29.97,
     "pb": null,
     "industry": null
    },
-   "final_score": 90.0,
+   "final_score": 80.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -1861,17 +1861,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 1.8,
-    "chg_pct": -0.55,
-    "turnover_wan": 967.0,
-    "mktcap_yi": 35.9,
-    "pe": -23.37,
+    "price": 1.79,
+    "chg_pct": -1.1,
+    "turnover_wan": 1512.0,
+    "mktcap_yi": 35.7,
+    "pe": -23.24,
     "pb": null,
     "industry": null
    },
-   "final_score": 90.0,
+   "final_score": 80.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振"
    ]
@@ -1899,17 +1899,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 12.02,
-    "chg_pct": 0.25,
-    "turnover_wan": 24658.0,
-    "mktcap_yi": 195.1,
-    "pe": 44.96,
+    "price": 12.32,
+    "chg_pct": 2.75,
+    "turnover_wan": 54208.0,
+    "mktcap_yi": 200.0,
+    "pe": 46.08,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1936,17 +1936,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 27.91,
-    "chg_pct": 2.27,
-    "turnover_wan": 40004.0,
-    "mktcap_yi": 102.6,
-    "pe": 482.27,
+    "price": 29.33,
+    "chg_pct": 7.48,
+    "turnover_wan": 84976.0,
+    "mktcap_yi": 107.8,
+    "pe": 506.81,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -1973,17 +1973,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 32.6,
-    "chg_pct": -0.03,
-    "turnover_wan": 19300.0,
-    "mktcap_yi": 175.8,
-    "pe": 11.65,
+    "price": 33.48,
+    "chg_pct": 2.67,
+    "turnover_wan": 47911.0,
+    "mktcap_yi": 180.5,
+    "pe": 11.97,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2010,17 +2010,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 34.25,
-    "chg_pct": 3.57,
-    "turnover_wan": 140971.0,
-    "mktcap_yi": 604.6,
-    "pe": 26.9,
+    "price": 35.77,
+    "chg_pct": 8.16,
+    "turnover_wan": 290832.0,
+    "mktcap_yi": 631.5,
+    "pe": 28.09,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2047,17 +2047,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 63.1,
-    "chg_pct": 1.69,
-    "turnover_wan": 106220.0,
-    "mktcap_yi": 602.5,
-    "pe": 57.24,
+    "price": 66.8,
+    "chg_pct": 7.66,
+    "turnover_wan": 243291.0,
+    "mktcap_yi": 637.8,
+    "pe": 60.59,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2084,17 +2084,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 13.78,
-    "chg_pct": 1.7,
-    "turnover_wan": 54138.0,
-    "mktcap_yi": 122.3,
-    "pe": 33.92,
+    "price": 14.56,
+    "chg_pct": 7.45,
+    "turnover_wan": 119388.0,
+    "mktcap_yi": 129.2,
+    "pe": 35.84,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2121,17 +2121,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 29.63,
-    "chg_pct": 0.75,
-    "turnover_wan": 60343.0,
-    "mktcap_yi": 168.9,
-    "pe": 32.71,
+    "price": 31.06,
+    "chg_pct": 5.61,
+    "turnover_wan": 140990.0,
+    "mktcap_yi": 177.1,
+    "pe": 34.29,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2158,17 +2158,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 120.7,
-    "chg_pct": 4.55,
-    "turnover_wan": 224940.0,
-    "mktcap_yi": 259.4,
-    "pe": 112.47,
+    "price": 128.31,
+    "chg_pct": 11.14,
+    "turnover_wan": 390185.0,
+    "mktcap_yi": 275.8,
+    "pe": 119.56,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2194,24 +2194,12 @@
     }
    ],
    "trigger": "both",
-   "news_score": 57,
+   "news_score": 52,
    "news": [
     {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "url": "https://wallstreetcn.com/livenews/3207532",
-     "time": "2026-11-30 09:05",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "华泰证券：A股市场情绪修复，后续进一步反弹可期",
-     "url": "https://wallstreetcn.com/livenews/3207508",
-     "time": "2026-11-30 08:07",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "url": "https://wallstreetcn.com/livenews/3207552",
-     "time": "2026-11-30 09:28",
+     "title": "源杰科技：子公司拟投资不超12亿元建设光电半导体研发和制造项目",
+     "url": "https://wallstreetcn.com/livenews/3207848",
+     "time": "2026-11-30 17:40",
      "source": "华尔街见闻快讯"
     }
    ],
@@ -2219,20 +2207,20 @@
     "半导体材料"
    ],
    "quote": {
-    "price": 44.44,
-    "chg_pct": 0.23,
-    "turnover_wan": 138979.0,
-    "mktcap_yi": 307.1,
-    "pe": 81.21,
+    "price": 46.63,
+    "chg_pct": 5.16,
+    "turnover_wan": 305104.0,
+    "mktcap_yi": 322.3,
+    "pe": 85.21,
     "pb": null,
     "industry": "半导体材料"
    },
    "news_bucket": "semiconductor",
    "news_label": "半导体材料",
    "score": 74,
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2259,17 +2247,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 17.7,
-    "chg_pct": 0.0,
-    "turnover_wan": 23260.0,
-    "mktcap_yi": 159.0,
-    "pe": 76.73,
+    "price": 19.18,
+    "chg_pct": 8.36,
+    "turnover_wan": 66702.0,
+    "mktcap_yi": 172.3,
+    "pe": 83.15,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2296,17 +2284,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 5.97,
-    "chg_pct": -1.32,
-    "turnover_wan": 14032.0,
-    "mktcap_yi": 381.7,
-    "pe": 11.01,
+    "price": 6.01,
+    "chg_pct": -0.66,
+    "turnover_wan": 28465.0,
+    "mktcap_yi": 384.3,
+    "pe": 11.09,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2333,54 +2321,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 7.1,
-    "chg_pct": 0.14,
-    "turnover_wan": 16946.0,
-    "mktcap_yi": 160.6,
-    "pe": -14.75,
+    "price": 7.28,
+    "chg_pct": 2.68,
+    "turnover_wan": 38729.0,
+    "mktcap_yi": 164.6,
+    "pe": -15.12,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "688172",
-   "name": "燕东微",
-   "events": {
-    "buyback_hold": {
-     "name": "回购/股东增持",
-     "score": 74,
-     "dir": "pos",
-     "tier": "A"
-    }
-   },
-   "pos": 74,
-   "neg": 0,
-   "links": [
-    {
-     "title": "关于以集中竞价交易方式回购股份方案暨回购报告书",
-     "time": "2026-11-28 00:00",
-     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693435.PDF"
-    }
-   ],
-   "score": 74,
-   "quote": {
-    "price": 41.45,
-    "chg_pct": 9.71,
-    "turnover_wan": 110119.0,
-    "mktcap_yi": 591.8,
-    "pe": -53.82,
-    "pb": null,
-    "industry": null
-   },
-   "final_score": 84.0,
-   "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2431,15 +2382,15 @@
    "quote": {
     "price": 5.17,
     "chg_pct": -1.15,
-    "turnover_wan": 1821.0,
+    "turnover_wan": 5475.0,
     "mktcap_yi": 62.0,
     "pe": -14.84,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大",
     "多重事件共振",
     "同时存在利空事件"
@@ -2468,17 +2419,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 16.47,
-    "chg_pct": -0.6,
-    "turnover_wan": 3697.0,
-    "mktcap_yi": 24.1,
-    "pe": 56.71,
+    "price": 16.7,
+    "chg_pct": 0.78,
+    "turnover_wan": 7628.0,
+    "mktcap_yi": 24.5,
+    "pe": 57.5,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2505,17 +2456,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 12.93,
-    "chg_pct": -0.54,
-    "turnover_wan": 7728.0,
-    "mktcap_yi": 59.2,
-    "pe": 22.58,
+    "price": 13.36,
+    "chg_pct": 2.77,
+    "turnover_wan": 16341.0,
+    "mktcap_yi": 61.2,
+    "pe": 23.33,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2547,17 +2498,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 4.02,
-    "chg_pct": 0.5,
-    "turnover_wan": 1754.0,
-    "mktcap_yi": 30.0,
-    "pe": -198.0,
+    "price": 4.1,
+    "chg_pct": 2.5,
+    "turnover_wan": 4970.0,
+    "mktcap_yi": 30.6,
+    "pe": -201.94,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2589,17 +2540,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 5.73,
-    "chg_pct": 1.24,
-    "turnover_wan": 1787.0,
-    "mktcap_yi": 42.5,
-    "pe": 31.27,
+    "price": 5.84,
+    "chg_pct": 3.18,
+    "turnover_wan": 5311.0,
+    "mktcap_yi": 43.3,
+    "pe": 31.87,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2626,17 +2577,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 9.31,
-    "chg_pct": -0.11,
-    "turnover_wan": 1835.0,
-    "mktcap_yi": 17.0,
-    "pe": 29.65,
+    "price": 9.42,
+    "chg_pct": 1.07,
+    "turnover_wan": 4671.0,
+    "mktcap_yi": 17.2,
+    "pe": 30.0,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2663,17 +2614,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 17.3,
-    "chg_pct": 1.23,
-    "turnover_wan": 3113.0,
-    "mktcap_yi": 38.0,
-    "pe": 26.91,
+    "price": 17.79,
+    "chg_pct": 4.1,
+    "turnover_wan": 8546.0,
+    "mktcap_yi": 39.1,
+    "pe": 27.67,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2700,17 +2651,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 34.06,
-    "chg_pct": -0.79,
-    "turnover_wan": 3071.0,
-    "mktcap_yi": 49.0,
-    "pe": 122.97,
+    "price": 34.78,
+    "chg_pct": 1.31,
+    "turnover_wan": 6345.0,
+    "mktcap_yi": 50.1,
+    "pe": 125.57,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2737,17 +2688,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 14.93,
-    "chg_pct": 0.81,
-    "turnover_wan": 851.0,
-    "mktcap_yi": 17.2,
-    "pe": 135.47,
+    "price": 15.31,
+    "chg_pct": 3.38,
+    "turnover_wan": 1933.0,
+    "mktcap_yi": 17.6,
+    "pe": 138.92,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2774,17 +2725,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 14.77,
-    "chg_pct": 3.07,
-    "turnover_wan": 12589.0,
-    "mktcap_yi": 78.7,
-    "pe": 133.98,
+    "price": 15.83,
+    "chg_pct": 10.47,
+    "turnover_wan": 29995.0,
+    "mktcap_yi": 84.3,
+    "pe": 143.59,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2811,17 +2762,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 26.74,
-    "chg_pct": 2.3,
-    "turnover_wan": 14312.0,
-    "mktcap_yi": 43.1,
-    "pe": 41.23,
+    "price": 27.68,
+    "chg_pct": 5.89,
+    "turnover_wan": 30392.0,
+    "mktcap_yi": 44.6,
+    "pe": 42.68,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2848,17 +2799,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 16.24,
-    "chg_pct": 2.53,
-    "turnover_wan": 9443.0,
-    "mktcap_yi": 54.0,
-    "pe": 41.55,
+    "price": 16.72,
+    "chg_pct": 5.56,
+    "turnover_wan": 22138.0,
+    "mktcap_yi": 55.6,
+    "pe": 42.78,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2885,17 +2836,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 7.68,
-    "chg_pct": 1.99,
-    "turnover_wan": 4169.0,
-    "mktcap_yi": 36.6,
-    "pe": 92.27,
+    "price": 7.86,
+    "chg_pct": 4.38,
+    "turnover_wan": 8885.0,
+    "mktcap_yi": 37.4,
+    "pe": 94.43,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2922,17 +2873,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 8.57,
-    "chg_pct": 0.0,
-    "turnover_wan": 1179.0,
-    "mktcap_yi": 36.7,
-    "pe": 100.5,
+    "price": 8.75,
+    "chg_pct": 2.1,
+    "turnover_wan": 3669.0,
+    "mktcap_yi": 37.4,
+    "pe": 102.61,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2959,17 +2910,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 14.53,
-    "chg_pct": 0.41,
-    "turnover_wan": 2505.0,
-    "mktcap_yi": 32.2,
-    "pe": 13.33,
+    "price": 14.84,
+    "chg_pct": 2.56,
+    "turnover_wan": 5873.0,
+    "mktcap_yi": 32.9,
+    "pe": 13.61,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -2996,17 +2947,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 14.78,
-    "chg_pct": -1.99,
-    "turnover_wan": 5631.0,
-    "mktcap_yi": 29.5,
-    "pe": -20.4,
+    "price": 15.37,
+    "chg_pct": 1.92,
+    "turnover_wan": 14279.0,
+    "mktcap_yi": 30.6,
+    "pe": -21.21,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3038,17 +2989,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 8.89,
-    "chg_pct": 1.14,
-    "turnover_wan": 2832.0,
-    "mktcap_yi": 22.6,
-    "pe": 86.6,
+    "price": 9.13,
+    "chg_pct": 3.87,
+    "turnover_wan": 6675.0,
+    "mktcap_yi": 23.2,
+    "pe": 88.94,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3075,17 +3026,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 27.52,
-    "chg_pct": 1.29,
-    "turnover_wan": 2574.0,
-    "mktcap_yi": 27.5,
-    "pe": 225.73,
+    "price": 28.36,
+    "chg_pct": 4.38,
+    "turnover_wan": 7562.0,
+    "mktcap_yi": 28.4,
+    "pe": 232.62,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3112,17 +3063,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 35.5,
-    "chg_pct": 6.29,
-    "turnover_wan": 65122.0,
-    "mktcap_yi": 43.1,
-    "pe": 39.47,
+    "price": 37.36,
+    "chg_pct": 11.86,
+    "turnover_wan": 117873.0,
+    "mktcap_yi": 45.3,
+    "pe": 41.53,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3149,17 +3100,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 14.5,
-    "chg_pct": 3.65,
-    "turnover_wan": 11315.0,
-    "mktcap_yi": 56.7,
-    "pe": 14.69,
+    "price": 14.82,
+    "chg_pct": 5.93,
+    "turnover_wan": 19131.0,
+    "mktcap_yi": 58.0,
+    "pe": 15.02,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3186,17 +3137,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 15.26,
-    "chg_pct": -0.33,
-    "turnover_wan": 1338.0,
-    "mktcap_yi": 20.4,
-    "pe": 32.4,
+    "price": 15.55,
+    "chg_pct": 1.57,
+    "turnover_wan": 3198.0,
+    "mktcap_yi": 20.7,
+    "pe": 33.02,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3223,17 +3174,54 @@
    ],
    "score": 74,
    "quote": {
-    "price": 43.68,
-    "chg_pct": 0.88,
-    "turnover_wan": 3409.0,
-    "mktcap_yi": 42.4,
-    "pe": 34.35,
+    "price": 46.03,
+    "chg_pct": 6.3,
+    "turnover_wan": 8823.0,
+    "mktcap_yi": 44.7,
+    "pe": 36.2,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688172",
+   "name": "燕东微",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于以集中竞价交易方式回购股份方案暨回购报告书",
+     "time": "2026-11-28 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225693435.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 44.77,
+    "chg_pct": 18.5,
+    "turnover_wan": 223324.0,
+    "mktcap_yi": 639.1,
+    "pe": -58.13,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 74.0,
+   "flags": [
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3260,17 +3248,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 18.76,
-    "chg_pct": -0.11,
-    "turnover_wan": 1571.0,
-    "mktcap_yi": 78.1,
-    "pe": 120.25,
+    "price": 19.03,
+    "chg_pct": 1.33,
+    "turnover_wan": 3712.0,
+    "mktcap_yi": 79.2,
+    "pe": 121.98,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3297,17 +3285,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 11.62,
-    "chg_pct": -2.43,
-    "turnover_wan": 30782.0,
-    "mktcap_yi": 82.1,
-    "pe": 59.01,
+    "price": 12.02,
+    "chg_pct": 0.92,
+    "turnover_wan": 71552.0,
+    "mktcap_yi": 84.9,
+    "pe": 61.04,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3334,17 +3322,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 3.94,
-    "chg_pct": -0.25,
-    "turnover_wan": 6361.0,
-    "mktcap_yi": 134.6,
-    "pe": 16.38,
+    "price": 4.02,
+    "chg_pct": 1.77,
+    "turnover_wan": 14688.0,
+    "mktcap_yi": 137.3,
+    "pe": 16.72,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3371,17 +3359,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 33.57,
-    "chg_pct": -0.65,
-    "turnover_wan": 17627.0,
-    "mktcap_yi": 105.7,
-    "pe": 20.38,
+    "price": 35.4,
+    "chg_pct": 4.76,
+    "turnover_wan": 43214.0,
+    "mktcap_yi": 111.4,
+    "pe": 21.49,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3408,17 +3396,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 4.45,
-    "chg_pct": 1.6,
-    "turnover_wan": 3015.0,
-    "mktcap_yi": 42.8,
-    "pe": 11.77,
+    "price": 4.48,
+    "chg_pct": 2.28,
+    "turnover_wan": 6015.0,
+    "mktcap_yi": 43.1,
+    "pe": 11.85,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3445,17 +3433,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 10.06,
-    "chg_pct": 1.82,
-    "turnover_wan": 3446.0,
-    "mktcap_yi": 61.0,
-    "pe": -20.12,
+    "price": 10.25,
+    "chg_pct": 3.74,
+    "turnover_wan": 8620.0,
+    "mktcap_yi": 62.1,
+    "pe": -20.5,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3482,17 +3470,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 46.54,
-    "chg_pct": -1.38,
-    "turnover_wan": 15412.0,
-    "mktcap_yi": 619.3,
-    "pe": 14.81,
+    "price": 48.96,
+    "chg_pct": 3.75,
+    "turnover_wan": 41326.0,
+    "mktcap_yi": 651.5,
+    "pe": 15.58,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3519,17 +3507,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 9.04,
-    "chg_pct": 1.46,
-    "turnover_wan": 2357.0,
-    "mktcap_yi": 24.6,
-    "pe": 206.84,
+    "price": 9.25,
+    "chg_pct": 3.82,
+    "turnover_wan": 5554.0,
+    "mktcap_yi": 25.2,
+    "pe": 211.64,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3556,17 +3544,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 9.28,
-    "chg_pct": 2.09,
-    "turnover_wan": 2646.0,
-    "mktcap_yi": 39.3,
-    "pe": 28.28,
+    "price": 9.53,
+    "chg_pct": 4.84,
+    "turnover_wan": 5755.0,
+    "mktcap_yi": 40.4,
+    "pe": 29.05,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3593,17 +3581,17 @@
    ],
    "score": 74,
    "quote": {
-    "price": 1.43,
-    "chg_pct": 0.0,
-    "turnover_wan": 1381.0,
-    "mktcap_yi": 27.8,
-    "pe": -19.23,
+    "price": 1.45,
+    "chg_pct": 1.4,
+    "turnover_wan": 3016.0,
+    "mktcap_yi": 28.2,
+    "pe": -19.5,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
+   "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
@@ -3635,186 +3623,24 @@
    ],
    "score": 74,
    "quote": {
-    "price": 16.51,
-    "chg_pct": 2.99,
-    "turnover_wan": 3664.0,
-    "mktcap_yi": 85.6,
-    "pe": 24.08,
+    "price": 16.84,
+    "chg_pct": 5.05,
+    "turnover_wan": 7638.0,
+    "mktcap_yi": 87.3,
+    "pe": 24.56,
     "pb": null,
     "industry": null
    },
-   "final_score": 84.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "601688",
-   "name": "华泰证券",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：半导体/芯片",
-     "score": 68,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 68,
-   "neg": 0,
-   "links": [
-    {
-     "title": "华泰证券：A股市场情绪修复，后续进一步反弹可期",
-     "time": "2026-11-30 08:07",
-     "url": "https://wallstreetcn.com/livenews/3207508",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 68,
-   "news": [
-    {
-     "title": "华泰证券：A股市场情绪修复，后续进一步反弹可期",
-     "url": "https://wallstreetcn.com/livenews/3207508",
-     "time": "2026-11-30 08:07",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "半导体/芯片"
-   ],
-   "quote": {
-    "price": 17.61,
-    "chg_pct": 0.17,
-    "turnover_wan": 50727.0,
-    "mktcap_yi": 1589.6,
-    "pe": 8.5,
-    "pb": null,
-    "industry": "半导体/芯片"
-   },
-   "news_bucket": "semiconductor",
-   "news_label": "半导体/芯片",
-   "score": 68,
-   "final_score": 78.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "601179",
-   "name": "中国西电",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：电网设备",
-     "score": 64,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 64,
-   "neg": 0,
-   "links": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "time": "2026-11-30 09:37",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 64,
-   "news": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "time": "2026-11-30 09:37",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "电网设备"
-   ],
-   "quote": {
-    "price": 10.51,
-    "chg_pct": 2.94,
-    "turnover_wan": 70586.0,
-    "mktcap_yi": 538.7,
-    "pe": 36.28,
-    "pb": null,
-    "industry": "电网设备"
-   },
-   "news_bucket": "power",
-   "news_label": "电网设备",
-   "score": 64,
    "final_score": 74.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
   {
    "market": "A",
-   "code": "002298",
-   "name": "中电鑫龙",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：电力/公用",
-     "score": 64,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 64,
-   "neg": 0,
-   "links": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "time": "2026-11-30 09:37",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 64,
-   "news": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "time": "2026-11-30 09:37",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "电力/公用"
-   ],
-   "quote": {
-    "price": 8.54,
-    "chg_pct": 10.05,
-    "turnover_wan": 53972.0,
-    "mktcap_yi": 63.2,
-    "pe": -15.69,
-    "pb": null,
-    "industry": "电力/公用"
-   },
-   "news_bucket": "power",
-   "news_label": "电力/公用",
-   "score": 64,
-   "final_score": 74.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "688652",
-   "name": "京仪装备",
+   "code": "688498",
+   "name": "源杰科技",
    "events": {
     "news_catalyst": {
      "name": "行业新闻：半导体/芯片",
@@ -3827,9 +3653,9 @@
    "neg": 0,
    "links": [
     {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "time": "2026-11-30 09:28",
-     "url": "https://wallstreetcn.com/livenews/3207552",
+     "title": "源杰科技：子公司拟投资不超12亿元建设光电半导体研发和制造项目",
+     "time": "2026-11-30 17:40",
+     "url": "https://wallstreetcn.com/livenews/3207848",
      "type": "news",
      "source": "华尔街见闻快讯"
     }
@@ -3838,9 +3664,9 @@
    "news_score": 64,
    "news": [
     {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "url": "https://wallstreetcn.com/livenews/3207552",
-     "time": "2026-11-30 09:28",
+     "title": "源杰科技：子公司拟投资不超12亿元建设光电半导体研发和制造项目",
+     "url": "https://wallstreetcn.com/livenews/3207848",
+     "time": "2026-11-30 17:40",
      "source": "华尔街见闻快讯"
     }
    ],
@@ -3848,671 +3674,789 @@
     "半导体/芯片"
    ],
    "quote": {
-    "price": 104.59,
-    "chg_pct": 7.34,
-    "turnover_wan": 76643.0,
-    "mktcap_yi": 175.7,
-    "pe": 106.87,
+    "price": 816.0,
+    "chg_pct": 15.84,
+    "turnover_wan": 904929.0,
+    "mktcap_yi": 1015.9,
+    "pe": 91.62,
     "pb": null,
     "industry": "半导体/芯片"
    },
    "news_bucket": "semiconductor",
    "news_label": "半导体/芯片",
    "score": 64,
-   "final_score": 74.0,
+   "final_score": 64.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
   {
    "market": "A",
-   "code": "600550",
-   "name": "保变电气",
+   "code": "600104",
+   "name": "上汽集团",
    "events": {
     "news_catalyst": {
-     "name": "行业新闻：电力/公用",
-     "score": 64,
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
      "dir": "pos",
      "tier": "B"
     }
    },
-   "pos": 64,
+   "pos": 62,
    "neg": 0,
    "links": [
     {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "time": "2026-11-30 09:37",
-     "url": "https://wallstreetcn.com/livenews/3207565",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
      "type": "news",
      "source": "华尔街见闻快讯"
     }
    ],
    "trigger": "news",
-   "news_score": 64,
+   "news_score": 62,
    "news": [
     {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "time": "2026-11-30 09:37",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
      "source": "华尔街见闻快讯"
     }
    ],
    "news_labels": [
-    "电力/公用"
+    "汽车/新能源车"
    ],
    "quote": {
-    "price": 9.0,
-    "chg_pct": 3.57,
-    "turnover_wan": 25091.0,
-    "mktcap_yi": 165.7,
-    "pe": 75.15,
+    "price": 9.84,
+    "chg_pct": 0.51,
+    "turnover_wan": 35075.0,
+    "mktcap_yi": 1131.1,
+    "pe": 14.8,
     "pb": null,
-    "industry": "电力/公用"
+    "industry": "汽车/新能源车"
    },
-   "news_bucket": "power",
-   "news_label": "电力/公用",
-   "score": 64,
-   "final_score": 74.0,
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
   {
-   "market": "A",
-   "code": "688535",
-   "name": "华海诚科",
+   "market": "HK",
+   "code": "00175",
+   "name": "吉利汽车",
    "events": {
     "news_catalyst": {
-     "name": "行业新闻：半导体/芯片",
-     "score": 64,
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
      "dir": "pos",
      "tier": "B"
     }
    },
-   "pos": 64,
+   "pos": 62,
    "neg": 0,
    "links": [
     {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "time": "2026-11-30 09:28",
-     "url": "https://wallstreetcn.com/livenews/3207552",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
      "type": "news",
      "source": "华尔街见闻快讯"
     }
    ],
    "trigger": "news",
-   "news_score": 64,
+   "news_score": 62,
    "news": [
     {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "url": "https://wallstreetcn.com/livenews/3207552",
-     "time": "2026-11-30 09:28",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
      "source": "华尔街见闻快讯"
     }
    ],
    "news_labels": [
-    "半导体/芯片"
+    "汽车/新能源车"
    ],
    "quote": {
-    "price": 94.02,
-    "chg_pct": 20.0,
-    "turnover_wan": 97144.0,
-    "mktcap_yi": 135.7,
-    "pe": 164.54,
-    "pb": null,
-    "industry": "半导体/芯片"
-   },
-   "news_bucket": "semiconductor",
-   "news_label": "半导体/芯片",
-   "score": 64,
-   "final_score": 74.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "600268",
-   "name": "国电南自",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：电力/公用",
-     "score": 64,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 64,
-   "neg": 0,
-   "links": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "time": "2026-11-30 09:37",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 64,
-   "news": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "time": "2026-11-30 09:37",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "电力/公用"
-   ],
-   "quote": {
-    "price": 8.82,
-    "chg_pct": 2.2,
-    "turnover_wan": 9154.0,
-    "mktcap_yi": 89.6,
-    "pe": 17.17,
-    "pb": null,
-    "industry": "电力/公用"
-   },
-   "news_bucket": "power",
-   "news_label": "电力/公用",
-   "score": 64,
-   "final_score": 74.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "300617",
-   "name": "安靠智电",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：电力/公用",
-     "score": 64,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 64,
-   "neg": 0,
-   "links": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "time": "2026-11-30 09:37",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 64,
-   "news": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "time": "2026-11-30 09:37",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "电力/公用"
-   ],
-   "quote": {
-    "price": 25.81,
-    "chg_pct": 2.46,
-    "turnover_wan": 7585.0,
-    "mktcap_yi": 42.8,
-    "pe": 59.64,
-    "pb": null,
-    "industry": "电力/公用"
-   },
-   "news_bucket": "power",
-   "news_label": "电力/公用",
-   "score": 64,
-   "final_score": 74.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "688409",
-   "name": "富创精密",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：半导体/芯片",
-     "score": 64,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 64,
-   "neg": 0,
-   "links": [
-    {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "time": "2026-11-30 09:28",
-     "url": "https://wallstreetcn.com/livenews/3207552",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 64,
-   "news": [
-    {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "url": "https://wallstreetcn.com/livenews/3207552",
-     "time": "2026-11-30 09:28",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "半导体/芯片"
-   ],
-   "quote": {
-    "price": 122.87,
-    "chg_pct": 7.4,
-    "turnover_wan": 108883.0,
-    "mktcap_yi": 376.2,
-    "pe": 201.1,
-    "pb": null,
-    "industry": "半导体/芯片"
-   },
-   "news_bucket": "semiconductor",
-   "news_label": "半导体/芯片",
-   "score": 64,
-   "final_score": 74.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "002119",
-   "name": "康强电子",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：半导体/芯片",
-     "score": 64,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 64,
-   "neg": 0,
-   "links": [
-    {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "time": "2026-11-30 09:28",
-     "url": "https://wallstreetcn.com/livenews/3207552",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 64,
-   "news": [
-    {
-     "title": "半导体产业链开盘领涨，金海通2连板，华海诚科涨近15%，康强电子、京仪装备、燕东微、富创精密高开超7%。",
-     "url": "https://wallstreetcn.com/livenews/3207552",
-     "time": "2026-11-30 09:28",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "半导体/芯片"
-   ],
-   "quote": {
-    "price": 19.93,
-    "chg_pct": 9.99,
-    "turnover_wan": 81319.0,
-    "mktcap_yi": 74.8,
-    "pe": 46.88,
-    "pb": null,
-    "industry": "半导体/芯片"
-   },
-   "news_bucket": "semiconductor",
-   "news_label": "半导体/芯片",
-   "score": 64,
-   "final_score": 74.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "688517",
-   "name": "金冠电气",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：电力/公用",
-     "score": 64,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 64,
-   "neg": 0,
-   "links": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "time": "2026-11-30 09:37",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 64,
-   "news": [
-    {
-     "title": "电网设备板块早盘拉升，中电鑫龙3连板，金冠电气、保变电气、安靠智电、国电南自、中国西电涨幅居前。",
-     "url": "https://wallstreetcn.com/livenews/3207565",
-     "time": "2026-11-30 09:37",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "电力/公用"
-   ],
-   "quote": {
-    "price": 16.44,
-    "chg_pct": 5.52,
-    "turnover_wan": 5809.0,
-    "mktcap_yi": 22.5,
-    "pe": 44.11,
-    "pb": null,
-    "industry": "电力/公用"
-   },
-   "news_bucket": "power",
-   "news_label": "电力/公用",
-   "score": 64,
-   "final_score": 74.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "600938",
-   "name": "中国海油",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：石油/油气",
-     "score": 61,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 61,
-   "neg": 0,
-   "links": [
-    {
-     "title": "日本央行行长植田和男：日元近期贬值，反映了美联储政策立场转变等多重因素。 必须继续密切关注外汇市场动态，考虑到汇率波动对物价和通胀预期的影响可能比过去更大。",
-     "time": "2026-11-30 09:11",
-     "url": "https://wallstreetcn.com/livenews/3207536",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "time": "2026-11-30 09:05",
-     "url": "https://wallstreetcn.com/livenews/3207532",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 61,
-   "news": [
-    {
-     "title": "日本央行行长植田和男：日元近期贬值，反映了美联储政策立场转变等多重因素。 必须继续密切关注外汇市场动态，考虑到汇率波动对物价和通胀预期的影响可能比过去更大。",
-     "url": "https://wallstreetcn.com/livenews/3207536",
-     "time": "2026-11-30 09:11",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "url": "https://wallstreetcn.com/livenews/3207532",
-     "time": "2026-11-30 09:05",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：汇率走势稳定，与基本面保持一致是理想情况。 将继续密切关注外汇市场动向。 在引导货币政策时，将留意过往加息对中小企业及地区性金融机构可能产生的影响。",
-     "url": "https://wallstreetcn.com/livenews/3207580",
-     "time": "2026-11-30 10:08",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "石油/油气"
-   ],
-   "quote": {
-    "price": 30.77,
-    "chg_pct": -0.65,
-    "turnover_wan": 53917.0,
-    "mktcap_yi": 14625.0,
-    "pe": 10.5,
-    "pb": null,
-    "industry": "石油/油气"
-   },
-   "news_bucket": "power",
-   "news_label": "石油/油气",
-   "score": 61,
-   "final_score": 71.0,
-   "flags": [
-    "尚未充分反应",
-    "量能放大"
-   ]
-  },
-  {
-   "market": "A",
-   "code": "600028",
-   "name": "中国石化",
-   "events": {
-    "news_catalyst": {
-     "name": "行业新闻：石油/油气",
-     "score": 61,
-     "dir": "pos",
-     "tier": "B"
-    }
-   },
-   "pos": 61,
-   "neg": 0,
-   "links": [
-    {
-     "title": "日本央行行长植田和男：日元近期贬值，反映了美联储政策立场转变等多重因素。 必须继续密切关注外汇市场动态，考虑到汇率波动对物价和通胀预期的影响可能比过去更大。",
-     "time": "2026-11-30 09:11",
-     "url": "https://wallstreetcn.com/livenews/3207536",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "time": "2026-11-30 09:05",
-     "url": "https://wallstreetcn.com/livenews/3207532",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "trigger": "news",
-   "news_score": 61,
-   "news": [
-    {
-     "title": "日本央行行长植田和男：日元近期贬值，反映了美联储政策立场转变等多重因素。 必须继续密切关注外汇市场动态，考虑到汇率波动对物价和通胀预期的影响可能比过去更大。",
-     "url": "https://wallstreetcn.com/livenews/3207536",
-     "time": "2026-11-30 09:11",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "url": "https://wallstreetcn.com/livenews/3207532",
-     "time": "2026-11-30 09:05",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：汇率走势稳定，与基本面保持一致是理想情况。 将继续密切关注外汇市场动向。 在引导货币政策时，将留意过往加息对中小企业及地区性金融机构可能产生的影响。",
-     "url": "https://wallstreetcn.com/livenews/3207580",
-     "time": "2026-11-30 10:08",
-     "source": "华尔街见闻快讯"
-    }
-   ],
-   "news_labels": [
-    "石油/油气"
-   ],
-   "quote": {
-    "price": 5.65,
+    "price": 13.14,
     "chg_pct": -1.57,
-    "turnover_wan": 70167.0,
-    "mktcap_yi": 6820.4,
-    "pe": 16.71,
+    "turnover_wan": 86639.0,
+    "mktcap_yi": 1417.3,
+    "pe": 7.6,
     "pb": null,
-    "industry": "石油/油气"
+    "industry": "汽车/新能源车"
    },
-   "news_bucket": "power",
-   "news_label": "石油/油气",
-   "score": 61,
-   "final_score": 71.0,
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
   {
-   "market": "A",
-   "code": "601857",
-   "name": "中国石油",
+   "market": "HK",
+   "code": "09868",
+   "name": "小鹏集团-W",
    "events": {
     "news_catalyst": {
-     "name": "行业新闻：石油/油气",
-     "score": 61,
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
      "dir": "pos",
      "tier": "B"
     }
    },
-   "pos": 61,
+   "pos": 62,
    "neg": 0,
    "links": [
     {
-     "title": "日本央行行长植田和男：日元近期贬值，反映了美联储政策立场转变等多重因素。 必须继续密切关注外汇市场动态，考虑到汇率波动对物价和通胀预期的影响可能比过去更大。",
-     "time": "2026-11-30 09:11",
-     "url": "https://wallstreetcn.com/livenews/3207536",
-     "type": "news",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "time": "2026-11-30 09:05",
-     "url": "https://wallstreetcn.com/livenews/3207532",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
      "type": "news",
      "source": "华尔街见闻快讯"
     }
    ],
    "trigger": "news",
-   "news_score": 61,
+   "news_score": 62,
    "news": [
     {
-     "title": "日本央行行长植田和男：日元近期贬值，反映了美联储政策立场转变等多重因素。 必须继续密切关注外汇市场动态，考虑到汇率波动对物价和通胀预期的影响可能比过去更大。",
-     "url": "https://wallstreetcn.com/livenews/3207536",
-     "time": "2026-11-30 09:11",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "url": "https://wallstreetcn.com/livenews/3207532",
-     "time": "2026-11-30 09:05",
-     "source": "华尔街见闻快讯"
-    },
-    {
-     "title": "日本央行行长植田和男：汇率走势稳定，与基本面保持一致是理想情况。 将继续密切关注外汇市场动向。 在引导货币政策时，将留意过往加息对中小企业及地区性金融机构可能产生的影响。",
-     "url": "https://wallstreetcn.com/livenews/3207580",
-     "time": "2026-11-30 10:08",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
      "source": "华尔街见闻快讯"
     }
    ],
    "news_labels": [
-    "石油/油气"
+    "汽车/新能源车"
    ],
    "quote": {
-    "price": 12.42,
-    "chg_pct": -0.72,
-    "turnover_wan": 82443.0,
-    "mktcap_yi": 22731.2,
-    "pe": 12.27,
+    "price": 35.12,
+    "chg_pct": -4.1,
+    "turnover_wan": 105941.0,
+    "mktcap_yi": 673.9,
+    "pe": -53.42,
     "pb": null,
-    "industry": "石油/油气"
+    "industry": "汽车/新能源车"
    },
-   "news_bucket": "power",
-   "news_label": "石油/油气",
-   "score": 61,
-   "final_score": 71.0,
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
     "量能放大"
    ]
   },
   {
    "market": "A",
-   "code": "601808",
-   "name": "中海油服",
+   "code": "601238",
+   "name": "广汽集团",
    "events": {
     "news_catalyst": {
-     "name": "行业新闻：石油/油气",
-     "score": 61,
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
      "dir": "pos",
      "tier": "B"
     }
    },
-   "pos": 61,
+   "pos": 62,
    "neg": 0,
    "links": [
     {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "time": "2026-11-30 09:05",
-     "url": "https://wallstreetcn.com/livenews/3207532",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
      "type": "news",
      "source": "华尔街见闻快讯"
     }
    ],
    "trigger": "news",
-   "news_score": 61,
+   "news_score": 62,
    "news": [
     {
-     "title": "日本央行行长植田和男：全球经济整体温和增长。 海外经济体整体上正在温和增长，尽管存在一些疲软迹象。 将在即将召开的政策会议（包括下一次会议）上适当地引导政策。 当前的金融环境依然宽松。 全球通胀压力已经加剧。 将继续提高利率，以调整货币支持",
-     "url": "https://wallstreetcn.com/livenews/3207532",
-     "time": "2026-11-30 09:05",
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
      "source": "华尔街见闻快讯"
     }
    ],
    "news_labels": [
-    "石油/油气"
+    "汽车/新能源车"
    ],
    "quote": {
-    "price": 12.02,
-    "chg_pct": -1.88,
-    "turnover_wan": 8432.0,
-    "mktcap_yi": 573.5,
-    "pe": 14.84,
+    "price": 4.49,
+    "chg_pct": 0.45,
+    "turnover_wan": 12168.0,
+    "mktcap_yi": 457.9,
+    "pe": -4.0,
     "pb": null,
-    "industry": "石油/油气"
+    "industry": "汽车/新能源车"
    },
-   "news_bucket": "power",
-   "news_label": "石油/油气",
-   "score": 61,
-   "final_score": 71.0,
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
    "flags": [
-    "尚未充分反应",
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01211",
+   "name": "比亚迪股份",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 62,
+   "neg": 0,
+   "links": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 62,
+   "news": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "汽车/新能源车"
+   ],
+   "quote": {
+    "price": 59.6,
+    "chg_pct": 1.02,
+    "turnover_wan": 244340.0,
+    "mktcap_yi": 5433.8,
+    "pe": 15.05,
+    "pb": null,
+    "industry": "汽车/新能源车"
+   },
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02015",
+   "name": "理想汽车-W",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 62,
+   "neg": 0,
+   "links": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 62,
+   "news": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "汽车/新能源车"
+   ],
+   "quote": {
+    "price": 49.02,
+    "chg_pct": 1.36,
+    "turnover_wan": 120483.0,
+    "mktcap_yi": 949.1,
+    "pe": 76.24,
+    "pb": null,
+    "industry": "汽车/新能源车"
+   },
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "09866",
+   "name": "蔚来-SW",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 62,
+   "neg": 0,
+   "links": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 62,
+   "news": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "汽车/新能源车"
+   ],
+   "quote": {
+    "price": 22.32,
+    "chg_pct": -0.53,
+    "turnover_wan": 27073.0,
+    "mktcap_yi": 560.2,
+    "pe": -3.25,
+    "pb": null,
+    "industry": "汽车/新能源车"
+   },
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601127",
+   "name": "赛力斯",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 62,
+   "neg": 0,
+   "links": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 62,
+   "news": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "汽车/新能源车"
+   ],
+   "quote": {
+    "price": 41.59,
+    "chg_pct": 1.09,
+    "turnover_wan": 75968.0,
+    "mktcap_yi": 724.5,
+    "pe": 208.46,
+    "pb": null,
+    "industry": "汽车/新能源车"
+   },
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601633",
+   "name": "长城汽车",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 62,
+   "neg": 0,
+   "links": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 62,
+   "news": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "汽车/新能源车"
+   ],
+   "quote": {
+    "price": 12.43,
+    "chg_pct": -0.48,
+    "turnover_wan": 25990.0,
+    "mktcap_yi": 1066.3,
+    "pe": 21.09,
+    "pb": null,
+    "industry": "汽车/新能源车"
+   },
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000625",
+   "name": "长安汽车",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：汽车/新能源车",
+     "score": 62,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 62,
+   "neg": 0,
+   "links": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "time": "2026-11-30 16:29",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 62,
+   "news": [
+    {
+     "title": "崔东树：2026年1-10月中国占世界汽车份额32.3%",
+     "url": "https://wallstreetcn.com/livenews/3207764",
+     "time": "2026-11-30 16:29",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "汽车/新能源车"
+   ],
+   "quote": {
+    "price": 6.48,
+    "chg_pct": 0.0,
+    "turnover_wan": 36497.0,
+    "mktcap_yi": 642.4,
+    "pe": 59.52,
+    "pb": null,
+    "industry": "汽车/新能源车"
+   },
+   "news_bucket": "auto",
+   "news_label": "汽车/新能源车",
+   "score": 62,
+   "final_score": 62.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601088",
+   "name": "中国神华",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "time": "2026-11-30 17:02",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "time": "2026-11-30 17:02",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 50.35,
+    "chg_pct": -1.0,
+    "turnover_wan": 318308.0,
+    "mktcap_yi": 10920.6,
+    "pe": 20.05,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 59,
+   "final_score": 59.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601600",
+   "name": "中国铝业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "time": "2026-11-30 17:02",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "time": "2026-11-30 17:02",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 7.78,
+    "chg_pct": -0.26,
+    "turnover_wan": 141295.0,
+    "mktcap_yi": 1334.6,
+    "pe": 6.77,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 59,
+   "final_score": 59.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600489",
+   "name": "中金黄金",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "time": "2026-11-30 17:02",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    },
+    {
+     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+     "time": "2026-11-30 14:43",
+     "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+     "type": "news",
+     "source": "CNBC"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "time": "2026-11-30 17:02",
+     "source": "华尔街见闻快讯"
+    },
+    {
+     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+     "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+     "time": "2026-11-30 14:43",
+     "source": "CNBC"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 17.82,
+    "chg_pct": -0.28,
+    "turnover_wan": 144200.0,
+    "mktcap_yi": 863.8,
+    "pe": 12.44,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 59,
+   "final_score": 59.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600188",
+   "name": "兖矿能源",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "time": "2026-11-30 17:02",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "伦敦金属交易所（LME）：铝库存减少600吨，铜库存增加7850吨，锌库存减少575吨，锡库存减少55吨，铅库存减少3575吨，镍库存持平。",
+     "url": "https://wallstreetcn.com/livenews/3207786",
+     "time": "2026-11-30 17:02",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 16.76,
+    "chg_pct": -0.71,
+    "turnover_wan": 96171.0,
+    "mktcap_yi": 1682.2,
+    "pe": 12.9,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 59,
+   "final_score": 59.0,
+   "flags": [
+    "事件前已大涨",
     "量能放大"
    ]
   }
