@@ -1,0 +1,9 @@
+{
+  "_note": "三个隔离沙箱共享的项目资产 file_id（tdrive）。定时任务可用 tdrive.file_download 取回后用 curl 下载。",
+  "dir_id": "OfEVwhfbdXur",
+  "assets": {
+    "source_code": {"file_id": "ORrYRbqWpagj", "name": "stock-radar-源码包.zip", "content": "SKILL.md/scripts/ops/references/review/credentials(vault.enc)"},
+    "reports": {"file_id": "OZNJrpbsboWg", "name": "stock-radar-报告包.zip", "content": "当日盘前HTML/JSON/MD、新闻、站点index"},
+    "data_memory": {"file_id": "OpJGhtXMVQsF", "name": "stock-radar-数据仓库与记忆包.zip", "content": "GRTJAR_log全量、历史报告、memory/radar_state.json、bootstrap.sh、memory_tool.py"}
+  }
+}
