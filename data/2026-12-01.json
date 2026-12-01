@@ -1,0 +1,4419 @@
+{
+ "date": "2026-12-01",
+ "prev_trading_day": "2026-11-30",
+ "tag": "am",
+ "window": {
+  "start": "2026-11-30 15:00",
+  "end": "2026-12-01 05:00"
+ },
+ "counts": {
+  "raw_A": 1950,
+  "raw_HK": 904,
+  "event_flagged": 249,
+  "assessed": 200,
+  "news_seeds": 30,
+  "candidates": 8
+ },
+ "candidates": [
+  {
+   "market": "A",
+   "code": "000712",
+   "name": "锦龙股份",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于筹划重大资产重组事项的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696743.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 8.01,
+    "chg_pct": -1.11,
+    "turnover_wan": 58314.0,
+    "mktcap_yi": 71.8,
+    "pe": 81.09,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 104.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01788",
+   "name": "國泰君安國際",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "聯合公告\n(1) 要約人根據公司條例第673條透過計劃安排方式\n將國泰君安國際控股有限公司私有化之建議\n及\n(2) 建議撤銷國泰君安國際控股有限公司股份之上市地位\n法院會議及股東特別大會結果",
+     "time": "2026-11-30 18:54",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001304_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 2.95,
+    "chg_pct": 0.68,
+    "turnover_wan": 8958.0,
+    "mktcap_yi": 281.1,
+    "pe": 20.9,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 104.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600738",
+   "name": "丽尚国潮",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "丽尚国潮关于收到要约收购报告书摘要的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697234.PDF"
+    },
+    {
+     "title": "丽尚国潮要约收购报告书摘要",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697226.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 3.62,
+    "chg_pct": -0.82,
+    "turnover_wan": 5581.0,
+    "mktcap_yi": 27.6,
+    "pe": 14.64,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01521",
+   "name": "方達控股",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "聯合公告 延遲寄發有關(1)要約人根據公司法第86條通過計劃安排的方式將方達控股公司*私有化的附先決條件提案；及(2)建議撤銷方達控股公司*的上市地位的計劃文件",
+     "time": "2026-11-30 22:46",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002157_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 2.08,
+    "chg_pct": 0.24,
+    "turnover_wan": 244.0,
+    "mktcap_yi": 42.4,
+    "pe": 80.21,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01086",
+   "name": "好孩子國際",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "根據收購守則規則3.8刊發之公告",
+     "time": "2026-11-30 21:47",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001955_c.pdf"
+    },
+    {
+     "title": "聯合公告 - 寄發計劃文件及購股權要約函件",
+     "time": "2026-11-30 21:46",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001951_c.pdf"
+    },
+    {
+     "title": "購股權要約之接納表格",
+     "time": "2026-11-30 21:44",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001947_c.pdf"
+    },
+    {
+     "title": "(1) 要約人根據開曼群島公司法第86 條以計劃安排方式將好孩子國際控股有限公司私有化之建議；及(2) 建議撤銷上市地位",
+     "time": "2026-11-30 21:37",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001917_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 1.37,
+    "chg_pct": 0.74,
+    "turnover_wan": 681.0,
+    "mktcap_yi": 22.9,
+    "pe": 10.49,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01168",
+   "name": "Z FIN",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "聯合公告 - 進一步延遲寄發計劃文件有關(1)要約人建議根據公司法第99條以協議安排的方式將Z FIN LIMITED私有化；及(2)建議撤回Z FIN LIMITED的上市地位",
+     "time": "2026-11-30 18:21",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001115_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 4.87,
+    "chg_pct": 1.04,
+    "turnover_wan": 20.0,
+    "mktcap_yi": 21.3,
+    "pe": -1.93,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600276",
+   "name": "恒瑞医药",
+   "events": {
+    "incentive": {
+     "name": "股权激励/员工持股",
+     "score": 70,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "恒瑞医药关于2026年A股员工持股计划非交易过户完成的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696136.PDF"
+    },
+    {
+     "title": "恒瑞医药关于药品上市许可申请获受理的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696130.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 49.0,
+    "chg_pct": 0.27,
+    "turnover_wan": 267611.0,
+    "mktcap_yi": 3252.2,
+    "pe": 36.61,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 99.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688171",
+   "name": "纬德信息",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于筹划重大资产重组事项的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696026.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 18.74,
+    "chg_pct": 4.0,
+    "turnover_wan": 5353.0,
+    "mktcap_yi": 21.9,
+    "pe": -353.53,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 98.0,
+   "flags": []
+  }
+ ],
+ "risks": [
+  {
+   "market": "A",
+   "code": "000826",
+   "name": "*ST启环",
+   "events": {
+    "delist_risk": {
+     "name": "退市/终止上市风险",
+     "score": 50,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 50,
+   "links": [
+    {
+     "title": "关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225698097.PDF"
+    }
+   ],
+   "quote": {
+    "price": 0.96,
+    "chg_pct": -7.69,
+    "turnover_wan": 14226.0,
+    "mktcap_yi": 13.7,
+    "pe": -0.42,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -50
+  },
+  {
+   "market": "A",
+   "code": "300716",
+   "name": "*ST泉为",
+   "events": {
+    "delist_risk": {
+     "name": "退市/终止上市风险",
+     "score": 50,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 50,
+   "links": [
+    {
+     "title": "关于公司股票可能被终止上市的风险提示公告",
+     "time": "2026-11-30 16:50",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225695787.PDF"
+    }
+   ],
+   "quote": {
+    "price": 12.56,
+    "chg_pct": 7.08,
+    "turnover_wan": 4610.0,
+    "mktcap_yi": 20.1,
+    "pe": -7.5,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -50
+  },
+  {
+   "market": "A",
+   "code": "603030",
+   "name": "全筑股份",
+   "events": {
+    "delist_risk": {
+     "name": "退市/终止上市风险",
+     "score": 50,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 50,
+   "links": [
+    {
+     "title": "关于股票停牌核查的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225698171.PDF"
+    }
+   ],
+   "quote": {
+    "price": 3.48,
+    "chg_pct": 10.13,
+    "turnover_wan": 12848.0,
+    "mktcap_yi": 45.8,
+    "pe": -21.49,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -50
+  },
+  {
+   "market": "A",
+   "code": "600370",
+   "name": "*ST三房",
+   "events": {
+    "delist_risk": {
+     "name": "退市/终止上市风险",
+     "score": 50,
+     "dir": "neg",
+     "tier": "N"
+    },
+    "lawsuit_debt": {
+     "name": "诉讼/债务/重整风险",
+     "score": 44,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 50,
+   "links": [
+    {
+     "title": "江苏三房巷聚材股份有限公司关于公司股票被实施退市风险警示及其他风险警示相关事项的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697525.PDF"
+    },
+    {
+     "title": "江苏三房巷聚材股份有限公司关于公司及下属公司累计诉讼、仲裁的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697524.PDF"
+    },
+    {
+     "title": "江苏三房巷聚材股份有限公司关于下属公司部分债务逾期进展的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697505.PDF"
+    }
+   ],
+   "quote": {
+    "price": 1.37,
+    "chg_pct": 1.48,
+    "turnover_wan": 3361.0,
+    "mktcap_yi": 55.1,
+    "pe": -8.1,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -50
+  },
+  {
+   "market": "A",
+   "code": "300663",
+   "name": "科蓝软件",
+   "events": {
+    "regulatory": {
+     "name": "立案/处罚/问询",
+     "score": 48,
+     "dir": "neg",
+     "tier": "N"
+    },
+    "financing": {
+     "name": "定增/配售/可转债进展",
+     "score": 58,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 58,
+   "neg": 48,
+   "links": [
+    {
+     "title": "关于公司及相关当事人收到《行政处罚事先告知书》的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225698269.PDF"
+    },
+    {
+     "title": "关于公司股票被实施其他风险警示暨股票及可转债停复牌的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225698268.PDF"
+    }
+   ],
+   "score": 58,
+   "quote": {
+    "price": 7.97,
+    "chg_pct": 20.03,
+    "turnover_wan": 62590.0,
+    "mktcap_yi": 38.1,
+    "pe": -7.67,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -48,
+   "flags": [
+    "事件前已大涨",
+    "量能放大",
+    "多重事件共振",
+    "同时存在利空事件"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002963",
+   "name": "豪尔赛",
+   "events": {
+    "regulatory": {
+     "name": "立案/处罚/问询",
+     "score": 48,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 48,
+   "links": [
+    {
+     "title": "关于收到《行政处罚事先告知书》的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697990.PDF"
+    }
+   ],
+   "quote": {
+    "price": 16.66,
+    "chg_pct": 7.97,
+    "turnover_wan": 15146.0,
+    "mktcap_yi": 25.1,
+    "pe": -19.92,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -48
+  }
+ ],
+ "pool": [
+  {
+   "market": "HK",
+   "code": "01788",
+   "name": "國泰君安國際",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "聯合公告\n(1) 要約人根據公司條例第673條透過計劃安排方式\n將國泰君安國際控股有限公司私有化之建議\n及\n(2) 建議撤銷國泰君安國際控股有限公司股份之上市地位\n法院會議及股東特別大會結果",
+     "time": "2026-11-30 18:54",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001304_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 2.95,
+    "chg_pct": 0.68,
+    "turnover_wan": 8958.0,
+    "mktcap_yi": 281.1,
+    "pe": 20.9,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 104.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000712",
+   "name": "锦龙股份",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于筹划重大资产重组事项的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696743.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 8.01,
+    "chg_pct": -1.11,
+    "turnover_wan": 58314.0,
+    "mktcap_yi": 71.8,
+    "pe": 81.09,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 104.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600738",
+   "name": "丽尚国潮",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "丽尚国潮关于收到要约收购报告书摘要的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697234.PDF"
+    },
+    {
+     "title": "丽尚国潮要约收购报告书摘要",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697226.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 3.62,
+    "chg_pct": -0.82,
+    "turnover_wan": 5581.0,
+    "mktcap_yi": 27.6,
+    "pe": 14.64,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01521",
+   "name": "方達控股",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "聯合公告 延遲寄發有關(1)要約人根據公司法第86條通過計劃安排的方式將方達控股公司*私有化的附先決條件提案；及(2)建議撤銷方達控股公司*的上市地位的計劃文件",
+     "time": "2026-11-30 22:46",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002157_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 2.08,
+    "chg_pct": 0.24,
+    "turnover_wan": 244.0,
+    "mktcap_yi": 42.4,
+    "pe": 80.21,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01086",
+   "name": "好孩子國際",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "根據收購守則規則3.8刊發之公告",
+     "time": "2026-11-30 21:47",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001955_c.pdf"
+    },
+    {
+     "title": "聯合公告 - 寄發計劃文件及購股權要約函件",
+     "time": "2026-11-30 21:46",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001951_c.pdf"
+    },
+    {
+     "title": "購股權要約之接納表格",
+     "time": "2026-11-30 21:44",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001947_c.pdf"
+    },
+    {
+     "title": "(1) 要約人根據開曼群島公司法第86 條以計劃安排方式將好孩子國際控股有限公司私有化之建議；及(2) 建議撤銷上市地位",
+     "time": "2026-11-30 21:37",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001917_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 1.37,
+    "chg_pct": 0.74,
+    "turnover_wan": 681.0,
+    "mktcap_yi": 22.9,
+    "pe": 10.49,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01168",
+   "name": "Z FIN",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "聯合公告 - 進一步延遲寄發計劃文件有關(1)要約人建議根據公司法第99條以協議安排的方式將Z FIN LIMITED私有化；及(2)建議撤回Z FIN LIMITED的上市地位",
+     "time": "2026-11-30 18:21",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001115_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 4.87,
+    "chg_pct": 1.04,
+    "turnover_wan": 20.0,
+    "mktcap_yi": 21.3,
+    "pe": -1.93,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02885",
+   "name": "彼岸控股",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "聯合公告\n寄發綜合文件\n內容有關申萬宏源融資（香港）有限公司為及代表要約人提出無條件強制性現金要約，以收購本公司全部已發行股份（要約人、其最終實益擁有人及彼等的任何一致行動人士已擁有及╱或同意收購者除外）",
+     "time": "2026-11-30 17:31",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000829_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 2.52,
+    "chg_pct": -7.35,
+    "turnover_wan": 916.0,
+    "mktcap_yi": 10.1,
+    "pe": 298.4,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600276",
+   "name": "恒瑞医药",
+   "events": {
+    "incentive": {
+     "name": "股权激励/员工持股",
+     "score": 70,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "恒瑞医药关于2026年A股员工持股计划非交易过户完成的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696136.PDF"
+    },
+    {
+     "title": "恒瑞医药关于药品上市许可申请获受理的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696130.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 49.0,
+    "chg_pct": 0.27,
+    "turnover_wan": 267611.0,
+    "mktcap_yi": 3252.2,
+    "pe": 36.61,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 99.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688171",
+   "name": "纬德信息",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于筹划重大资产重组事项的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696026.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 18.74,
+    "chg_pct": 4.0,
+    "turnover_wan": 5353.0,
+    "mktcap_yi": 21.9,
+    "pe": -353.53,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 98.0,
+   "flags": []
+  },
+  {
+   "market": "A",
+   "code": "000963",
+   "name": "华东医药",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于全资子公司获得美国FDA新药临床试验批准通知的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697479.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 24.28,
+    "chg_pct": 1.17,
+    "turnover_wan": 48646.0,
+    "mktcap_yi": 425.8,
+    "pe": 12.38,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002252",
+   "name": "上海莱士",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于全资子公司获得《药品注册证书》的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696280.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 4.64,
+    "chg_pct": -1.69,
+    "turnover_wan": 36103.0,
+    "mktcap_yi": 305.9,
+    "pe": 28.19,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300009",
+   "name": "安科生物",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司创新药物注射用AK2405获得药物临床试验批准通知书的公告",
+     "time": "2026-11-30 18:28",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225696634.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 7.56,
+    "chg_pct": 2.02,
+    "turnover_wan": 13612.0,
+    "mktcap_yi": 126.3,
+    "pe": 19.38,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600062",
+   "name": "华润双鹤",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "华润双鹤关于全资子公司获得药品注册证书和化学原料药上市申请批准通知书的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696018.PDF"
+    },
+    {
+     "title": "华润双鹤关于控股子公司华润双鹤湘中药业(湖南)有限公司丙戊酸镁缓释片获得药物临床试验批准通知书的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696006.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 14.61,
+    "chg_pct": -0.75,
+    "turnover_wan": 15758.0,
+    "mktcap_yi": 151.7,
+    "pe": 9.74,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600521",
+   "name": "华海药业",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "浙江华海药业股份有限公司关于获得药品注册证书的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695979.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 16.19,
+    "chg_pct": 2.47,
+    "turnover_wan": 31293.0,
+    "mktcap_yi": 242.8,
+    "pe": 25.67,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02096",
+   "name": "先聲藥業",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 - SIM0688（B7H3&#x2f;c-Met雙特異性抗體偶聯藥物）獲國家藥品監督管理局簽發藥物臨床試驗批准通知書",
+     "time": "2026-11-30 20:35",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001739_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 10.34,
+    "chg_pct": -0.29,
+    "turnover_wan": 5615.0,
+    "mktcap_yi": 265.6,
+    "pe": 17.85,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02196",
+   "name": "復星醫藥",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "海外監管公告 - 關於控股子公司藥品獲臨床試驗批准的公告",
+     "time": "2026-11-30 19:16",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001420_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 15.4,
+    "chg_pct": 0.39,
+    "turnover_wan": 5483.0,
+    "mktcap_yi": 404.6,
+    "pe": 10.84,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600513",
+   "name": "联环药业",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "联环药业关于全资子公司获得《药品注册证书》的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695677.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 11.29,
+    "chg_pct": 2.17,
+    "turnover_wan": 7370.0,
+    "mktcap_yi": 32.2,
+    "pe": -66.3,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600196",
+   "name": "复星医药",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "复星医药关于控股子公司药品获临床试验批准的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696864.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 21.3,
+    "chg_pct": -0.47,
+    "turnover_wan": 54234.0,
+    "mktcap_yi": 568.8,
+    "pe": 16.18,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "003020",
+   "name": "立方制药",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于收到药物临床试验批准通知书的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695754.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 13.71,
+    "chg_pct": 1.86,
+    "turnover_wan": 3238.0,
+    "mktcap_yi": 31.3,
+    "pe": 20.41,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002586",
+   "name": "围海股份",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于工程项目中标的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695516.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 2.82,
+    "chg_pct": 1.44,
+    "turnover_wan": 3839.0,
+    "mktcap_yi": 32.3,
+    "pe": 12.69,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603676",
+   "name": "卫信康",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "西藏卫信康医药股份有限公司关于子公司获得药品注册证书的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696014.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 7.54,
+    "chg_pct": 1.62,
+    "turnover_wan": 1058.0,
+    "mktcap_yi": 32.8,
+    "pe": 17.25,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603222",
+   "name": "济民健康",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "济民健康管理股份有限公司关于公司产品获得医疗器械注册证的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695680.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 6.58,
+    "chg_pct": 2.17,
+    "turnover_wan": 4298.0,
+    "mktcap_yi": 34.5,
+    "pe": -13.79,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601089",
+   "name": "福元医药",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "北京福元医药股份有限公司关于佩玛贝特片获得药品注册证书的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695414.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 14.65,
+    "chg_pct": 0.07,
+    "turnover_wan": 5095.0,
+    "mktcap_yi": 70.3,
+    "pe": 19.12,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01276",
+   "name": "恒瑞醫藥",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "海外監管公告 - 關於藥品上市許可申請獲受理的提示性公告",
+     "time": "2026-11-30 18:26",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001127_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 47.2,
+    "chg_pct": 2.83,
+    "turnover_wan": 15514.0,
+    "mktcap_yi": 3132.8,
+    "pe": 36.69,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 93.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "00267",
+   "name": "中信股份",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "海外監管公告 &ndash; 中信海洋直升機股份有限公司關於與中海油國際融資租賃有限公司簽署框架協議暨關聯交易的公告",
+     "time": "2026-11-30 16:47",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000560_c.pdf"
+    },
+    {
+     "title": "海外監管公告 &ndash; 中信海洋直升機股份有限公司關於與中信金融租賃有限公司簽署框架協議暨關聯交易的公告",
+     "time": "2026-11-30 16:45",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000540_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 12.18,
+    "chg_pct": 1.75,
+    "turnover_wan": 34761.0,
+    "mktcap_yi": 3543.2,
+    "pe": 5.45,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 93.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002307",
+   "name": "北新路桥",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "工程中标公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695453.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 2.77,
+    "chg_pct": 4.53,
+    "turnover_wan": 15353.0,
+    "mktcap_yi": 45.7,
+    "pe": -10.76,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 93.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300093",
+   "name": "金刚光伏",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于签署日常经营重大合同的公告",
+     "time": "2026-11-30 17:54",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225696683.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 11.95,
+    "chg_pct": 3.82,
+    "turnover_wan": 36266.0,
+    "mktcap_yi": 66.1,
+    "pe": 15.33,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 93.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301211",
+   "name": "亨迪药业",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于硫酸阿托品注射液获得药品注册证书的公告",
+     "time": "2026-11-30 15:46",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225695332.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 12.2,
+    "chg_pct": 5.26,
+    "turnover_wan": 46503.0,
+    "mktcap_yi": 51.0,
+    "pe": 94.99,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 93.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "00807",
+   "name": "上海實業環境",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "根據新加坡收購守則規則3.2、新加坡上市手冊附錄7.1、香港收購守則規則3.7、香港上市規則第13.09條及香港證券及期貨條例第XIVA部項下內幕消息條文刊發的公告及恢復買賣",
+     "time": "2026-11-30 19:25",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001454_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 1.35,
+    "chg_pct": 18.42,
+    "turnover_wan": 3465.0,
+    "mktcap_yi": 34.8,
+    "pe": 5.14,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 92.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01093",
+   "name": "石藥集團",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 - KRAS mRNA腫瘤疫苗 (SYS6085 注射液) 在中國獲臨床試驗批准",
+     "time": "2026-11-30 21:18",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001829_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.54,
+    "chg_pct": 6.29,
+    "turnover_wan": 113052.0,
+    "mktcap_yi": 984.0,
+    "pe": 22.89,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 91.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603686",
+   "name": "福龙马",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "福龙马：关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696614.PDF"
+    },
+    {
+     "title": "福龙马：关于2026年11月环卫服务项目中标的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696605.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 12.87,
+    "chg_pct": 10.0,
+    "turnover_wan": 28704.0,
+    "mktcap_yi": 53.5,
+    "pe": 31.65,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 91.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688282",
+   "name": "理工导航",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "北京理工导航控制科技股份有限公司关于控股子公司签订日常经营重大合同的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695540.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 42.4,
+    "chg_pct": 6.94,
+    "turnover_wan": 5680.0,
+    "mktcap_yi": 37.8,
+    "pe": -79.91,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 91.0,
+   "flags": []
+  },
+  {
+   "market": "A",
+   "code": "000887",
+   "name": "中鼎股份",
+   "events": {
+    "dividend": {
+     "name": "分红派息/特别股息",
+     "score": 65,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "2026年中期分红派息实施公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695716.PDF"
+    },
+    {
+     "title": "关于调整股份回购价格上限的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695715.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 15.87,
+    "chg_pct": 6.94,
+    "turnover_wan": 72867.0,
+    "mktcap_yi": 208.9,
+    "pe": 17.13,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 88.0,
+   "flags": [
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002517",
+   "name": "恺英网络",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "dividend": {
+     "name": "分红派息/特别股息",
+     "score": 65,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于2026年前三季度权益分派实施后调整回购股份价格上限的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695682.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 14.55,
+    "chg_pct": 3.63,
+    "turnover_wan": 76121.0,
+    "mktcap_yi": 310.9,
+    "pe": 13.01,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 88.0,
+   "flags": [
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601137",
+   "name": "博威合金",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "incentive": {
+     "name": "股权激励/员工持股",
+     "score": 70,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "博威合金关于以集中竞价交易方式回购股份方案的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695704.PDF"
+    },
+    {
+     "title": "博威合金关于2023年股票期权与限制性股票激励计划预留授予期权第三个行权期行权条件未成就及注销股票期权的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695702.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 15.01,
+    "chg_pct": 3.16,
+    "turnover_wan": 21087.0,
+    "mktcap_yi": 137.8,
+    "pe": -88.48,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 88.0,
+   "flags": [
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002534",
+   "name": "西子洁能",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购公司股份方案的公告暨回购股份报告书",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225698055.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 12.99,
+    "chg_pct": 2.69,
+    "turnover_wan": 12454.0,
+    "mktcap_yi": 108.6,
+    "pe": 35.83,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300919",
+   "name": "中伟新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司控股股东增持公司股份权益变动触及1%整数倍的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696754.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 30.08,
+    "chg_pct": -0.56,
+    "turnover_wan": 56059.0,
+    "mktcap_yi": 314.2,
+    "pe": 13.9,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300144",
+   "name": "宋城演艺",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-11-30 17:56",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225696684.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 5.13,
+    "chg_pct": -0.39,
+    "turnover_wan": 21638.0,
+    "mktcap_yi": 133.8,
+    "pe": 22.56,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603092",
+   "name": "德力佳",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于以集中竞价交易方式回购股份的预案",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697047.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 33.6,
+    "chg_pct": 2.69,
+    "turnover_wan": 6850.0,
+    "mktcap_yi": 134.4,
+    "pe": 16.22,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "605296",
+   "name": "神农集团",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "云南神农农业产业集团股份有限公司关于实施回购股份注销暨股份变动的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696657.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 31.7,
+    "chg_pct": 1.38,
+    "turnover_wan": 8213.0,
+    "mktcap_yi": 166.8,
+    "pe": -15.25,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601699",
+   "name": "潞安环能",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "潞安环能关于控股股东首次增持公司股份暨增持计划的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696487.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 12.85,
+    "chg_pct": -2.28,
+    "turnover_wan": 60277.0,
+    "mktcap_yi": 384.4,
+    "pe": 17.14,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600219",
+   "name": "南山铝业",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "山东南山铝业股份有限公司关于完成回购股份注销暨股份变动公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695478.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 4.17,
+    "chg_pct": -1.18,
+    "turnover_wan": 50295.0,
+    "mktcap_yi": 473.8,
+    "pe": 10.92,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "00468",
+   "name": "紛美包裝",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    },
+    "lawsuit_debt": {
+     "name": "诉讼/债务/重整风险",
+     "score": 44,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 92,
+   "neg": 44,
+   "links": [
+    {
+     "title": "上市覆核委員會的決定及取消上市",
+     "time": "2026-11-30 16:32",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000413_c.pdf"
+    },
+    {
+     "title": "內幕消息\n(1)訴訟判決；及\n(2)繼續暫停買賣",
+     "time": "2026-11-30 16:30",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000383_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 2.274,
+    "chg_pct": 0.0,
+    "turnover_wan": null,
+    "mktcap_yi": 32.0,
+    "pe": 54.79,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "多重事件共振",
+    "同时存在利空事件"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002051",
+   "name": "中工国际",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697441.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 7.63,
+    "chg_pct": 0.53,
+    "turnover_wan": 12404.0,
+    "mktcap_yi": 93.6,
+    "pe": 36.2,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002772",
+   "name": "众兴菌业",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司控股股东、实际控制人提议回购公司股份的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696442.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 7.28,
+    "chg_pct": 2.54,
+    "turnover_wan": 6480.0,
+    "mktcap_yi": 27.3,
+    "pe": 12.71,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "003041",
+   "name": "真爱美家",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份进展的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696279.PDF"
+    },
+    {
+     "title": "2026年第三期回购股份报告书公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696278.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 34.78,
+    "chg_pct": 1.31,
+    "turnover_wan": 6345.0,
+    "mktcap_yi": 50.1,
+    "pe": 125.57,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002988",
+   "name": "豪美新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "回购股份报告书",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696168.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 29.12,
+    "chg_pct": 1.68,
+    "turnover_wan": 17000.0,
+    "mktcap_yi": 72.7,
+    "pe": 144.62,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300343",
+   "name": "联创股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-11-30 17:16",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225696207.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 4.27,
+    "chg_pct": 1.67,
+    "turnover_wan": 7420.0,
+    "mktcap_yi": 45.6,
+    "pe": 61.42,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300221",
+   "name": "银禧科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-11-30 15:56",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225695450.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 11.88,
+    "chg_pct": -2.06,
+    "turnover_wan": 48792.0,
+    "mktcap_yi": 56.3,
+    "pe": 35.18,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601700",
+   "name": "风范股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于以集中竞价交易方式回购股份（第三期）方案的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696874.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 5.06,
+    "chg_pct": 2.64,
+    "turnover_wan": 13717.0,
+    "mktcap_yi": 57.6,
+    "pe": -20.18,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603120",
+   "name": "肯特催化",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696670.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 41.5,
+    "chg_pct": 1.97,
+    "turnover_wan": 9557.0,
+    "mktcap_yi": 37.5,
+    "pe": 46.7,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603223",
+   "name": "恒通股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "恒通物流股份有限公司关于完成回购股份注销暨股东权益变动触及1%刻度的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695648.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 8.78,
+    "chg_pct": 2.33,
+    "turnover_wan": 14739.0,
+    "mktcap_yi": 61.0,
+    "pe": 17.27,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688196",
+   "name": "卓越新能",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "卓越新能关于收到实际控制人、董事长、总经理提议回购公司股份的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695541.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 28.46,
+    "chg_pct": 1.5,
+    "turnover_wan": 6158.0,
+    "mktcap_yi": 36.2,
+    "pe": 240.69,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603350",
+   "name": "安乃达",
+   "events": {
+    "dividend": {
+     "name": "分红派息/特别股息",
+     "score": 65,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "incentive": {
+     "name": "股权激励/员工持股",
+     "score": 70,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 70,
+   "neg": 0,
+   "links": [
+    {
+     "title": "2026年前三季度权益分派实施公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696236.PDF"
+    },
+    {
+     "title": "关于2025年限制性股票与股票期权激励计划预留权益失效的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696232.PDF"
+    }
+   ],
+   "score": 70,
+   "quote": {
+    "price": 24.96,
+    "chg_pct": 2.21,
+    "turnover_wan": 4238.0,
+    "mktcap_yi": 29.1,
+    "pe": 35.89,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002655",
+   "name": "共达电声",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "共达电声股份有限公司关于对外投资签署的《股权投资框架协议》的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695498.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 29.33,
+    "chg_pct": 7.48,
+    "turnover_wan": 84976.0,
+    "mktcap_yi": 107.8,
+    "pe": 506.81,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688517",
+   "name": "金冠电气",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "产品中标的自愿性披露公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696530.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 17.16,
+    "chg_pct": 10.14,
+    "turnover_wan": 15454.0,
+    "mktcap_yi": 23.4,
+    "pe": 46.05,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000425",
+   "name": "徐工机械",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于控股股东增持公司股份计划的进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696399.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 6.65,
+    "chg_pct": 1.22,
+    "turnover_wan": 70842.0,
+    "mktcap_yi": 778.8,
+    "pe": 12.56,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000757",
+   "name": "浩物股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份注销完成暨股份变动的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697671.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.27,
+    "chg_pct": 0.31,
+    "turnover_wan": 4570.0,
+    "mktcap_yi": 17.2,
+    "pe": 49.19,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002671",
+   "name": "龙泉股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份注销完成暨控股股东及其一致行动人持股比例被动增加触及1%及5%整数倍的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696190.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.3,
+    "chg_pct": 0.3,
+    "turnover_wan": 3339.0,
+    "mktcap_yi": 18.2,
+    "pe": -21.14,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002054",
+   "name": "德美化工",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份实施完成暨股份变动的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696169.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 6.04,
+    "chg_pct": 2.55,
+    "turnover_wan": 5454.0,
+    "mktcap_yi": 29.1,
+    "pe": 15.64,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002481",
+   "name": "双塔食品",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份比例达到2%暨回购进展的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695779.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.99,
+    "chg_pct": 0.76,
+    "turnover_wan": 4915.0,
+    "mktcap_yi": 49.2,
+    "pe": 127.51,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300610",
+   "name": "晨化股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695509.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 8.37,
+    "chg_pct": 2.45,
+    "turnover_wan": 3639.0,
+    "mktcap_yi": 17.8,
+    "pe": 21.14,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300848",
+   "name": "美瑞新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-11-30 20:28",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225698038.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 8.75,
+    "chg_pct": 2.1,
+    "turnover_wan": 3669.0,
+    "mktcap_yi": 37.4,
+    "pe": 102.61,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300664",
+   "name": "鹏鹞环保",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-11-30 16:20",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225695580.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 4.05,
+    "chg_pct": 1.5,
+    "turnover_wan": 3138.0,
+    "mktcap_yi": 30.5,
+    "pe": 24.25,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600422",
+   "name": "昆药集团",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "昆药集团关于控股股东增持公司股份暨权益变动触及1%、5%刻度的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697460.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 8.13,
+    "chg_pct": -0.37,
+    "turnover_wan": 5588.0,
+    "mktcap_yi": 61.5,
+    "pe": -21.57,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "605138",
+   "name": "盛泰集团",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "盛泰智造集团股份有限公司关于控股股东增持计划实施完毕暨增持结果公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696596.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 4.91,
+    "chg_pct": 0.82,
+    "turnover_wan": 1786.0,
+    "mktcap_yi": 27.3,
+    "pe": 19.52,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600612",
+   "name": "老凤祥",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "老凤祥股份有限公司关于以集中竞价交易方式回购股份的回购报告书",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696033.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 31.54,
+    "chg_pct": 0.8,
+    "turnover_wan": 5958.0,
+    "mktcap_yi": 165.0,
+    "pe": 18.15,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "605259",
+   "name": "绿田机械",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "绿田机械关于股份回购进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696003.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 16.12,
+    "chg_pct": 0.88,
+    "turnover_wan": 1470.0,
+    "mktcap_yi": 27.8,
+    "pe": 15.56,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600346",
+   "name": "恒力石化",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "恒力石化关于股份回购进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695409.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 14.85,
+    "chg_pct": -1.59,
+    "turnover_wan": 74534.0,
+    "mktcap_yi": 1045.3,
+    "pe": 8.49,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "03296",
+   "name": "華勤技術",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "海外監管公告 - 關於2026年第三期A股股份回購比例達1%及回購實施結果暨股份變動的公告",
+     "time": "2026-11-30 20:43",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001770_c.pdf"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 50.45,
+    "chg_pct": 0.98,
+    "turnover_wan": 8483.0,
+    "mktcap_yi": 764.7,
+    "pe": 16.92,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02579",
+   "name": "中偉新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "中偉新材料股份有限公司關於公司控股股東增持公司股份權益變動觸及1%整數倍的公告",
+     "time": "2026-11-30 20:32",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001730_c.pdf"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 16.16,
+    "chg_pct": 2.93,
+    "turnover_wan": 1323.0,
+    "mktcap_yi": 168.8,
+    "pe": 9.71,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "001266",
+   "name": "宏英智能",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225697440.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 32.11,
+    "chg_pct": 4.15,
+    "turnover_wan": 11570.0,
+    "mktcap_yi": 33.3,
+    "pe": 67.97,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002858",
+   "name": "力盛体育",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696275.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 9.45,
+    "chg_pct": 3.85,
+    "turnover_wan": 6116.0,
+    "mktcap_yi": 17.6,
+    "pe": -178.52,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002826",
+   "name": "易明医药",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695717.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 15.15,
+    "chg_pct": 3.13,
+    "turnover_wan": 6159.0,
+    "mktcap_yi": 28.9,
+    "pe": 26.22,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "001365",
+   "name": "天海电子",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于董事长提议回购公司股份的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695494.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 26.18,
+    "chg_pct": 4.68,
+    "turnover_wan": 11509.0,
+    "mktcap_yi": 137.4,
+    "pe": 27.68,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002273",
+   "name": "水晶光电",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展情况的公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225695493.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 24.02,
+    "chg_pct": 3.98,
+    "turnover_wan": 130253.0,
+    "mktcap_yi": 334.0,
+    "pe": 27.08,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300811",
+   "name": "铂科新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司股份回购完成暨股份变动的公告",
+     "time": "2026-11-30 18:32",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225697053.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 61.45,
+    "chg_pct": 4.86,
+    "turnover_wan": 92982.0,
+    "mktcap_yi": 250.9,
+    "pe": 46.43,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300819",
+   "name": "聚杰微纤",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司控股股东增持股份计划的公告",
+     "time": "2026-11-30 16:59",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-30/1225695944.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 31.06,
+    "chg_pct": 6.12,
+    "turnover_wan": 9992.0,
+    "mktcap_yi": 46.3,
+    "pe": 110.96,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688176",
+   "name": "亚虹医药",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "江苏亚虹医药科技股份有限公司关于收到公司控股股东、实际控制人兼董事长提议回购公司股份的提示性公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696851.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 9.83,
+    "chg_pct": 3.47,
+    "turnover_wan": 7187.0,
+    "mktcap_yi": 56.2,
+    "pe": -10.63,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688321",
+   "name": "微芯生物",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展公告",
+     "time": "2026-12-01 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-01/1225696580.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 17.89,
+    "chg_pct": 3.53,
+    "turnover_wan": 18720.0,
+    "mktcap_yi": 79.2,
+    "pe": 111.04,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 82.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600016",
+   "name": "民生银行",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：银行/金融",
+     "score": 68,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 68,
+   "neg": 0,
+   "links": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "time": "2026-12-01 06:35",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 68,
+   "news": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "time": "2026-12-01 06:35",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "银行/金融"
+   ],
+   "quote": {
+    "price": 3.54,
+    "chg_pct": 0.57,
+    "turnover_wan": 138831.0,
+    "mktcap_yi": 1549.9,
+    "pe": 5.88,
+    "pb": null,
+    "industry": "银行/金融"
+   },
+   "news_bucket": "finance",
+   "news_label": "银行/金融",
+   "score": 68,
+   "final_score": 78.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601600",
+   "name": "中国铝业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 7.78,
+    "chg_pct": -0.26,
+    "turnover_wan": 141295.0,
+    "mktcap_yi": 1334.6,
+    "pe": 6.77,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600489",
+   "name": "中金黄金",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 17.82,
+    "chg_pct": -0.28,
+    "turnover_wan": 144200.0,
+    "mktcap_yi": 863.8,
+    "pe": 12.44,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600188",
+   "name": "兖矿能源",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 16.76,
+    "chg_pct": -0.71,
+    "turnover_wan": 96171.0,
+    "mktcap_yi": 1682.2,
+    "pe": 12.9,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600111",
+   "name": "北方稀土",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 32.57,
+    "chg_pct": 0.65,
+    "turnover_wan": 186533.0,
+    "mktcap_yi": 1177.4,
+    "pe": 27.03,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002466",
+   "name": "天齐锂业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 33.54,
+    "chg_pct": 2.79,
+    "turnover_wan": 136424.0,
+    "mktcap_yi": 574.6,
+    "pe": 9.76,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600547",
+   "name": "山东黄金",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 24.62,
+    "chg_pct": 1.03,
+    "turnover_wan": 197305.0,
+    "mktcap_yi": 1135.0,
+    "pe": 28.63,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600362",
+   "name": "江西铜业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 30.18,
+    "chg_pct": 1.41,
+    "turnover_wan": 123512.0,
+    "mktcap_yi": 1045.0,
+    "pe": 8.17,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603993",
+   "name": "洛阳钼业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 12.75,
+    "chg_pct": 0.63,
+    "turnover_wan": 314519.0,
+    "mktcap_yi": 2727.8,
+    "pe": 9.07,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000630",
+   "name": "铜陵有色",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 4.46,
+    "chg_pct": 0.45,
+    "turnover_wan": 91548.0,
+    "mktcap_yi": 598.1,
+    "pe": 10.51,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601088",
+   "name": "中国神华",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 50.35,
+    "chg_pct": -1.0,
+    "turnover_wan": 318308.0,
+    "mktcap_yi": 10920.6,
+    "pe": 20.05,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 69.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601899",
+   "name": "紫金矿业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "time": "2026-12-01 01:33",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "type": "news",
+     "source": "Electrek"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "time": "2026-12-01 01:33",
+     "source": "Electrek"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 24.9,
+    "chg_pct": 0.2,
+    "turnover_wan": 631624.0,
+    "mktcap_yi": 6621.1,
+    "pe": 9.27,
+    "pb": null,
+    "industry": "矿业/金属"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 69.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300059",
+   "name": "东方财富",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：银行/金融",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "time": "2026-12-01 06:35",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "time": "2026-12-01 06:35",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "银行/金融"
+   ],
+   "quote": {
+    "price": 18.96,
+    "chg_pct": -0.89,
+    "turnover_wan": 708455.0,
+    "mktcap_yi": 2999.9,
+    "pe": 20.14,
+    "pb": null,
+    "industry": "银行/金融"
+   },
+   "news_bucket": "finance",
+   "news_label": "银行/金融",
+   "score": 59,
+   "final_score": 69.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601009",
+   "name": "南京银行",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：银行/金融",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "time": "2026-12-01 06:35",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "time": "2026-12-01 06:35",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "银行/金融"
+   ],
+   "quote": {
+    "price": 13.11,
+    "chg_pct": 0.46,
+    "turnover_wan": 89742.0,
+    "mktcap_yi": 1620.9,
+    "pe": 6.97,
+    "pb": null,
+    "industry": "银行/金融"
+   },
+   "news_bucket": "finance",
+   "news_label": "银行/金融",
+   "score": 59,
+   "final_score": 69.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000001",
+   "name": "平安银行",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：银行/金融",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "time": "2026-12-01 06:35",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+     "url": "https://wallstreetcn.com/livenews/3208219",
+     "time": "2026-12-01 06:35",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "银行/金融"
+   ],
+   "quote": {
+    "price": 12.22,
+    "chg_pct": -0.08,
+    "turnover_wan": 207784.0,
+    "mktcap_yi": 2371.4,
+    "pe": 5.45,
+    "pb": null,
+    "industry": "银行/金融"
+   },
+   "news_bucket": "finance",
+   "news_label": "银行/金融",
+   "score": 59,
+   "final_score": 69.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  }
+ ]
+}

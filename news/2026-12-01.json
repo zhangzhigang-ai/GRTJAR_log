@@ -1,0 +1,835 @@
+{
+ "date": "2026-12-01",
+ "window": {
+  "start": "2026-11-30 06:20",
+  "end": "2026-12-01 08:20"
+ },
+ "counts": {
+  "raw": 588,
+  "in_window": 198,
+  "after_dedupe": 198,
+  "selected": 40
+ },
+ "source_stats": {
+  "Semiconductor Engineering": 10,
+  "Semiconductor Digest": 100,
+  "EE Times": 10,
+  "Mining.com": 36,
+  "International Mining": 12,
+  "Coal Age": 10,
+  "Utility Dive": 10,
+  "POWER Magazine": 0,
+  "Renewable Energy World": 10,
+  "Electrek": 150,
+  "InsideEVs": 20,
+  "Automotive World": 20,
+  "CNBC": 30,
+  "MarketWatch Top Stories": 10,
+  "WSJ Markets": 20,
+  "Hellenic Shipping News": 20,
+  "新浪财经 7×24": 60,
+  "华尔街见闻快讯": 60
+ },
+ "by_industry": {
+  "semiconductor": [
+   {
+    "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+    "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+    "published": "2026-12-01 05:57",
+    "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a cr",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
+    "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/",
+    "published": "2026-12-01 01:06",
+    "summary": "Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Strategic Challenges And Options For Nvidia",
+    "url": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia/",
+    "published": "2026-11-30 16:01",
+    "summary": "Jensen is back. Now what? The post Strategic Challenges And Options For Nvidia appeared first on Semiconductor Engineering.",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+    "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+    "published": "2026-12-01 06:02",
+    "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "published": "2026-11-30 15:20",
+    "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Canada Tackles Lab-to-Fab Skills Gap",
+    "url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+    "published": "2026-12-01 08:00",
+    "summary": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.4
+   },
+   {
+    "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
+    "url": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
+    "published": "2026-11-30 21:05",
+    "summary": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.4
+   },
+   {
+    "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+    "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+    "published": "2026-12-01 05:36",
+    "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 1,
+    "score": 7.9
+   }
+  ],
+  "mining": [
+   {
+    "title": "EU pushes MMG-Anglo nickel deal deadline to Jan. 27",
+    "url": "https://www.mining.com/eu-pushes-mmg-anglo-nickel-deal-deadline-to-jan-27/",
+    "published": "2026-11-30 17:30",
+    "summary": "The $500 million acquisition faces scrutiny over Chinese control of ferronickel supplies vital to European steelmakers.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 12.3
+   },
+   {
+    "title": "Gunnison, Guardian to jointly target US defence supply chains",
+    "url": "https://www.mining.com/gunnison-guardian-to-jointly-target-us-defence-supply-chains/",
+    "published": "2026-11-30 17:55",
+    "summary": "Arizona copper and Nevada tungsten could become specialty feedstocks for 3D printing as Washington prioritizes US supply.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "Caravel study puts copper project’s cost at $1.8 billion",
+    "url": "https://www.mining.com/caravel-study-puts-copper-projects-cost-at-1-8b/",
+    "published": "2026-11-30 22:01",
+    "summary": "The project site holds one of Australia’s largest undeveloped copper deposits, targeting an investment decision in July 2028.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "Norway won’t block ACG’s $220 million Nussir copper deal",
+    "url": "https://www.mining.com/norway-wont-block-acgs-220m-nussir-copper-deal/",
+    "published": "2026-11-30 22:01",
+    "summary": "The country has proposed monitoring future ownership changes amid scrutiny of the buyer’s CEO over reported Russian ties.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "Op-Ed: Canada undermines ‘one project-one review’ approach",
+    "url": "https://www.mining.com/op-ed-canada-undermines-one-project-one-review-approach/",
+    "published": "2026-11-30 18:00",
+    "summary": "Ottawa’s decision to impose dual environmental reviews on a Nova Scotia project risks undermining mining sector reforms.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "VinFast to buy Mercedes-Benz and Nissan plant in Mexico",
+    "url": "https://www.automotiveworld.com/news/vinfast-to-buy-mercedes-benz-and-nissan-plant-in-mexico/",
+    "published": "2026-11-30 14:45",
+    "summary": "VinFast is buying capacity ready-made, using a proven Mexican plant to cut the time and risk of entering Latin America The post VinFast to buy Mercedes-Benz and Nissan plant in Mexico appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "mining",
+    "impact_hits": 2,
+    "score": 10.2
+   },
+   {
+    "title": "Cornish Lithium taps Lilac Solutions’ extraction technology for UK project",
+    "url": "https://www.mining.com/cornish-lithium-taps-lilac-solutions-extraction-technology-for-uk-project/",
+    "published": "2026-12-01 02:55",
+    "summary": "The Lilac IX technology selectively recovers lithium from brine using ceramic-based, ion-exchange beads rather than conventional evaporation ponds.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "White Cliff posts first Danvers copper resource",
+    "url": "https://www.mining.com/white-cliff-posts-first-danvers-copper-resource/",
+    "published": "2026-11-30 19:55",
+    "summary": "The property covers about 2,000 sq. km. and hosts two different copper exploration opportunities.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 9.6
+   }
+  ],
+  "power": [
+   {
+    "title": "From pipeline to power: What will determine which data center projects get built?",
+    "url": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
+    "published": "2026-11-30 18:00",
+    "summary": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "mining",
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 12.3
+   },
+   {
+    "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+    "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853/",
+    "published": "2026-11-30 21:38",
+    "summary": "Peak electricity demand in the Southwest Power Pool’s territory could grow 90% by 2035, according to the grid operator’s 2026 Integrated Transmission Plan.",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "Floating LNG solutions gain traction across the value chain, from liquefaction to storage and bunkering",
+    "url": "https://www.hellenicshippingnews.com/floating-lng-solutions-gain-traction-across-the-value-chain-from-liquefaction-to-storage-and-bunkering/",
+    "published": "2026-12-01 06:00",
+    "summary": "The LNG carrier market is witnessing a structural shift whereby older steam-turbine and early-generation vessels, which were squeezed out of conventional LNG shipping, are finding a second life in conversion projects. This can be seen in growing investments in floating infrastructure with various re",
+    "source": "Hellenic Shipping News",
+    "region": "GR",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining",
+     "power"
+    ],
+    "industries": [
+     "mining",
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Eco Wave Power to explore potential wave energy expansion in Africa",
+    "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/eco-wave-power-to-explore-potential-wave-energy-expansion-in-africa/",
+    "published": "2026-12-01 05:34",
+    "summary": "Eco Wave Power U.S. received a Letter of Intent from an African utility to explore up to 100 MW of wave energy capacity, advancing discussions on feasibility.",
+    "source": "Renewable Energy World",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 9.1
+   },
+   {
+    "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+    "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
+    "published": "2026-12-01 04:04",
+    "summary": "US electricity generation from renewables grew by nearly 11% in the first nine months of 2026 compared to the same period in 2025, bringing renewables’ share of total US electricity generation to 27.6%, according to new US Energy Information Administration (EIA) data reviewed by the SUN DAY Campaign",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "power",
+     "auto"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "published": "2026-12-01 06:30",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "power",
+     "macro"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+    "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
+    "published": "2026-12-01 00:37",
+    "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That “overshoots the mark,” he said.",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 7.5
+   },
+   {
+    "title": "SpaceX将在美国得州巨型数据中心采用Bloom Energy燃料电池系统",
+    "url": "https://wallstreetcn.com/livenews/3208182",
+    "published": "2026-12-01 04:52",
+    "summary": "根据提交给美国得克萨斯州监管机构的一份空气质量许可证申请，马斯克旗下太空探索公司SpaceX计划使用Bloom Energy Corp.的系统为其位于得州的一个超级计算设施供电。 SpaceX在11月13日提交给得州环境质量委员会（TCEQ）的许可证申请中表示，位于星基地（Starbase）的该设施内，Bloom的燃料电池装机容量将达到约4.3吉瓦（GW）。这相当于四座传统核反应堆的发电能力。 该许可证申请首次公开披露了埃隆·马斯克的太空探索公司与Bloom之间的合作关系。彭博社通过公共记录法案申请获得了这份许可申请文件。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "power",
+     "general"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 6.4
+   }
+  ],
+  "auto": [
+   {
+    "title": "Euro 7 takes effect with first EV battery durability rules",
+    "url": "https://www.automotiveworld.com/news/euro-7-takes-effect-with-first-ev-battery-durability-rules/",
+    "published": "2026-11-30 22:31",
+    "summary": "Euro 7 now applies to new car type approvals, setting the first EU durability requirements for EV and plug-in hybrid batteries The post Euro 7 takes effect with first EV battery durability rules appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+    "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+    "published": "2026-12-01 01:33",
+    "summary": "Half off an electric vehicle for Black Friday? BYD took advantage of the opportunity, offering up to nearly 50% off vehicles in Germany. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 1,
+    "score": 11.5
+   },
+   {
+    "title": "Global light vehicle sales forecast – November 2026 edition",
+    "url": "https://www.automotiveworld.com/data/global-light-vehicle-sales-forecast-november-2026-edition/",
+    "published": "2026-11-30 16:29",
+    "summary": "Automotive World's monthly global LV sales forecast provides a snapshot of past and future sales volumes broken down by region. By Jonathan Storey The post Global light vehicle sales forecast – November 2026 edition appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 1,
+    "score": 11.1
+   },
+   {
+    "title": "Autonomous Mobility Newsletter – November 30, 2026",
+    "url": "https://www.automotiveworld.com/newsletters/autonomous-mobility-newsletter-november-30-2026/",
+    "published": "2026-12-01 00:28",
+    "summary": "Your weekly roundup of the key developments shaping the future of autonomous mobility. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Autonomous Mobility Newsletter – November 30, 2026 appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "semiconductor",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "Electrify America is gearing up for 800 kW EV charging",
+    "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/",
+    "published": "2026-12-01 01:56",
+    "summary": "Electrify America announced today that it plans to pilot DC fast chargers capable of delivering up to 800 kW in 2027, build larger charging stations, and continue adding Tesla-style NACS plugs to its existing chargers. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Toyota bets on its first EREV to stem losses in China",
+    "url": "https://www.automotiveworld.com/news/toyota-bets-on-its-first-erev-to-stem-losses-in-china/",
+    "published": "2026-11-30 23:02",
+    "summary": "Toyota is adopting the plug-in format Chinese rivals used to win share, but Japanese brands hold just 3% of China's NEV market The post Toyota bets on its first EREV to stem losses in China appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Nidec Mobility picks onsemi EliteSiC JFETs for hybrids",
+    "url": "https://www.automotiveworld.com/news/nidec-mobility-picks-onsemi-elitesic-jfets-for-hybrids/",
+    "published": "2026-11-30 14:40",
+    "summary": "Silicon carbide is moving beyond battery EV inverters into hybrid power electronics, widening the market for onsemi’s technology The post Nidec Mobility picks onsemi EliteSiC JFETs for hybrids appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Commercial Vehicle Newsletter – November 30, 2026",
+    "url": "https://www.automotiveworld.com/newsletters/commercial-vehicle-newsletter-november-30-2026/",
+    "published": "2026-12-01 00:26",
+    "summary": "Your weekly roundup of the key developments across the global commercial vehicle industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Commercial Vehicle Newsletter – November 30, 2026 appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "semiconductor",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.4
+   }
+  ],
+  "macro": [
+   {
+    "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+    "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+    "published": "2026-11-30 19:06",
+    "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "macro"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 9.1
+   },
+   {
+    "title": "华尔街见闻早餐 | 2026年12月1日",
+    "url": "https://wallstreetcn.com/livenews/3208232",
+    "published": "2026-12-01 07:30",
+    "summary": "AI股月末连涨两日，美股存储与光通信股继续领涨，标普500指数11月仍累跌3%；黄金冲高转跌，11月大宗商品全线下挫；油价6月以来首次月度下跌；铜价创十五年最差月度。 中国11月官方制造业PMI升至49.4，高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50。 中国商务部：对部分腿式机器人相关物项实施出口管制。 工信部等四部门部署生物制造“十五五”：到2030年产值力争翻番，培育10个超500亿元产业集群。 特朗普：以色列组建新政府前不应袭击伊朗。 黄仁勋国会听证前突生变数：众院情报委员会被移出问询名单。 Anthropic推迟发布下一代AI模型。 美国黑五零售销售同比增长5.8%",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
+    "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
+    "published": "2026-12-01 01:05",
+    "summary": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable — and unpromotable — and how to escape the trap and get ahead.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "macro"
+    ],
+    "primary": "macro",
+    "impact_hits": 2,
+    "score": 7.0
+   },
+   {
+    "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+    "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+    "published": "2026-12-01 06:00",
+    "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "macro"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 6.7
+   }
+  ],
+  "general": [
+   {
+    "title": "年内已有47家A股上市公司涉业绩补偿纠纷",
+    "url": "https://wallstreetcn.com/livenews/3208235",
+    "published": "2026-12-01 07:38",
+    "summary": "在上市公司并购交易中，业绩对赌本是用来支撑估值溢价、绑定原管理团队的制度安排。如今，部分公司因业绩对赌失败，引发了业绩补偿纠纷。据梳理，今年以来，已有47家A股上市公司披露52起业绩补偿纠纷，覆盖电气设备、硬件设备、机械、交通运输、软件服务等多个行业。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 2,
+    "score": 7.0
+   },
+   {
+    "title": "券商12月“金股”密集出炉，三大方向投资机遇获重视",
+    "url": "https://wallstreetcn.com/livenews/3208221",
+    "published": "2026-12-01 06:40",
+    "summary": "11月行情收官之际，券商12月“金股”组合也陆续出炉。Wind数据显示，截至11月30日发稿时，已有近百只A股及港股标的获得券商推荐，其投资价值受到关注。回顾券商金股指数11月表现，超过20个指数同时期取得正收益，各指数表现分化明显。展望A股12月走势，业内机构认为，短期看，市场情绪有所修复，行情或逐渐震荡企稳，未来伴随新兴经济体景气度改善、强美元压制效果逐步消解，中国资产中的非AI板块有望出现更多机会，投资者可保持乐观。具体配置上，硬科技赛道、政策发力重点方向以及高景气板块的机遇值得重视。（中证报）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+    "url": "https://wallstreetcn.com/livenews/3208219",
+    "published": "2026-12-01 06:35",
+    "summary": "近日，福建金融监管局批复同意漳浦民生村镇银行解散，上海嘉定民生村镇银行收购方案同步获批。待走完流程，民生银行发起设立的29家村镇银行将全部不再保留独立法人身份，改建为分支机构。十余年前，多家股份行批量发起设立村镇银行，是当时支持农村普惠金融的重要布局。如今，在净息差持续收窄、管理成本高企、风险管控压力加大的约束下，将村镇银行改建为分支机构正成为市场化重组的主流选择。（中证报）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "三星重工瞄准全球首个大型浮动数据中心",
+    "url": "https://wallstreetcn.com/livenews/3208209",
+    "published": "2026-12-01 06:19",
+    "summary": "韩国造船商三星重工表示，预计将赢得美国首个大型浮动数据中心的订单。这一项目旨在为面临日益强烈反对声浪的数据中心行业测试一种替代方案。三星重工未来业务部门负责人、执行副总裁Kim Kyung-hee表示，这座将位于得克萨斯州某条河流上的数据中心，其基础设计工作已接近完成。他透露，三星重工正与数据中心开发商Mousterian Inc.合作推进该项目，该项目可能包含两个50兆瓦的单元，潜在租户为美国一家大型超大规模云服务商。（彭博）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   }
+  ]
+ },
+ "industries": {
+  "semiconductor": "半导体/芯片",
+  "mining": "矿业/金属",
+  "power": "电力/火电/煤炭",
+  "auto": "汽车/新能源车",
+  "macro": "全球宏观/市场",
+  "general": "综合财经"
+ }
+}
