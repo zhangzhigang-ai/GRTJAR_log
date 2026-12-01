@@ -1,0 +1,25 @@
+{
+  "phase": "review",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T11:07:06",
+  "data": {
+    "date": "2026-12-01",
+    "phase": "review",
+    "site": "https://wm-stock-radar.surge.sh/",
+    "calibration": {
+      "enabled": false,
+      "prob_cap": 0.8,
+      "e_up_mult": 1.0,
+      "e_down_mult": 1.0,
+      "reason": "Brier 0.3257；样本或偏差未触发校准",
+      "hit_rate": 0.25,
+      "brier": 0.3257,
+      "n_obs": 9,
+      "prediction_dates": [
+        "2026-12-01"
+      ]
+    },
+    "report": "/workspace/stock-radar/review/review_2026-12-01.md",
+    "summary": "- 覆盖预测日：1 个（2026-12-01）；到期观测 9 条。 - 方向命中：25.0%；Brier：0.3257；平均实际 -0.06%；基准 -0.38%；超额 +0.32%。 - 高 EV 大偏差：1 条；失败最多事件：[('drug_approval', 2), ('buyback_hold', 2), ('incentive', 1)]。 - 2 周档：样本不足，暂不评估；旧版缺 horizons 的日期只按 3 日档计。"
+  }
+}
