@@ -1,0 +1,12 @@
+{
+  "phase": "am",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T09:16:44",
+  "data": {
+    "summary": "盘前全链路复现成功；新闻588条；大盘TOP5恒瑞医药等；小盘TOP5纬德信息等",
+    "report": "/workspace/stock-radar/rank/2026-12-01.html",
+    "site": "https://wm-stock-radar.surge.sh/",
+    "candidate_pool": 95,
+    "scorable": 33
+  }
+}

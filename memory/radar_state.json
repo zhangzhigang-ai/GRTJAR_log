@@ -1,0 +1,23 @@
+{
+  "_note": "三个隔离沙箱共享的状态镜像。由 memory_tool.py 维护，每个任务执行前后读写。",
+  "site": "https://wm-stock-radar.surge.sh/",
+  "repos": {
+    "code": "https://github.com/zhangzhigang-ai/GRTJAR.git (private)",
+    "data": "https://github.com/zhangzhigang-ai/GRTJAR_log.git (public)"
+  },
+  "phases": {
+    "am": {
+      "phase": "am",
+      "date": "2026-12-01",
+      "updated_at": "2026-12-01T09:16:44",
+      "data": {
+        "summary": "盘前全链路复现成功；新闻588条；大盘TOP5恒瑞医药等；小盘TOP5纬德信息等",
+        "report": "/workspace/stock-radar/rank/2026-12-01.html",
+        "site": "https://wm-stock-radar.surge.sh/",
+        "candidate_pool": 95,
+        "scorable": 33
+      }
+    }
+  },
+  "last_update": "2026-12-01T09:16:44"
+}
