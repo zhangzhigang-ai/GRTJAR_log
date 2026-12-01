@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-01",
+ "window": {
+  "start": "2026-11-30 23:25",
+  "end": "2026-12-01 08:25"
+ },
+ "counts": {
+  "raw": 588,
+  "in_window": 147,
+  "after_dedupe": 147,
+  "selected": 39
+ },
+ "source_stats": {
+  "Semiconductor Engineering": 10,
+  "Semiconductor Digest": 100,
+  "EE Times": 10,
+  "Mining.com": 36,
+  "International Mining": 12,
+  "Coal Age": 10,
+  "Utility Dive": 10,
+  "POWER Magazine": 0,
+  "Renewable Energy World": 10,
+  "Electrek": 150,
+  "InsideEVs": 20,
+  "Automotive World": 20,
+  "CNBC": 30,
+  "MarketWatch Top Stories": 10,
+  "WSJ Markets": 20,
+  "Hellenic Shipping News": 20,
+  "新浪财经 7×24": 60,
+  "华尔街见闻快讯": 60
+ },
+ "by_industry": {
+  "semiconductor": [
+   {
+    "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+    "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+    "published": "2026-12-01 05:57",
+    "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a cr",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
+    "url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/",
+    "published": "2026-12-01 01:06",
+    "summary": "Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+    "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+    "published": "2026-12-01 06:02",
+    "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Canada Tackles Lab-to-Fab Skills Gap",
+    "url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+    "published": "2026-12-01 08:00",
+    "summary": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.4
+   },
+   {
+    "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+    "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+    "published": "2026-12-01 05:36",
+    "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+    "published": "2026-12-01 06:34",
+    "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "CNBC's The China Connection newsletter: World after Nvidia",
+    "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
+    "published": "2026-12-01 07:00",
+    "summary": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "Scaling Physical AI Requires More Memory Bandwidth",
+    "url": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
+    "published": "2026-12-01 03:44",
+    "summary": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.2
+   }
+  ],
+  "mining": [
+   {
+    "title": "Cornish Lithium taps Lilac Solutions’ extraction technology for UK project",
+    "url": "https://www.mining.com/cornish-lithium-taps-lilac-solutions-extraction-technology-for-uk-project/",
+    "published": "2026-12-01 02:55",
+    "summary": "The Lilac IX technology selectively recovers lithium from brine using ceramic-based, ion-exchange beads rather than conventional evaporation ponds.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "India’s growing iron ore imports a challenge and an opportunity",
+    "url": "https://www.hellenicshippingnews.com/indias-growing-iron-ore-imports-a-challenge-and-an-opportunity/",
+    "published": "2026-12-01 06:00",
+    "summary": "Historically self-sufficient for iron ore, India is poised to become a significant importer in future years, with implications for miners, technology decisions and the energy security of the nation’s steel sector. India is the world’s fourth-largest iron ore producer with output of 289 million tonne",
+    "source": "Hellenic Shipping News",
+    "region": "GR",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining",
+     "power"
+    ],
+    "industries": [
+     "mining",
+     "power"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Argentina’s state energy company to build $24 billion LNG project",
+    "url": "https://www.mining.com/argentinas-state-energy-company-to-build-24-billion-lng-project/",
+    "published": "2026-12-01 03:44",
+    "summary": "Argentina LNG is designed to include two floating liquefaction units off the coast of Río Negro Province with a combined capacity of 12 million tonnes of LNG annually.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 8.7
+   },
+   {
+    "title": "Baltic Dry Index Eases, Still Posts Monthly Gain",
+    "url": "https://www.hellenicshippingnews.com/baltic-dry-index-eases-still-posts-monthly-gain/",
+    "published": "2026-12-01 06:00",
+    "summary": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, retreated for a second session on Monday, falling about 1.9% to a near one-week low of 3,079 points. The capesize index, which typically transports 150,000-ton cargoes, including iron ore and co",
+    "source": "Hellenic Shipping News",
+    "region": "GR",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining",
+     "power"
+    ],
+    "industries": [
+     "mining",
+     "power"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "Glomar Minerals strikes deal with Cobalt Blue on processing technology, refinery",
+    "url": "https://www.mining.com/glomar-minerals-strikes-deal-with-cobalt-blue-on-processing-technology-refinery/",
+    "published": "2026-12-01 08:17",
+    "summary": "Glomar’s subsidiary, UK Seabed Resources, holds two International Seabed Authority exploration contracts in the Pacific’s Clarion-Clipperton Zone.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 7.5
+   },
+   {
+    "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
+    "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/",
+    "published": "2026-12-01 02:03",
+    "summary": "Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS2 for Reservoir Computing.” Abstract Excerpt “Neuromorphic optoelectronic hard",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "mining",
+     "semiconductor"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 7.2
+   },
+   {
+    "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+    "url": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+    "published": "2026-12-01 01:31",
+    "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "mining",
+     "semiconductor"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 7.2
+   },
+   {
+    "title": "Strong crude tanker rates meet a growing shipyard orderbook",
+    "url": "https://www.hellenicshippingnews.com/strong-crude-tanker-rates-meet-a-growing-shipyard-orderbook/",
+    "published": "2026-12-01 06:00",
+    "summary": "Disruptions in the Middle East have driven crude tanker earnings to historic highs, but expanding vessel supply is emerging as a key constraint on the market outlook. The Platts Global VLCC index for non-scrubber-fitted, non-eco vessels rose 3,350.5% from $34,228/day at the start of 2026 to a record",
+    "source": "Hellenic Shipping News",
+    "region": "GR",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining",
+     "power"
+    ],
+    "industries": [
+     "mining",
+     "power"
+    ],
+    "primary": "mining",
+    "impact_hits": 2,
+    "score": 7.0
+   }
+  ],
+  "power": [
+   {
+    "title": "Floating LNG solutions gain traction across the value chain, from liquefaction to storage and bunkering",
+    "url": "https://www.hellenicshippingnews.com/floating-lng-solutions-gain-traction-across-the-value-chain-from-liquefaction-to-storage-and-bunkering/",
+    "published": "2026-12-01 06:00",
+    "summary": "The LNG carrier market is witnessing a structural shift whereby older steam-turbine and early-generation vessels, which were squeezed out of conventional LNG shipping, are finding a second life in conversion projects. This can be seen in growing investments in floating infrastructure with various re",
+    "source": "Hellenic Shipping News",
+    "region": "GR",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining",
+     "power"
+    ],
+    "industries": [
+     "mining",
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Eco Wave Power to explore potential wave energy expansion in Africa",
+    "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/eco-wave-power-to-explore-potential-wave-energy-expansion-in-africa/",
+    "published": "2026-12-01 05:34",
+    "summary": "Eco Wave Power U.S. received a Letter of Intent from an African utility to explore up to 100 MW of wave energy capacity, advancing discussions on feasibility.",
+    "source": "Renewable Energy World",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 9.1
+   },
+   {
+    "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+    "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
+    "published": "2026-12-01 04:04",
+    "summary": "US electricity generation from renewables grew by nearly 11% in the first nine months of 2026 compared to the same period in 2025, bringing renewables’ share of total US electricity generation to 27.6%, according to new US Energy Information Administration (EIA) data reviewed by the SUN DAY Campaign",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "power",
+     "auto"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "published": "2026-12-01 06:30",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "power",
+     "macro"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+    "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
+    "published": "2026-12-01 00:37",
+    "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That “overshoots the mark,” he said.",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 7.5
+   },
+   {
+    "title": "SpaceX将在美国得州巨型数据中心采用Bloom Energy燃料电池系统",
+    "url": "https://wallstreetcn.com/livenews/3208182",
+    "published": "2026-12-01 04:52",
+    "summary": "根据提交给美国得克萨斯州监管机构的一份空气质量许可证申请，马斯克旗下太空探索公司SpaceX计划使用Bloom Energy Corp.的系统为其位于得州的一个超级计算设施供电。 SpaceX在11月13日提交给得州环境质量委员会（TCEQ）的许可证申请中表示，位于星基地（Starbase）的该设施内，Bloom的燃料电池装机容量将达到约4.3吉瓦（GW）。这相当于四座传统核反应堆的发电能力。 该许可证申请首次公开披露了埃隆·马斯克的太空探索公司与Bloom之间的合作关系。彭博社通过公共记录法案申请获得了这份许可申请文件。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "power",
+     "general"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 6.4
+   },
+   {
+    "title": "Minesto eyes shallow-water sites, high-speed tidal flows for new Dragon deployments",
+    "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/minesto-eyes-shallow-water-sites-high-speed-tidal-flows-for-new-dragon-deployments/",
+    "published": "2026-12-01 03:17",
+    "summary": "Minesto, an ocean energy developer, has announced an advancement of its Dragon tidal technology, arguing the devices are technically and economically feasible to utilize shallow-water sites and high-speed tidal flows.",
+    "source": "Renewable Energy World",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 4.0
+   }
+  ],
+  "auto": [
+   {
+    "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+    "url": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+    "published": "2026-12-01 01:33",
+    "summary": "Half off an electric vehicle for Black Friday? BYD took advantage of the opportunity, offering up to nearly 50% off vehicles in Germany. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 1,
+    "score": 11.5
+   },
+   {
+    "title": "Autonomous Mobility Newsletter – November 30, 2026",
+    "url": "https://www.automotiveworld.com/newsletters/autonomous-mobility-newsletter-november-30-2026/",
+    "published": "2026-12-01 00:28",
+    "summary": "Your weekly roundup of the key developments shaping the future of autonomous mobility. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Autonomous Mobility Newsletter – November 30, 2026 appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "semiconductor",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 10.8
+   },
+   {
+    "title": "Electrify America is gearing up for 800 kW EV charging",
+    "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/",
+    "published": "2026-12-01 01:56",
+    "summary": "Electrify America announced today that it plans to pilot DC fast chargers capable of delivering up to 800 kW in 2027, build larger charging stations, and continue adding Tesla-style NACS plugs to its existing chargers. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Commercial Vehicle Newsletter – November 30, 2026",
+    "url": "https://www.automotiveworld.com/newsletters/commercial-vehicle-newsletter-november-30-2026/",
+    "published": "2026-12-01 00:26",
+    "summary": "Your weekly roundup of the key developments across the global commercial vehicle industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Commercial Vehicle Newsletter – November 30, 2026 appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "semiconductor",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.4
+   },
+   {
+    "title": "Software-Defined Vehicle Newsletter – November 30, 2026",
+    "url": "https://www.automotiveworld.com/newsletters/software-defined-vehicle-newsletter-november-30-2026/",
+    "published": "2026-12-01 00:23",
+    "summary": "Your weekly roundup of the key developments shaping automotive software, electronics, and software-defined vehicles. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Software-Defined Vehicle Newsletter – November 30, 2026 appeared first on Automotive W",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "semiconductor",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.4
+   },
+   {
+    "title": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]",
+    "url": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/",
+    "published": "2026-12-01 04:53",
+    "summary": "Kia is updating its Sportage-sized electric SUV with a sleek new design, tech-loaded interior, and more power. The EV5 GT Line was spotted for the first time, revealing a sneak peek at a few of the changes. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 6.4
+   },
+   {
+    "title": "Toyota’s top-selling car in Europe will become an EV, following the Corolla",
+    "url": "https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla/",
+    "published": "2026-12-01 02:38",
+    "summary": "After the highly anticipated electric Corolla, Toyota will introduce the next-generation Yaris as an affordable EV. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "power",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 6.4
+   },
+   {
+    "title": "The EV Charging Speed War Is Heating Up In America",
+    "url": "https://insideevs.com/news/817264/ev-charging-speed-war-heating-up/",
+    "published": "2026-12-01 03:15",
+    "summary": "Charging networks are racing to one-up each other. Are EVs ready?",
+    "source": "InsideEVs",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 6.4
+   }
+  ],
+  "macro": [
+   {
+    "title": "华尔街见闻早餐 | 2026年12月1日",
+    "url": "https://wallstreetcn.com/livenews/3208232",
+    "published": "2026-12-01 07:30",
+    "summary": "AI股月末连涨两日，美股存储与光通信股继续领涨，标普500指数11月仍累跌3%；黄金冲高转跌，11月大宗商品全线下挫；油价6月以来首次月度下跌；铜价创十五年最差月度。 中国11月官方制造业PMI升至49.4，高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50。 中国商务部：对部分腿式机器人相关物项实施出口管制。 工信部等四部门部署生物制造“十五五”：到2030年产值力争翻番，培育10个超500亿元产业集群。 特朗普：以色列组建新政府前不应袭击伊朗。 黄仁勋国会听证前突生变数：众院情报委员会被移出问询名单。 Anthropic推迟发布下一代AI模型。 美国黑五零售销售同比增长5.8%",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
+    "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
+    "published": "2026-12-01 01:05",
+    "summary": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable — and unpromotable — and how to escape the trap and get ahead.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "macro"
+    ],
+    "primary": "macro",
+    "impact_hits": 2,
+    "score": 7.0
+   },
+   {
+    "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+    "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+    "published": "2026-12-01 06:00",
+    "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "macro"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 6.7
+   },
+   {
+    "title": "中国即将发行或正在发行的国债和政策性金融债",
+    "url": "https://wallstreetcn.com/livenews/3208242",
+    "published": "2026-12-01 08:00",
+    "summary": "中国即将发行或正在发行的国债和政策性金融债",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 6.7
+   }
+  ],
+  "general": [
+   {
+    "title": "年内已有47家A股上市公司涉业绩补偿纠纷",
+    "url": "https://wallstreetcn.com/livenews/3208235",
+    "published": "2026-12-01 07:38",
+    "summary": "在上市公司并购交易中，业绩对赌本是用来支撑估值溢价、绑定原管理团队的制度安排。如今，部分公司因业绩对赌失败，引发了业绩补偿纠纷。据梳理，今年以来，已有47家A股上市公司披露52起业绩补偿纠纷，覆盖电气设备、硬件设备、机械、交通运输、软件服务等多个行业。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 2,
+    "score": 7.0
+   },
+   {
+    "title": "券商12月“金股”密集出炉，三大方向投资机遇获重视",
+    "url": "https://wallstreetcn.com/livenews/3208221",
+    "published": "2026-12-01 06:40",
+    "summary": "11月行情收官之际，券商12月“金股”组合也陆续出炉。Wind数据显示，截至11月30日发稿时，已有近百只A股及港股标的获得券商推荐，其投资价值受到关注。回顾券商金股指数11月表现，超过20个指数同时期取得正收益，各指数表现分化明显。展望A股12月走势，业内机构认为，短期看，市场情绪有所修复，行情或逐渐震荡企稳，未来伴随新兴经济体景气度改善、强美元压制效果逐步消解，中国资产中的非AI板块有望出现更多机会，投资者可保持乐观。具体配置上，硬科技赛道、政策发力重点方向以及高景气板块的机遇值得重视。（中证报）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "法人牌照“退场”：股份行系村镇银行加快出清",
+    "url": "https://wallstreetcn.com/livenews/3208219",
+    "published": "2026-12-01 06:35",
+    "summary": "近日，福建金融监管局批复同意漳浦民生村镇银行解散，上海嘉定民生村镇银行收购方案同步获批。待走完流程，民生银行发起设立的29家村镇银行将全部不再保留独立法人身份，改建为分支机构。十余年前，多家股份行批量发起设立村镇银行，是当时支持农村普惠金融的重要布局。如今，在净息差持续收窄、管理成本高企、风险管控压力加大的约束下，将村镇银行改建为分支机构正成为市场化重组的主流选择。（中证报）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "三星重工瞄准全球首个大型浮动数据中心",
+    "url": "https://wallstreetcn.com/livenews/3208209",
+    "published": "2026-12-01 06:19",
+    "summary": "韩国造船商三星重工表示，预计将赢得美国首个大型浮动数据中心的订单。这一项目旨在为面临日益强烈反对声浪的数据中心行业测试一种替代方案。三星重工未来业务部门负责人、执行副总裁Kim Kyung-hee表示，这座将位于得克萨斯州某条河流上的数据中心，其基础设计工作已接近完成。他透露，三星重工正与数据中心开发商Mousterian Inc.合作推进该项目，该项目可能包含两个50兆瓦的单元，潜在租户为美国一家大型超大规模云服务商。（彭博）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   }
+  ]
+ },
+ "industries": {
+  "semiconductor": "半导体/芯片",
+  "mining": "矿业/金属",
+  "power": "电力/火电/煤炭",
+  "auto": "汽车/新能源车",
+  "macro": "全球宏观/市场",
+  "general": "综合财经"
+ }
+}
