@@ -1,0 +1,2018 @@
+{
+ "summary": {
+  "asof": "2026-11-25",
+  "window_days": 10,
+  "start": "2026-11-12",
+  "base": "2026-11-11",
+  "universe": 5106,
+  "kline_ok": 5050,
+  "top_n": 20,
+  "top20_captured": 0,
+  "top20_same_company": 0,
+  "top20_pool": 1,
+  "top20_no_pool": 19,
+  "announcement_abnormal_only": 6,
+  "announcement_abnormal_any": 12,
+  "announcement_none": 6,
+  "prelaunch_above_ma20": 12,
+  "prelaunch_low_volume": 13,
+  "prelaunch_chg3_lt10": 17,
+  "windows": [
+   {
+    "date": "2026-11-17",
+    "entry": "2026-11-16",
+    "exit": "2026-11-19",
+    "top_n": 20,
+    "top5_exact": 0,
+    "same_company_only": 1,
+    "pool_exact": 0,
+    "top10": [
+     {
+      "code": "301391",
+      "name": "卡莱特",
+      "mktcap_yi": 52.16,
+      "ret3": 72.78
+     },
+     {
+      "code": "002771",
+      "name": "真视通",
+      "mktcap_yi": 39.29,
+      "ret3": 33.15
+     },
+     {
+      "code": "603324",
+      "name": "盛剑科技",
+      "mktcap_yi": 48.72,
+      "ret3": 33.07
+     },
+     {
+      "code": "603030",
+      "name": "全筑股份",
+      "mktcap_yi": 34.37,
+      "ret3": 32.95
+     },
+     {
+      "code": "300991",
+      "name": "创益通",
+      "mktcap_yi": 28.32,
+      "ret3": 31.52
+     },
+     {
+      "code": "301209",
+      "name": "联合化学",
+      "mktcap_yi": 62.56,
+      "ret3": 31.02
+     },
+     {
+      "code": "688347",
+      "name": "华虹宏力",
+      "mktcap_yi": 3477.08,
+      "ret3": 27.96
+     },
+     {
+      "code": "600619",
+      "name": "海立股份",
+      "mktcap_yi": 145.55,
+      "ret3": 26.53
+     },
+     {
+      "code": "002685",
+      "name": "华东重机",
+      "mktcap_yi": 90.59,
+      "ret3": 25.94
+     },
+     {
+      "code": "300324",
+      "name": "旋极信息",
+      "mktcap_yi": 72.56,
+      "ret3": 24.79
+     }
+    ]
+   },
+   {
+    "date": "2026-11-18",
+    "entry": "2026-11-17",
+    "exit": "2026-11-20",
+    "top_n": 20,
+    "top5_exact": 0,
+    "same_company_only": 0,
+    "pool_exact": 0,
+    "top10": [
+     {
+      "code": "002771",
+      "name": "真视通",
+      "mktcap_yi": 39.29,
+      "ret3": 33.16
+     },
+     {
+      "code": "603324",
+      "name": "盛剑科技",
+      "mktcap_yi": 48.72,
+      "ret3": 33.09
+     },
+     {
+      "code": "301391",
+      "name": "卡莱特",
+      "mktcap_yi": 52.16,
+      "ret3": 32.3
+     },
+     {
+      "code": "300812",
+      "name": "易天股份",
+      "mktcap_yi": 32.83,
+      "ret3": 24.31
+     },
+     {
+      "code": "002148",
+      "name": "北纬科技",
+      "mktcap_yi": 57.38,
+      "ret3": 24.04
+     },
+     {
+      "code": "301030",
+      "name": "*ST仕净",
+      "mktcap_yi": 8.54,
+      "ret3": 23.68
+     },
+     {
+      "code": "002579",
+      "name": "中京电子",
+      "mktcap_yi": 117.55,
+      "ret3": 22.84
+     },
+     {
+      "code": "000711",
+      "name": "京蓝科技",
+      "mktcap_yi": 133.5,
+      "ret3": 22.15
+     },
+     {
+      "code": "000010",
+      "name": "*ST美丽",
+      "mktcap_yi": 10.23,
+      "ret3": 20.93
+     },
+     {
+      "code": "000158",
+      "name": "常山北明",
+      "mktcap_yi": 201.75,
+      "ret3": 19.65
+     }
+    ]
+   },
+   {
+    "date": "2026-11-19",
+    "entry": "2026-11-18",
+    "exit": "2026-11-23",
+    "top_n": 20,
+    "top5_exact": 0,
+    "same_company_only": 0,
+    "pool_exact": 0,
+    "top10": [
+     {
+      "code": "301030",
+      "name": "*ST仕净",
+      "mktcap_yi": 8.54,
+      "ret3": 64.58
+     },
+     {
+      "code": "301313",
+      "name": "凡拓数创",
+      "mktcap_yi": 82.17,
+      "ret3": 33.57
+     },
+     {
+      "code": "002579",
+      "name": "中京电子",
+      "mktcap_yi": 117.55,
+      "ret3": 33.18
+     },
+     {
+      "code": "002771",
+      "name": "真视通",
+      "mktcap_yi": 39.29,
+      "ret3": 33.13
+     },
+     {
+      "code": "603324",
+      "name": "盛剑科技",
+      "mktcap_yi": 48.72,
+      "ret3": 33.1
+     },
+     {
+      "code": "605577",
+      "name": "龙版传媒",
+      "mktcap_yi": 89.02,
+      "ret3": 25.6
+     },
+     {
+      "code": "300721",
+      "name": "怡达股份",
+      "mktcap_yi": 34.17,
+      "ret3": 24.73
+     },
+     {
+      "code": "002148",
+      "name": "北纬科技",
+      "mktcap_yi": 57.38,
+      "ret3": 24.1
+     },
+     {
+      "code": "301391",
+      "name": "卡莱特",
+      "mktcap_yi": 52.16,
+      "ret3": 24.05
+     },
+     {
+      "code": "300812",
+      "name": "易天股份",
+      "mktcap_yi": 32.83,
+      "ret3": 23.54
+     }
+    ]
+   },
+   {
+    "date": "2026-11-20",
+    "entry": "2026-11-19",
+    "exit": "2026-11-24",
+    "top_n": 20,
+    "top5_exact": 0,
+    "same_company_only": 0,
+    "pool_exact": 0,
+    "top10": [
+     {
+      "code": "301313",
+      "name": "凡拓数创",
+      "mktcap_yi": 82.17,
+      "ret3": 67.95
+     },
+     {
+      "code": "301030",
+      "name": "*ST仕净",
+      "mktcap_yi": 8.54,
+      "ret3": 58.68
+     },
+     {
+      "code": "300703",
+      "name": "创源股份",
+      "mktcap_yi": 32.11,
+      "ret3": 39.12
+     },
+     {
+      "code": "301052",
+      "name": "果麦文化",
+      "mktcap_yi": 44.87,
+      "ret3": 34.18
+     },
+     {
+      "code": "301413",
+      "name": "安培龙",
+      "mktcap_yi": 112.66,
+      "ret3": 33.88
+     },
+     {
+      "code": "301252",
+      "name": "同星科技",
+      "mktcap_yi": 71.28,
+      "ret3": 33.75
+     },
+     {
+      "code": "603960",
+      "name": "克来机电",
+      "mktcap_yi": 48.77,
+      "ret3": 33.15
+     },
+     {
+      "code": "002086",
+      "name": "东方海洋",
+      "mktcap_yi": 85.02,
+      "ret3": 33.14
+     },
+     {
+      "code": "605018",
+      "name": "长华集团",
+      "mktcap_yi": 61.25,
+      "ret3": 33.12
+     },
+     {
+      "code": "002579",
+      "name": "中京电子",
+      "mktcap_yi": 117.55,
+      "ret3": 33.11
+     }
+    ]
+   },
+   {
+    "date": "2026-11-23",
+    "entry": "2026-11-20",
+    "exit": "2026-11-25",
+    "top_n": 20,
+    "top5_exact": 0,
+    "same_company_only": 0,
+    "pool_exact": 0,
+    "top10": [
+     {
+      "code": "300703",
+      "name": "创源股份",
+      "mktcap_yi": 32.11,
+      "ret3": 72.82
+     },
+     {
+      "code": "301252",
+      "name": "同星科技",
+      "mktcap_yi": 71.28,
+      "ret3": 42.78
+     },
+     {
+      "code": "301261",
+      "name": "恒工精密",
+      "mktcap_yi": 80.52,
+      "ret3": 37.32
+     },
+     {
+      "code": "301066",
+      "name": "万事利",
+      "mktcap_yi": 29.93,
+      "ret3": 35.97
+     },
+     {
+      "code": "301313",
+      "name": "凡拓数创",
+      "mktcap_yi": 82.17,
+      "ret3": 35.73
+     },
+     {
+      "code": "300338",
+      "name": "*ST开元",
+      "mktcap_yi": 8.7,
+      "ret3": 33.33
+     },
+     {
+      "code": "002548",
+      "name": "金新农",
+      "mktcap_yi": 41.49,
+      "ret3": 33.24
+     },
+     {
+      "code": "600814",
+      "name": "杭州解百",
+      "mktcap_yi": 61.38,
+      "ret3": 33.17
+     },
+     {
+      "code": "002242",
+      "name": "九阳股份",
+      "mktcap_yi": 294.22,
+      "ret3": 33.15
+     },
+     {
+      "code": "603960",
+      "name": "克来机电",
+      "mktcap_yi": 48.77,
+      "ret3": 33.14
+     }
+    ]
+   }
+  ],
+  "causes": {
+   "从未进候选池": 19,
+   "启动后才进候选池": 1
+  },
+  "large_top5": [
+   {
+    "code": "002242",
+    "name": "九阳股份",
+    "mktcap_yi": 294.22,
+    "ret10": 45.02
+   },
+   {
+    "code": "600410",
+    "name": "华胜天成",
+    "mktcap_yi": 196.49,
+    "ret10": 43.36
+   },
+   {
+    "code": "002579",
+    "name": "中京电子",
+    "mktcap_yi": 117.55,
+    "ret10": 40.2
+   },
+   {
+    "code": "000530",
+    "name": "冰山冷热",
+    "mktcap_yi": 123.95,
+    "ret10": 30.32
+   },
+   {
+    "code": "000711",
+    "name": "京蓝科技",
+    "mktcap_yi": 133.5,
+    "ret10": 24.18
+   }
+  ],
+  "small_top5": [
+   {
+    "code": "002685",
+    "name": "华东重机",
+    "mktcap_yi": 90.59,
+    "ret10": 86.9
+   },
+   {
+    "code": "002771",
+    "name": "真视通",
+    "mktcap_yi": 39.29,
+    "ret10": 70.89
+   },
+   {
+    "code": "600467",
+    "name": "好当家",
+    "mktcap_yi": 52.6,
+    "ret10": 60.0
+   },
+   {
+    "code": "603324",
+    "name": "盛剑科技",
+    "mktcap_yi": 48.72,
+    "ret10": 56.57
+   },
+   {
+    "code": "002148",
+    "name": "北纬科技",
+    "mktcap_yi": 57.38,
+    "ret10": 56.32
+   }
+  ]
+ },
+ "top_gainers": [
+  {
+   "code": "002685",
+   "name": "华东重机",
+   "mktcap_yi": 90.59,
+   "ret10": 86.9,
+   "features_at_start": {
+    "dist_ma20": 1.73,
+    "chg3": 4.11,
+    "chg5": 3.89,
+    "atr20": 3.33,
+    "vol_ratio": 1.25,
+    "close": 4.81,
+    "ma20": 4.73
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-13",
+     "chg": 9.9,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-16",
+     "chg": 9.9,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-17",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-18",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-13",
+   "announcements": [
+    {
+     "date": "2026-11-19",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225677346.PDF"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225673098.PDF"
+    }
+   ],
+   "announcement_type": "仅异常波动/风险提示",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "002771",
+   "name": "真视通",
+   "mktcap_yi": 39.29,
+   "ret10": 70.89,
+   "features_at_start": {
+    "dist_ma20": -3.14,
+    "chg3": 3.2,
+    "chg5": 4.78,
+    "atr20": 4.84,
+    "vol_ratio": 1.06,
+    "close": 10.96,
+    "ma20": 11.32
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-17",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-18",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-20",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-17",
+   "announcements": [
+    {
+     "date": "2026-11-21",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-21/1225682066.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678313.PDF"
+    }
+   ],
+   "announcement_type": "仅异常波动/风险提示",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "600467",
+   "name": "好当家",
+   "mktcap_yi": 52.6,
+   "ret10": 60.0,
+   "features_at_start": {
+    "dist_ma20": 1.01,
+    "chg3": 1.35,
+    "chg5": 0.9,
+    "atr20": 3.34,
+    "vol_ratio": 0.86,
+    "close": 2.25,
+    "ma20": 2.23
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-12",
+     "chg": 10.2,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-13",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-17",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-20",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 10.1,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-12",
+   "announcements": [],
+   "announcement_type": "无公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "603324",
+   "name": "盛剑科技",
+   "mktcap_yi": 48.72,
+   "ret10": 56.57,
+   "features_at_start": {
+    "dist_ma20": 1.49,
+    "chg3": 3.26,
+    "chg5": 2.59,
+    "atr20": 4.86,
+    "vol_ratio": 0.85,
+    "close": 20.61,
+    "ma20": 20.31
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-17",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-18",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-20",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-17",
+   "announcements": [],
+   "announcement_type": "无公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "002148",
+   "name": "北纬科技",
+   "mktcap_yi": 57.38,
+   "ret10": 56.32,
+   "features_at_start": {
+    "dist_ma20": 9.02,
+    "chg3": 11.73,
+    "chg5": 11.73,
+    "atr20": 4.47,
+    "vol_ratio": 1.05,
+    "close": 6.57,
+    "ma20": 6.03
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-12",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-13",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-16",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-18",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-12",
+   "announcements": [
+    {
+     "date": "2026-11-25",
+     "title": "关于股票交易严重异常波动的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-25/1225686453.PDF"
+    },
+    {
+     "date": "2026-11-21",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-21/1225681622.PDF"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225673500.PDF"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-13/1225669018.PDF"
+    }
+   ],
+   "announcement_type": "仅异常波动/风险提示",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [
+    {
+     "date": "2026-11-25",
+     "version": "noon",
+     "events": {
+      "news_catalyst": {
+       "name": "行业新闻：半导体/芯片",
+       "score": 64,
+       "dir": "pos",
+       "tier": "B"
+      }
+     },
+     "veto": null,
+     "links": [
+      "11月25日午间收评：三大指数均跌超1%，医药、消费股逆势走强"
+     ]
+    }
+   ],
+   "miss": "启动后才进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "301391",
+   "name": "卡莱特",
+   "mktcap_yi": 52.16,
+   "ret10": 55.83,
+   "features_at_start": {
+    "dist_ma20": -4.88,
+    "chg3": 4.63,
+    "chg5": 3.34,
+    "atr20": 5.67,
+    "vol_ratio": 1.23,
+    "close": 35.23,
+    "ma20": 37.04
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-17",
+     "chg": 20.0,
+     "threshold": 19.5
+    },
+    {
+     "date": "2026-11-18",
+     "chg": 20.0,
+     "threshold": 19.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 20.0,
+     "threshold": 19.5
+    }
+   ],
+   "first_limit": "2026-11-17",
+   "announcements": [
+    {
+     "date": "2026-11-20",
+     "title": "关于注销部分募集资金专户的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-20/1225680550.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "广东信达律师事务所关于卡莱特云科技股份有限公司2026年第一次临时股东会法律意见书",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225679722.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2025年股票期权激励计划部分股票期权注销完成的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225679723.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "2026年第一次临时股东会决议公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225679721.PDF"
+    },
+    {
+     "date": "2026-11-18",
+     "title": "关于股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-18/1225677955.PDF"
+    }
+   ],
+   "announcement_type": "异常波动+常规公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "001358",
+   "name": "兴欣新材",
+   "mktcap_yi": 41.32,
+   "ret10": 52.32,
+   "features_at_start": {
+    "dist_ma20": -0.6,
+    "chg3": 2.28,
+    "chg5": 2.13,
+    "atr20": 4.74,
+    "vol_ratio": 0.49,
+    "close": 22.02,
+    "ma20": 22.15
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-12",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-13",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-12",
+   "announcements": [
+    {
+     "date": "2026-11-25",
+     "title": "关于变更2026年度审计项目合伙人暨签字注册会计师变更的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-25/1225685279.PDF"
+    },
+    {
+     "date": "2026-11-14",
+     "title": "股票交易异常波动的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-14/1225670944.PDF"
+    }
+   ],
+   "announcement_type": "异常波动+常规公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "300703",
+   "name": "创源股份",
+   "mktcap_yi": 32.11,
+   "ret10": 45.9,
+   "features_at_start": {
+    "dist_ma20": 0.69,
+    "chg3": 4.54,
+    "chg5": 7.3,
+    "atr20": 5.13,
+    "vol_ratio": 0.71,
+    "close": 12.2,
+    "ma20": 12.12
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-23",
+     "chg": 20.0,
+     "threshold": 19.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 20.0,
+     "threshold": 19.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 20.0,
+     "threshold": 19.5
+    }
+   ],
+   "first_limit": "2026-11-23",
+   "announcements": [
+    {
+     "date": "2026-11-24",
+     "title": "关于公司股票交易异常波动的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-24/1225685870.PDF"
+    }
+   ],
+   "announcement_type": "仅异常波动/风险提示",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "002242",
+   "name": "九阳股份",
+   "mktcap_yi": 294.22,
+   "ret10": 45.02,
+   "features_at_start": {
+    "dist_ma20": 18.44,
+    "chg3": 5.94,
+    "chg5": 12.29,
+    "atr20": 6.87,
+    "vol_ratio": 0.62,
+    "close": 26.59,
+    "ma20": 22.45
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-17",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-17",
+   "announcements": [
+    {
+     "date": "2026-11-18",
+     "title": "九阳股份股票交易异常波动暨风险提示公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-18/1225675386.PDF"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "国浩律师（上海）事务所关于九阳股份有限公司2026年第三次临时股东会的法律意见书",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-13/1225668591.PDF"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "九阳股份有限公司2026年第三次临时股东会决议公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-13/1225668590.PDF"
+    }
+   ],
+   "announcement_type": "异常波动+常规公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "603030",
+   "name": "全筑股份",
+   "mktcap_yi": 34.37,
+   "ret10": 44.2,
+   "features_at_start": {
+    "dist_ma20": -0.25,
+    "chg3": 1.69,
+    "chg5": 2.84,
+    "atr20": 4.58,
+    "vol_ratio": 0.87,
+    "close": 1.81,
+    "ma20": 1.81
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-17",
+     "chg": 10.2,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-18",
+     "chg": 9.8,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 9.9,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 10.2,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 10.1,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-17",
+   "announcements": [],
+   "announcement_type": "无公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "600410",
+   "name": "华胜天成",
+   "mktcap_yi": 196.49,
+   "ret10": 43.36,
+   "features_at_start": {
+    "dist_ma20": 3.3,
+    "chg3": -1.42,
+    "chg5": 7.57,
+    "atr20": 5.27,
+    "vol_ratio": 1.82,
+    "close": 12.5,
+    "ma20": 12.1
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-13",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-17",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-18",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-13",
+   "announcements": [],
+   "announcement_type": "无公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "002548",
+   "name": "金新农",
+   "mktcap_yi": 41.49,
+   "ret10": 42.33,
+   "features_at_start": {
+    "dist_ma20": -0.9,
+    "chg3": 0.0,
+    "chg5": 1.73,
+    "atr20": 3.31,
+    "vol_ratio": 0.82,
+    "close": 3.52,
+    "ma20": 3.55
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-13",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-16",
+     "chg": 9.9,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-20",
+     "chg": 9.9,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 9.9,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 10.1,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-13",
+   "announcements": [
+    {
+     "date": "2026-11-25",
+     "title": "关于完成工商变更登记的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-25/1225686573.PDF"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "关于选举职工代表董事的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-24/1225684787.PDF"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "股票交易异常波动暨风险提示公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-24/1225684786.PDF"
+    },
+    {
+     "date": "2026-11-21",
+     "title": "关于参加2026年度深圳辖区上市公司投资者网上集体接待日活动的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-21/1225681221.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于聘任证券事务代表的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678021.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于向关联方借款提供抵押担保暨关联交易的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678020.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2027年度日常关联交易预计的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678019.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2027年度综合授信融资额度预计的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678018.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2027年度开展期货及衍生品投资业务的可行性分析报告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678017.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2027年度开展期货及衍生品投资业务的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678016.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2027年度公司及子公司担保额度预计的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678015.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2027年度开展期货及衍生品套期保值业务的可行性分析报告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678014.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于2027年度开展期货及衍生品套期保值业务的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678013.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于召开2026年第三次临时股东会的通知",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678012.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "第七届董事会第二次临时会议决议公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225678011.PDF"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225674196.PDF"
+    }
+   ],
+   "announcement_type": "异常波动+常规公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "002579",
+   "name": "中京电子",
+   "mktcap_yi": 117.55,
+   "ret10": 40.2,
+   "features_at_start": {
+    "dist_ma20": -4.06,
+    "chg3": 7.53,
+    "chg5": 5.48,
+    "atr20": 6.89,
+    "vol_ratio": 0.79,
+    "close": 12.71,
+    "ma20": 13.25
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-19",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-20",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-19",
+   "announcements": [
+    {
+     "date": "2026-11-21",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-21/1225682134.PDF"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "关于签订募集资金三方监管协议的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-12/1225666729.PDF"
+    }
+   ],
+   "announcement_type": "异常波动+常规公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "600156",
+   "name": "华升股份",
+   "mktcap_yi": 37.48,
+   "ret10": 34.49,
+   "features_at_start": {
+    "dist_ma20": 4.65,
+    "chg3": -1.98,
+    "chg5": 11.06,
+    "atr20": 5.3,
+    "vol_ratio": 3.29,
+    "close": 6.93,
+    "ma20": 6.62
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-18",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-18",
+   "announcements": [],
+   "announcement_type": "无公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "300824",
+   "name": "北鼎股份",
+   "mktcap_yi": 32.21,
+   "ret10": 33.74,
+   "features_at_start": {
+    "dist_ma20": -1.92,
+    "chg3": 0.54,
+    "chg5": 2.22,
+    "atr20": 4.19,
+    "vol_ratio": 0.64,
+    "close": 7.38,
+    "ma20": 7.52
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-16",
+     "chg": 19.9,
+     "threshold": 19.5
+    }
+   ],
+   "first_limit": "2026-11-16",
+   "announcements": [
+    {
+     "date": "2026-11-19",
+     "title": "简式权益变动报告书",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225679675.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "关于持股5%以上股东权益变动触及1%及5%整数倍的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225679676.PDF"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225676784.PDF"
+    }
+   ],
+   "announcement_type": "异常波动+常规公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "600530",
+   "name": "ST交昂",
+   "mktcap_yi": 48.12,
+   "ret10": 31.85,
+   "features_at_start": {
+    "dist_ma20": 24.98,
+    "chg3": 17.16,
+    "chg5": 23.62,
+    "atr20": 4.15,
+    "vol_ratio": 2.62,
+    "close": 4.71,
+    "ma20": 3.77
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-16",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-19",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-16",
+   "announcements": [],
+   "announcement_type": "无公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "000530",
+   "name": "冰山冷热",
+   "mktcap_yi": 123.95,
+   "ret10": 30.32,
+   "features_at_start": {
+    "dist_ma20": 29.31,
+    "chg3": 29.66,
+    "chg5": 19.24,
+    "atr20": 10.56,
+    "vol_ratio": 0.96,
+    "close": 11.28,
+    "ma20": 8.72
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-20",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 9.5,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-20",
+   "announcements": [
+    {
+     "date": "2026-11-24",
+     "title": "股票交易异常波动暨风险提示公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-24/1225684265.PDF"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225677391.PDF"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "股票交易异常波动公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-12/1225667899.PDF"
+    }
+   ],
+   "announcement_type": "仅异常波动/风险提示",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "000819",
+   "name": "岳阳兴长",
+   "mktcap_yi": 54.68,
+   "ret10": 27.8,
+   "features_at_start": {
+    "dist_ma20": 2.89,
+    "chg3": 0.95,
+    "chg5": 1.48,
+    "atr20": 4.94,
+    "vol_ratio": 2.04,
+    "close": 11.69,
+    "ma20": 11.36
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-13",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-16",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-13",
+   "announcements": [
+    {
+     "date": "2026-11-17",
+     "title": "关于股票交易异常波动的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225674195.PDF"
+    }
+   ],
+   "announcement_type": "仅异常波动/风险提示",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "300721",
+   "name": "怡达股份",
+   "mktcap_yi": 34.17,
+   "ret10": 27.57,
+   "features_at_start": {
+    "dist_ma20": -0.36,
+    "chg3": 3.57,
+    "chg5": 4.43,
+    "atr20": 5.14,
+    "vol_ratio": 0.88,
+    "close": 16.25,
+    "ma20": 16.31
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-23",
+     "chg": 20.0,
+     "threshold": 19.5
+    }
+   ],
+   "first_limit": "2026-11-23",
+   "announcements": [
+    {
+     "date": "2026-11-12",
+     "title": "关于签署一致行动协议的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-12/1225669551.PDF"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "关于控股股东、实际控制人之一致行动人变动暨权益变动的提示性公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-12/1225669552.PDF"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "简式权益变动报告书（刘准、刘坚、刘冰、刘芳）",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-12/1225669550.PDF"
+    }
+   ],
+   "announcement_type": "仅流程/常规公告",
+   "has_event_title": false,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  },
+  {
+   "code": "002122",
+   "name": "汇洲智能",
+   "mktcap_yi": 71.85,
+   "ret10": 25.52,
+   "features_at_start": {
+    "dist_ma20": 8.21,
+    "chg3": 6.32,
+    "chg5": 11.72,
+    "atr20": 3.52,
+    "vol_ratio": 1.8,
+    "close": 2.86,
+    "ma20": 2.64
+   },
+   "limit_days": [
+    {
+     "date": "2026-11-23",
+     "chg": 10.0,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-24",
+     "chg": 10.1,
+     "threshold": 9.5
+    },
+    {
+     "date": "2026-11-25",
+     "chg": 10.1,
+     "threshold": 9.5
+    }
+   ],
+   "first_limit": "2026-11-23",
+   "announcements": [
+    {
+     "date": "2026-11-24",
+     "title": "关于为子公司提供担保的进展公告（四）",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-24/1225683532.PDF"
+    },
+    {
+     "date": "2026-11-20",
+     "title": "关于撤销公司股票交易其他风险警示暨停复牌的公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-20/1225679977.PDF"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "北京植德律师事务所关于汇洲智能技术集团股份有限公司2026年第三次临时股东会的法律意见书",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225672936.PDF"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "汇洲智能技术集团股份有限公司2026年第三次临时股东会决议公告",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225672935.PDF"
+    }
+   ],
+   "announcement_type": "有事件字样，需人工核",
+   "has_event_title": true,
+   "pred_top5": [],
+   "pred_same_company": [],
+   "pool_hits": [],
+   "miss": "从未进候选池",
+   "score_hits": []
+  }
+ ],
+ "windows": [
+  {
+   "date": "2026-11-17",
+   "entry": "2026-11-16",
+   "exit": "2026-11-19",
+   "top_n": 20,
+   "top5_exact": 0,
+   "same_company_only": 1,
+   "pool_exact": 0,
+   "top10": [
+    {
+     "code": "301391",
+     "name": "卡莱特",
+     "mktcap_yi": 52.16,
+     "ret3": 72.78
+    },
+    {
+     "code": "002771",
+     "name": "真视通",
+     "mktcap_yi": 39.29,
+     "ret3": 33.15
+    },
+    {
+     "code": "603324",
+     "name": "盛剑科技",
+     "mktcap_yi": 48.72,
+     "ret3": 33.07
+    },
+    {
+     "code": "603030",
+     "name": "全筑股份",
+     "mktcap_yi": 34.37,
+     "ret3": 32.95
+    },
+    {
+     "code": "300991",
+     "name": "创益通",
+     "mktcap_yi": 28.32,
+     "ret3": 31.52
+    },
+    {
+     "code": "301209",
+     "name": "联合化学",
+     "mktcap_yi": 62.56,
+     "ret3": 31.02
+    },
+    {
+     "code": "688347",
+     "name": "华虹宏力",
+     "mktcap_yi": 3477.08,
+     "ret3": 27.96
+    },
+    {
+     "code": "600619",
+     "name": "海立股份",
+     "mktcap_yi": 145.55,
+     "ret3": 26.53
+    },
+    {
+     "code": "002685",
+     "name": "华东重机",
+     "mktcap_yi": 90.59,
+     "ret3": 25.94
+    },
+    {
+     "code": "300324",
+     "name": "旋极信息",
+     "mktcap_yi": 72.56,
+     "ret3": 24.79
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "entry": "2026-11-17",
+   "exit": "2026-11-20",
+   "top_n": 20,
+   "top5_exact": 0,
+   "same_company_only": 0,
+   "pool_exact": 0,
+   "top10": [
+    {
+     "code": "002771",
+     "name": "真视通",
+     "mktcap_yi": 39.29,
+     "ret3": 33.16
+    },
+    {
+     "code": "603324",
+     "name": "盛剑科技",
+     "mktcap_yi": 48.72,
+     "ret3": 33.09
+    },
+    {
+     "code": "301391",
+     "name": "卡莱特",
+     "mktcap_yi": 52.16,
+     "ret3": 32.3
+    },
+    {
+     "code": "300812",
+     "name": "易天股份",
+     "mktcap_yi": 32.83,
+     "ret3": 24.31
+    },
+    {
+     "code": "002148",
+     "name": "北纬科技",
+     "mktcap_yi": 57.38,
+     "ret3": 24.04
+    },
+    {
+     "code": "301030",
+     "name": "*ST仕净",
+     "mktcap_yi": 8.54,
+     "ret3": 23.68
+    },
+    {
+     "code": "002579",
+     "name": "中京电子",
+     "mktcap_yi": 117.55,
+     "ret3": 22.84
+    },
+    {
+     "code": "000711",
+     "name": "京蓝科技",
+     "mktcap_yi": 133.5,
+     "ret3": 22.15
+    },
+    {
+     "code": "000010",
+     "name": "*ST美丽",
+     "mktcap_yi": 10.23,
+     "ret3": 20.93
+    },
+    {
+     "code": "000158",
+     "name": "常山北明",
+     "mktcap_yi": 201.75,
+     "ret3": 19.65
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "entry": "2026-11-18",
+   "exit": "2026-11-23",
+   "top_n": 20,
+   "top5_exact": 0,
+   "same_company_only": 0,
+   "pool_exact": 0,
+   "top10": [
+    {
+     "code": "301030",
+     "name": "*ST仕净",
+     "mktcap_yi": 8.54,
+     "ret3": 64.58
+    },
+    {
+     "code": "301313",
+     "name": "凡拓数创",
+     "mktcap_yi": 82.17,
+     "ret3": 33.57
+    },
+    {
+     "code": "002579",
+     "name": "中京电子",
+     "mktcap_yi": 117.55,
+     "ret3": 33.18
+    },
+    {
+     "code": "002771",
+     "name": "真视通",
+     "mktcap_yi": 39.29,
+     "ret3": 33.13
+    },
+    {
+     "code": "603324",
+     "name": "盛剑科技",
+     "mktcap_yi": 48.72,
+     "ret3": 33.1
+    },
+    {
+     "code": "605577",
+     "name": "龙版传媒",
+     "mktcap_yi": 89.02,
+     "ret3": 25.6
+    },
+    {
+     "code": "300721",
+     "name": "怡达股份",
+     "mktcap_yi": 34.17,
+     "ret3": 24.73
+    },
+    {
+     "code": "002148",
+     "name": "北纬科技",
+     "mktcap_yi": 57.38,
+     "ret3": 24.1
+    },
+    {
+     "code": "301391",
+     "name": "卡莱特",
+     "mktcap_yi": 52.16,
+     "ret3": 24.05
+    },
+    {
+     "code": "300812",
+     "name": "易天股份",
+     "mktcap_yi": 32.83,
+     "ret3": 23.54
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "entry": "2026-11-19",
+   "exit": "2026-11-24",
+   "top_n": 20,
+   "top5_exact": 0,
+   "same_company_only": 0,
+   "pool_exact": 0,
+   "top10": [
+    {
+     "code": "301313",
+     "name": "凡拓数创",
+     "mktcap_yi": 82.17,
+     "ret3": 67.95
+    },
+    {
+     "code": "301030",
+     "name": "*ST仕净",
+     "mktcap_yi": 8.54,
+     "ret3": 58.68
+    },
+    {
+     "code": "300703",
+     "name": "创源股份",
+     "mktcap_yi": 32.11,
+     "ret3": 39.12
+    },
+    {
+     "code": "301052",
+     "name": "果麦文化",
+     "mktcap_yi": 44.87,
+     "ret3": 34.18
+    },
+    {
+     "code": "301413",
+     "name": "安培龙",
+     "mktcap_yi": 112.66,
+     "ret3": 33.88
+    },
+    {
+     "code": "301252",
+     "name": "同星科技",
+     "mktcap_yi": 71.28,
+     "ret3": 33.75
+    },
+    {
+     "code": "603960",
+     "name": "克来机电",
+     "mktcap_yi": 48.77,
+     "ret3": 33.15
+    },
+    {
+     "code": "002086",
+     "name": "东方海洋",
+     "mktcap_yi": 85.02,
+     "ret3": 33.14
+    },
+    {
+     "code": "605018",
+     "name": "长华集团",
+     "mktcap_yi": 61.25,
+     "ret3": 33.12
+    },
+    {
+     "code": "002579",
+     "name": "中京电子",
+     "mktcap_yi": 117.55,
+     "ret3": 33.11
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "entry": "2026-11-20",
+   "exit": "2026-11-25",
+   "top_n": 20,
+   "top5_exact": 0,
+   "same_company_only": 0,
+   "pool_exact": 0,
+   "top10": [
+    {
+     "code": "300703",
+     "name": "创源股份",
+     "mktcap_yi": 32.11,
+     "ret3": 72.82
+    },
+    {
+     "code": "301252",
+     "name": "同星科技",
+     "mktcap_yi": 71.28,
+     "ret3": 42.78
+    },
+    {
+     "code": "301261",
+     "name": "恒工精密",
+     "mktcap_yi": 80.52,
+     "ret3": 37.32
+    },
+    {
+     "code": "301066",
+     "name": "万事利",
+     "mktcap_yi": 29.93,
+     "ret3": 35.97
+    },
+    {
+     "code": "301313",
+     "name": "凡拓数创",
+     "mktcap_yi": 82.17,
+     "ret3": 35.73
+    },
+    {
+     "code": "300338",
+     "name": "*ST开元",
+     "mktcap_yi": 8.7,
+     "ret3": 33.33
+    },
+    {
+     "code": "002548",
+     "name": "金新农",
+     "mktcap_yi": 41.49,
+     "ret3": 33.24
+    },
+    {
+     "code": "600814",
+     "name": "杭州解百",
+     "mktcap_yi": 61.38,
+     "ret3": 33.17
+    },
+    {
+     "code": "002242",
+     "name": "九阳股份",
+     "mktcap_yi": 294.22,
+     "ret3": 33.15
+    },
+    {
+     "code": "603960",
+     "name": "克来机电",
+     "mktcap_yi": 48.77,
+     "ret3": 33.14
+    }
+   ]
+  }
+ ],
+ "method": {
+  "return": "2026-11-12 前一交易日收盘 → 2026-11-25 收盘，累计 10 个交易日",
+  "prediction": "rank/*.json 的 top_large + top_small；同公司另一上市口径单独标记",
+  "pool": "data/*.json 的 pool；含盘前/午间两版",
+  "announcement": "巨潮按公司名检索；异常波动/风险提示不算催化",
+  "universe": "沪深 A 股；北交所因日 K 源不稳定暂不纳入"
+ }
+}
