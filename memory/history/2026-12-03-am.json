@@ -1,0 +1,95 @@
+{
+  "phase": "am",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T07:33:03",
+  "data": {
+    "date": "2026-12-03",
+    "phase": "am",
+    "site": "https://wm-stock-radar.surge.sh/",
+    "report": "/workspace/stock-radar/rank/2026-12-03.html",
+    "top_large": [
+      {
+        "code": "688432",
+        "name": "有研硅",
+        "ev": 4.94,
+        "p_up": 0.682
+      },
+      {
+        "code": "300765",
+        "name": "石药创新",
+        "ev": 3.05,
+        "p_up": 0.663
+      },
+      {
+        "code": "300684",
+        "name": "中石科技",
+        "ev": 2.51,
+        "p_up": 0.595
+      },
+      {
+        "code": "01093",
+        "name": "石藥集團",
+        "ev": 2.29,
+        "p_up": 0.683
+      },
+      {
+        "code": "600673",
+        "name": "东阳光",
+        "ev": 1.94,
+        "p_up": 0.602
+      }
+    ],
+    "top_small": [
+      {
+        "code": "02575",
+        "name": "軒竹生物－Ｂ",
+        "ev": 2.86,
+        "p_up": 0.61
+      },
+      {
+        "code": "300671",
+        "name": "富满微",
+        "ev": 1.98,
+        "p_up": 0.609
+      },
+      {
+        "code": "300819",
+        "name": "聚杰微纤",
+        "ev": 1.68,
+        "p_up": 0.588
+      },
+      {
+        "code": "300378",
+        "name": "鼎捷数智",
+        "ev": 1.52,
+        "p_up": 0.579
+      },
+      {
+        "code": "000010",
+        "name": "*ST美丽",
+        "ev": 1.03,
+        "p_up": 0.542
+      }
+    ],
+    "universe": 95,
+    "scored": 32,
+    "short_lived_excluded": 12,
+    "bearish_excluded": 8,
+    "calibration": {
+      "enabled": false,
+      "prob_cap": 0.8,
+      "e_up_mult": 1.0,
+      "e_down_mult": 1.0,
+      "reason": "Brier 0.3091；样本或偏差未触发校准"
+    },
+    "summary": "候选池95只/可评分32只；大盘TOP 有研硅(4.94)、石药创新(3.05)、中石科技(2.51)；小盘TOP 軒竹生物－Ｂ(2.86)、富满微(1.98)、聚杰微纤(1.68)",
+    "news_counts": {
+      "raw_A": 1504,
+      "raw_HK": 1044,
+      "event_flagged": 269,
+      "assessed": 225,
+      "news_seeds": 48,
+      "candidates": 8
+    }
+  }
+}
