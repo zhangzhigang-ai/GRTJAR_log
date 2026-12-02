@@ -61,6 +61,23 @@ ln -sf "$SKILL/ops/run_radar_noon.sh" run_radar_noon.sh
 ln -sf "$SKILL/ops/run_radar_review.sh" run_radar_review.sh
 ln -sf "$SKILL/ops/publish_site.sh" publish_site.sh
 
+# 4.5 恢复编排技能 stock-radar-daily（自更新闭环关键）
+# 编排技能的源码正本在私有仓库 GRTJAR 的 automation/ 目录。复盘任务会修改它
+# 并提交 Git；每次自举都从最新源码覆盖本地，保证下次运行用的是更新后的版本。
+AUTO=/root/.codebuddy/skills/stock-radar-daily
+if [ -d "$SKILL/automation" ]; then
+  mkdir -p "$AUTO"
+  cp -a "$SKILL/automation/." "$AUTO/" >>"$LOG" 2>&1
+  chmod +x "$AUTO/scripts/"*.sh "$AUTO/scripts/"*.py 2>/dev/null
+  log "编排技能 stock-radar-daily 已从私有仓库恢复（自更新生效）"
+else
+  # 降级：私有仓库旧版本无 automation/ 时，从公开仓库单文件副本补齐
+  for f in orchestrate.sh extract_summary.py; do
+    [ -f "$DATAREPO/$f" ] && cp "$DATAREPO/$f" "$AUTO/scripts/$f" 2>/dev/null
+  done
+  log "automation/ 缺失，已用公开仓库单文件副本降级恢复"
+fi
+
 # 5. 依赖自检（幂等）
 python3.11 -c 'import lxml, requests, bs4' 2>/dev/null || sudo pip3 install --break-system-packages -q lxml requests beautifulsoup4 >>"$LOG" 2>&1
 command -v surge >/dev/null 2>&1 || npm install -g surge >>"$LOG" 2>&1
