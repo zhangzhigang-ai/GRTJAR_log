@@ -1,7 +1,7 @@
 {
   "phase": "am",
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T07:33:03",
+  "updated_at": "2026-12-03T07:33:33",
   "data": {
     "date": "2026-12-03",
     "phase": "am",
@@ -90,6 +90,15 @@
       "assessed": 225,
       "news_seeds": 48,
       "candidates": 8
+    },
+    "key": "stock-radar/am/2026-12-03",
+    "exit_code": 0,
+    "asset_test": "成功",
+    "inherited_from": {
+      "am_yesterday": "stock-radar/am/2026-12-02",
+      "review_latest": "stock-radar/review/2026-12-01",
+      "calibration_gate": "沿用 2026-12-01 复盘闸门：enabled=false, prob_cap=0.8, e_up_mult=1.0, e_down_mult=1.0"
     }
-  }
+  },
+  "key": "stock-radar/am/2026-12-03"
 }

@@ -9,7 +9,7 @@
     "am": {
       "phase": "am",
       "date": "2026-12-03",
-      "updated_at": "2026-12-03T07:33:03",
+      "updated_at": "2026-12-03T07:33:33",
       "data": {
         "date": "2026-12-03",
         "phase": "am",
@@ -98,8 +98,17 @@
           "assessed": 225,
           "news_seeds": 48,
           "candidates": 8
+        },
+        "key": "stock-radar/am/2026-12-03",
+        "exit_code": 0,
+        "asset_test": "成功",
+        "inherited_from": {
+          "am_yesterday": "stock-radar/am/2026-12-02",
+          "review_latest": "stock-radar/review/2026-12-01",
+          "calibration_gate": "沿用 2026-12-01 复盘闸门：enabled=false, prob_cap=0.8, e_up_mult=1.0, e_down_mult=1.0"
         }
-      }
+      },
+      "key": "stock-radar/am/2026-12-03"
     },
     "review": {
       "phase": "review",
@@ -127,19 +136,19 @@
       }
     },
     "asset_test": {
-      "key": "stock-radar/asset-test/2026-12-02",
-      "date": "2026-12-02",
+      "key": "stock-radar/asset-test/2026-12-03",
+      "date": "2026-12-03",
       "result": "成功",
-      "reason": "tdrive.file_download 取三个包(ORrYRbqWpagj/OpJGhtXMVQsF/OZNJrpbsboWg)均成功，curl 下载+unzip 解压并恢复到标准路径"
+      "reason": "tdrive.file_download 三个 file_id 均拿到下载链接；curl 下载+unzip 校验通过并恢复到标准路径（源码/报告/数据仓库与记忆），保留 Git 中更新版本"
     },
     "latest": {
       "key": "stock-radar/latest",
-      "report": "/workspace/stock-radar/rank/2026-12-02.html",
+      "report": "/workspace/stock-radar/rank/2026-12-03.html",
       "site": "https://wm-stock-radar.surge.sh/",
-      "generated_at": "2026-12-02T10:03:45",
+      "generated_at": "2026-12-03T07:33:33",
       "phase": "am",
-      "note": "模型修复后重跑：事件前涨幅透支控制"
+      "exit_code": 0
     }
   },
-  "last_update": "2026-12-03T07:33:03"
+  "last_update": "2026-12-03T07:33:33"
 }
