@@ -1,0 +1,4606 @@
+{
+ "date": "2026-12-03",
+ "prev_trading_day": "2026-12-02",
+ "tag": "am",
+ "window": {
+  "start": "2026-12-02 15:00",
+  "end": "2026-12-03 05:00"
+ },
+ "counts": {
+  "raw_A": 1504,
+  "raw_HK": 1044,
+  "event_flagged": 269,
+  "assessed": 225,
+  "news_seeds": 48,
+  "candidates": 8
+ },
+ "candidates": [
+  {
+   "market": "A",
+   "code": "688432",
+   "name": "有研硅",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    },
+    "dividend": {
+     "name": "分红派息/特别股息",
+     "score": 65,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "有研硅董事会关于本次交易符合《上市公司监管指引第9号——上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704800.PDF"
+    },
+    {
+     "title": "有研硅董事会关于本次交易符合《上市公司重大资产重组管理办法》第十一条、第四十三条和第四十四条规定的说明",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704796.PDF"
+    },
+    {
+     "title": "有研半导体硅材料股份公司拟发行股份购买资产涉及的山东有研半导体材料有限公司股东全部权益价值资产评估报告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704792.PDF"
+    },
+    {
+     "title": "有研硅董事会关于本次交易符合符合《上海证券交易所科创板股票上市规则》第11.2条、《科创板上市公司持续监管办法（试行）》第二十条、《上市公司重大资产重组审核规则》第八条规定的说明",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704789.PDF"
+    },
+    {
+     "title": "有研硅未来三年（2026-2028年）股东分红回报规划",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704768.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 35.58,
+    "chg_pct": 0.76,
+    "turnover_wan": 135839.0,
+    "mktcap_yi": 445.5,
+    "pe": 106.85,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 110.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000010",
+   "name": "*ST美丽",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于发行股份购买资产部分限售股份上市流通的提示性公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704111.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 0.93,
+    "chg_pct": 1.09,
+    "turnover_wan": 3196.0,
+    "mktcap_yi": 10.7,
+    "pe": -37.02,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300892",
+   "name": "品渥食品",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于本次重大资产重组信息首次公告前公司股票价格波动情况的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704181.PDF"
+    },
+    {
+     "title": "关于本次交易符合《上市公司监管指引第9号——上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704180.PDF"
+    },
+    {
+     "title": "关于本次交易符合《上市公司重大资产重组管理办法》第十一条及不适用第四十三条、第四十四条规定的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704178.PDF"
+    },
+    {
+     "title": "关于本次交易符合《创业板上市公司持续监管办法(试行)》第十八条和《深圳证券交易所上市公司重大资产重组审核规则》第八条规定的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704177.PDF"
+    },
+    {
+     "title": "关于本次交易不构成《上市公司重大资产重组管理办法》第十三条规定的重组上市情形的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704176.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 19.09,
+    "chg_pct": 5.12,
+    "turnover_wan": 9809.0,
+    "mktcap_yi": 18.9,
+    "pe": -421.47,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 100.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600320",
+   "name": "振华重工",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "振华重工重大合同公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702922.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 4.14,
+    "chg_pct": -1.9,
+    "turnover_wan": 13788.0,
+    "mktcap_yi": 218.6,
+    "pe": 22.38,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "00460",
+   "name": "四環醫藥",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 - \n軒竹生物自主研發的吡洛西利及安奈拉唑鈉於澳門獲批上市",
+     "time": "2026-12-02 21:30",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202436_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 0.695,
+    "chg_pct": -2.11,
+    "turnover_wan": 595.0,
+    "mktcap_yi": 63.3,
+    "pe": 31.81,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01093",
+   "name": "石藥集團",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 - SYS6069 (抗體偶聯藥物) 獲臨床試驗批准",
+     "time": "2026-12-02 18:43",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201889_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.55,
+    "chg_pct": 1.36,
+    "turnover_wan": 50370.0,
+    "mktcap_yi": 985.2,
+    "pe": 22.92,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02575",
+   "name": "軒竹生物－Ｂ",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 吡洛西利及安奈拉唑鈉於澳門獲批上市",
+     "time": "2026-12-02 17:30",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201421_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.05,
+    "chg_pct": -2.19,
+    "turnover_wan": 1773.0,
+    "mktcap_yi": 41.7,
+    "pe": -15.34,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02655",
+   "name": "果下科技",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 訂立戰略合作協議",
+     "time": "2026-12-02 16:43",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200945_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.42,
+    "chg_pct": -2.55,
+    "turnover_wan": 745.0,
+    "mktcap_yi": 43.6,
+    "pe": 38.28,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "market": "A",
+   "code": "002482",
+   "name": "广田集团",
+   "events": {
+    "delist_risk": {
+     "name": "退市/终止上市风险",
+     "score": 50,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 50,
+   "links": [
+    {
+     "title": "关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704082.PDF"
+    }
+   ],
+   "quote": {
+    "price": 0.99,
+    "chg_pct": -1.0,
+    "turnover_wan": 4509.0,
+    "mktcap_yi": 37.1,
+    "pe": -36.55,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -50
+  },
+  {
+   "market": "A",
+   "code": "300198",
+   "name": "*ST纳川",
+   "events": {
+    "delist_risk": {
+     "name": "退市/终止上市风险",
+     "score": 50,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 50,
+   "links": [
+    {
+     "title": "关于公司股票可能被终止上市的第八次风险提示公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703668.PDF"
+    }
+   ],
+   "quote": {
+    "price": 1.64,
+    "chg_pct": -0.61,
+    "turnover_wan": 1535.0,
+    "mktcap_yi": 16.9,
+    "pe": -6.22,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -50
+  },
+  {
+   "market": "A",
+   "code": "000877",
+   "name": "天山股份",
+   "events": {
+    "regulatory": {
+     "name": "立案/处罚/问询",
+     "score": 48,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 48,
+   "links": [
+    {
+     "title": "关于公司及相关当事人收到《行政处罚事先告知书》的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704617.PDF"
+    }
+   ],
+   "quote": {
+    "price": 2.72,
+    "chg_pct": -1.45,
+    "turnover_wan": 4276.0,
+    "mktcap_yi": 193.4,
+    "pe": -1.75,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -48
+  },
+  {
+   "market": "A",
+   "code": "000912",
+   "name": "泸天化",
+   "events": {
+    "regulatory": {
+     "name": "立案/处罚/问询",
+     "score": 48,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 48,
+   "links": [
+    {
+     "title": "关于全资子公司收到行政处罚决定书的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703895.PDF"
+    }
+   ],
+   "quote": {
+    "price": 3.2,
+    "chg_pct": -0.93,
+    "turnover_wan": 14322.0,
+    "mktcap_yi": 50.2,
+    "pe": -43.51,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -48
+  },
+  {
+   "market": "A",
+   "code": "000612",
+   "name": "焦作万方",
+   "events": {
+    "regulatory": {
+     "name": "立案/处罚/问询",
+     "score": 48,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 48,
+   "links": [
+    {
+     "title": "焦作万方铝业股份有限公司关于公司第一大股东的间接控股股东杭州锦江集团有限公司因非本公司事项收到《立案告知书》的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703893.PDF"
+    }
+   ],
+   "quote": {
+    "price": 8.21,
+    "chg_pct": -1.2,
+    "turnover_wan": 18987.0,
+    "mktcap_yi": 97.9,
+    "pe": 5.1,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -48
+  },
+  {
+   "market": "A",
+   "code": "002571",
+   "name": "德力股份",
+   "events": {
+    "regulatory": {
+     "name": "立案/处罚/问询",
+     "score": 48,
+     "dir": "neg",
+     "tier": "N"
+    }
+   },
+   "pos": 0,
+   "neg": 48,
+   "links": [
+    {
+     "title": "关于持股5%以上股东收到中国证监会立案告知书的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703093.PDF"
+    }
+   ],
+   "quote": {
+    "price": 10.08,
+    "chg_pct": 3.07,
+    "turnover_wan": 4993.0,
+    "mktcap_yi": 39.5,
+    "pe": -14.82,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": -48
+  }
+ ],
+ "pool": [
+  {
+   "market": "A",
+   "code": "688432",
+   "name": "有研硅",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    },
+    "dividend": {
+     "name": "分红派息/特别股息",
+     "score": 65,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "有研硅董事会关于本次交易符合《上市公司监管指引第9号——上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704800.PDF"
+    },
+    {
+     "title": "有研硅董事会关于本次交易符合《上市公司重大资产重组管理办法》第十一条、第四十三条和第四十四条规定的说明",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704796.PDF"
+    },
+    {
+     "title": "有研半导体硅材料股份公司拟发行股份购买资产涉及的山东有研半导体材料有限公司股东全部权益价值资产评估报告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704792.PDF"
+    },
+    {
+     "title": "有研硅董事会关于本次交易符合符合《上海证券交易所科创板股票上市规则》第11.2条、《科创板上市公司持续监管办法（试行）》第二十条、《上市公司重大资产重组审核规则》第八条规定的说明",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704789.PDF"
+    },
+    {
+     "title": "有研硅未来三年（2026-2028年）股东分红回报规划",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704768.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 35.58,
+    "chg_pct": 0.76,
+    "turnover_wan": 135839.0,
+    "mktcap_yi": 445.5,
+    "pe": 106.85,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 110.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000010",
+   "name": "*ST美丽",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于发行股份购买资产部分限售股份上市流通的提示性公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704111.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 0.93,
+    "chg_pct": 1.09,
+    "turnover_wan": 3196.0,
+    "mktcap_yi": 10.7,
+    "pe": -37.02,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 102.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300892",
+   "name": "品渥食品",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于本次重大资产重组信息首次公告前公司股票价格波动情况的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704181.PDF"
+    },
+    {
+     "title": "关于本次交易符合《上市公司监管指引第9号——上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704180.PDF"
+    },
+    {
+     "title": "关于本次交易符合《上市公司重大资产重组管理办法》第十一条及不适用第四十三条、第四十四条规定的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704178.PDF"
+    },
+    {
+     "title": "关于本次交易符合《创业板上市公司持续监管办法(试行)》第十八条和《深圳证券交易所上市公司重大资产重组审核规则》第八条规定的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704177.PDF"
+    },
+    {
+     "title": "关于本次交易不构成《上市公司重大资产重组管理办法》第十三条规定的重组上市情形的说明",
+     "time": "2026-12-02 18:55",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704176.PDF"
+    }
+   ],
+   "score": 92,
+   "quote": {
+    "price": 19.09,
+    "chg_pct": 5.12,
+    "turnover_wan": 9809.0,
+    "mktcap_yi": 18.9,
+    "pe": -421.47,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 100.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600320",
+   "name": "振华重工",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "振华重工重大合同公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702922.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 4.14,
+    "chg_pct": -1.9,
+    "turnover_wan": 13788.0,
+    "mktcap_yi": 218.6,
+    "pe": 22.38,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 97.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300765",
+   "name": "石药创新",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于控股子公司SYS6069获得药物临床试验批准通知书的公告",
+     "time": "2026-12-02 16:14",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225702468.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 35.96,
+    "chg_pct": 2.33,
+    "turnover_wan": 36244.0,
+    "mktcap_yi": 505.1,
+    "pe": 50.88,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600031",
+   "name": "三一重工",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "《三一重工股份有限公司持续关连交易公告修订关连附属公司采购框架协议项下的现有年度上限》（H股）",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704729.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 18.65,
+    "chg_pct": -3.47,
+    "turnover_wan": 101942.0,
+    "mktcap_yi": 1714.9,
+    "pe": 18.48,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600420",
+   "name": "国药现代",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于全资子公司药品通过仿制药一致性评价的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702843.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 7.54,
+    "chg_pct": -0.92,
+    "turnover_wan": 4117.0,
+    "mktcap_yi": 101.1,
+    "pe": 22.4,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01093",
+   "name": "石藥集團",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 - SYS6069 (抗體偶聯藥物) 獲臨床試驗批准",
+     "time": "2026-12-02 18:43",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201889_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.55,
+    "chg_pct": 1.36,
+    "turnover_wan": 50370.0,
+    "mktcap_yi": 985.2,
+    "pe": 22.92,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "00460",
+   "name": "四環醫藥",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 - \n軒竹生物自主研發的吡洛西利及安奈拉唑鈉於澳門獲批上市",
+     "time": "2026-12-02 21:30",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202436_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 0.695,
+    "chg_pct": -2.11,
+    "turnover_wan": 595.0,
+    "mktcap_yi": 63.3,
+    "pe": 31.81,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02575",
+   "name": "軒竹生物－Ｂ",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 吡洛西利及安奈拉唑鈉於澳門獲批上市",
+     "time": "2026-12-02 17:30",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201421_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.05,
+    "chg_pct": -2.19,
+    "turnover_wan": 1773.0,
+    "mktcap_yi": 41.7,
+    "pe": -15.34,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "02655",
+   "name": "果下科技",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "自願公告 訂立戰略合作協議",
+     "time": "2026-12-02 16:43",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200945_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 8.42,
+    "chg_pct": -2.55,
+    "turnover_wan": 745.0,
+    "mktcap_yi": 43.6,
+    "pe": 38.28,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 95.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "01276",
+   "name": "恒瑞醫藥",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "海外監管公告 - 關於藥品上市許可申請獲受理的提示性公告",
+     "time": "2026-12-02 18:41",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201878_c.pdf"
+    },
+    {
+     "title": "海外監管公告 - 關於獲得藥物臨床試驗批准通知書的公告",
+     "time": "2026-12-02 18:36",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201844_c.pdf"
+    },
+    {
+     "title": "海外監管公告 - 關於獲得藥物臨床試驗批准通知書的公告",
+     "time": "2026-12-02 18:29",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201806_c.pdf"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 45.7,
+    "chg_pct": -0.87,
+    "turnover_wan": 6544.0,
+    "mktcap_yi": 3033.2,
+    "pe": 35.53,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 93.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002178",
+   "name": "延华智能",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司控股子公司收到中标通知书的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702606.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 4.27,
+    "chg_pct": 3.89,
+    "turnover_wan": 7406.0,
+    "mktcap_yi": 30.4,
+    "pe": -721.67,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 93.0,
+   "flags": [
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "537015942259425",
+   "name": "國君瑞銀七六熊A 國君瑞銀七七牛A 國君瑞銀七七牛B",
+   "events": {
+    "ma_reorg": {
+     "name": "并购重组/资产注入",
+     "score": 92,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 92,
+   "neg": 0,
+   "links": [
+    {
+     "title": "瑞士銀行有關國泰君安國際控股有限公司 （「公司」）之現有已發行港元買賣的普通股（「股份」）之可贖回牛熊證（證券代號：59422、59425及53701）（「牛熊證」）有關建議私有化及建議撤銷股份上市地位所產生之事宜",
+     "time": "2026-12-02 18:45",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201895_c.pdf"
+    }
+   ],
+   "score": 92,
+   "quote": null,
+   "final_score": 92.0,
+   "flags": []
+  },
+  {
+   "market": "A",
+   "code": "603268",
+   "name": "松发股份",
+   "events": {
+    "incentive": {
+     "name": "股权激励/员工持股",
+     "score": 70,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于2026年员工持股计划实施进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703186.PDF"
+    },
+    {
+     "title": "关于以集中竞价交易方式回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703183.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 193.28,
+    "chg_pct": 1.73,
+    "turnover_wan": 91000.0,
+    "mktcap_yi": 1969.0,
+    "pe": 24.44,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 90.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688093",
+   "name": "世华科技",
+   "events": {
+    "dividend": {
+     "name": "分红派息/特别股息",
+     "score": 65,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "2026年前三季度权益分派实施公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703463.PDF"
+    },
+    {
+     "title": "关于2026年前三季度权益分派实施后调整回购股份价格上限的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703458.PDF"
+    },
+    {
+     "title": "关于调整2026年前三季度利润分配现金分红总额的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703456.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 17.49,
+    "chg_pct": 0.4,
+    "turnover_wan": 2760.0,
+    "mktcap_yi": 49.0,
+    "pe": 20.79,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 90.0,
+   "flags": [
+    "尚未充分反应",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002626",
+   "name": "金达威",
+   "events": {
+    "incentive": {
+     "name": "股权激励/员工持股",
+     "score": 70,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于2026年员工持股计划非交易过户完成的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703282.PDF"
+    },
+    {
+     "title": "关于回购股份方案实施完毕暨回购实施结果的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703281.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 15.8,
+    "chg_pct": 6.25,
+    "turnover_wan": 29188.0,
+    "mktcap_yi": 96.4,
+    "pe": 41.39,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 88.0,
+   "flags": [
+    "量能放大",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002517",
+   "name": "恺英网络",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于首次回购公司股份暨回购股份进展的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704150.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 14.49,
+    "chg_pct": 2.26,
+    "turnover_wan": 53251.0,
+    "mktcap_yi": 309.6,
+    "pe": 12.95,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002385",
+   "name": "大北农",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份进展情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704051.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 2.91,
+    "chg_pct": -0.34,
+    "turnover_wan": 8827.0,
+    "mktcap_yi": 124.6,
+    "pe": -7.33,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002292",
+   "name": "奥飞娱乐",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703280.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 7.72,
+    "chg_pct": 0.78,
+    "turnover_wan": 36616.0,
+    "mktcap_yi": 114.2,
+    "pe": 55.16,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002534",
+   "name": "西子洁能",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703166.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 13.3,
+    "chg_pct": 1.68,
+    "turnover_wan": 9631.0,
+    "mktcap_yi": 111.2,
+    "pe": 36.68,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002831",
+   "name": "裕同科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份进展的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702792.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 26.15,
+    "chg_pct": 0.46,
+    "turnover_wan": 11608.0,
+    "mktcap_yi": 336.9,
+    "pe": 21.87,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300684",
+   "name": "中石科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份进展的公告",
+     "time": "2026-12-02 19:20",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704395.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 64.23,
+    "chg_pct": 2.55,
+    "turnover_wan": 130966.0,
+    "mktcap_yi": 192.4,
+    "pe": 51.77,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300319",
+   "name": "麦捷科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于增加回购股份资金来源暨取得金融机构股票回购专项贷款承诺函的公告",
+     "time": "2026-12-02 18:06",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703774.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 14.66,
+    "chg_pct": 2.3,
+    "turnover_wan": 80524.0,
+    "mktcap_yi": 130.1,
+    "pe": 36.08,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301345",
+   "name": "涛涛车业",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展的公告",
+     "time": "2026-12-02 17:26",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703233.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 111.8,
+    "chg_pct": -0.99,
+    "turnover_wan": 16869.0,
+    "mktcap_yi": 122.4,
+    "pe": 11.99,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300723",
+   "name": "一品红",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展情况的公告",
+     "time": "2026-12-02 17:22",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703176.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 25.91,
+    "chg_pct": 1.69,
+    "turnover_wan": 17407.0,
+    "mktcap_yi": 117.4,
+    "pe": 64.89,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601208",
+   "name": "东材科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "四川东材科技集团股份有限公司关于回购股份减少注册资本通知债权人的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704142.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 33.07,
+    "chg_pct": 2.57,
+    "turnover_wan": 184781.0,
+    "mktcap_yi": 334.1,
+    "pe": 74.93,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688281",
+   "name": "华秦科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703737.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 40.84,
+    "chg_pct": 1.97,
+    "turnover_wan": 10406.0,
+    "mktcap_yi": 155.8,
+    "pe": 46.62,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688449",
+   "name": "联芸科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703571.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 39.61,
+    "chg_pct": 2.06,
+    "turnover_wan": 29284.0,
+    "mktcap_yi": 182.2,
+    "pe": 48.14,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600157",
+   "name": "永泰能源",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "永泰能源集团股份有限公司关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703447.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 1.31,
+    "chg_pct": -0.76,
+    "turnover_wan": 41492.0,
+    "mktcap_yi": 285.8,
+    "pe": 1088.74,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600361",
+   "name": "创新新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703445.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.1,
+    "chg_pct": -0.96,
+    "turnover_wan": 8911.0,
+    "mktcap_yi": 115.7,
+    "pe": 16.84,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600490",
+   "name": "鹏欣资源",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于以集中竞价交易方式回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703146.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 4.9,
+    "chg_pct": -0.2,
+    "turnover_wan": 16786.0,
+    "mktcap_yi": 108.4,
+    "pe": 13.6,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600859",
+   "name": "王府井",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "王府井关于以集中竞价交易方式回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703139.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 8.9,
+    "chg_pct": 0.79,
+    "turnover_wan": 13194.0,
+    "mktcap_yi": 100.0,
+    "pe": -77.82,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688029",
+   "name": "南微医学",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "南微医学科技股份有限公司关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703083.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 78.49,
+    "chg_pct": -1.59,
+    "turnover_wan": 9130.0,
+    "mktcap_yi": 147.4,
+    "pe": 30.9,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300378",
+   "name": "鼎捷数智",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于出售回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703890.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 34.88,
+    "chg_pct": 1.42,
+    "turnover_wan": 52013.0,
+    "mktcap_yi": 94.7,
+    "pe": 30.43,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "001266",
+   "name": "宏英智能",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703548.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 31.38,
+    "chg_pct": 1.23,
+    "turnover_wan": 6551.0,
+    "mktcap_yi": 32.5,
+    "pe": 66.42,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300749",
+   "name": "顶固集创",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703472.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 17.2,
+    "chg_pct": 2.26,
+    "turnover_wan": 7933.0,
+    "mktcap_yi": 35.3,
+    "pe": 44.13,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "001210",
+   "name": "金房能源",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703346.PDF"
+    },
+    {
+     "title": "金房能源集团股份有限公司回购股份报告书公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703345.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 17.39,
+    "chg_pct": -0.29,
+    "turnover_wan": 7440.0,
+    "mktcap_yi": 38.2,
+    "pe": 27.05,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000526",
+   "name": "学大教育",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于实际控制人、董事长、总经理提议回购公司股份的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702793.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 27.92,
+    "chg_pct": 1.16,
+    "turnover_wan": 7109.0,
+    "mktcap_yi": 33.9,
+    "pe": 11.93,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002067",
+   "name": "景兴纸业",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股信息的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702735.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.28,
+    "chg_pct": -0.3,
+    "turnover_wan": 7357.0,
+    "mktcap_yi": 48.4,
+    "pe": 24.71,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "001313",
+   "name": "粤海饲料",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702565.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 6.29,
+    "chg_pct": 0.96,
+    "turnover_wan": 6256.0,
+    "mktcap_yi": 44.0,
+    "pe": 97.0,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300637",
+   "name": "扬帆新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展的公告",
+     "time": "2026-12-02 18:16",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703777.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 9.54,
+    "chg_pct": -1.04,
+    "turnover_wan": 7126.0,
+    "mktcap_yi": 22.4,
+    "pe": 705.36,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300616",
+   "name": "尚品宅配",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于出售回购股份进展的公告",
+     "time": "2026-12-02 17:56",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703647.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 9.46,
+    "chg_pct": 1.5,
+    "turnover_wan": 7103.0,
+    "mktcap_yi": 21.2,
+    "pe": -4.26,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300671",
+   "name": "富满微",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于首次回购公司股份暨回购股份进展的公告",
+     "time": "2026-12-02 17:48",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703567.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 37.67,
+    "chg_pct": 2.78,
+    "turnover_wan": 54344.0,
+    "mktcap_yi": 84.3,
+    "pe": 500.75,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300980",
+   "name": "祥源新材",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份进展的公告",
+     "time": "2026-12-02 17:32",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703361.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 14.34,
+    "chg_pct": 1.7,
+    "turnover_wan": 11772.0,
+    "mktcap_yi": 27.5,
+    "pe": 34.91,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301127",
+   "name": "武汉天源",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展情况的公告",
+     "time": "2026-12-02 17:26",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703231.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 11.28,
+    "chg_pct": 1.26,
+    "turnover_wan": 14689.0,
+    "mktcap_yi": 76.0,
+    "pe": 32.6,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300222",
+   "name": "科大智能",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份的进展公告",
+     "time": "2026-12-02 17:10",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225702984.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 7.88,
+    "chg_pct": 1.94,
+    "turnover_wan": 11186.0,
+    "mktcap_yi": 61.6,
+    "pe": 73.46,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300819",
+   "name": "聚杰微纤",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于公司控股股东增持公司股份计划暨取得金融机构增持专项贷款承诺函的公告",
+     "time": "2026-12-02 16:24",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225702524.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 31.3,
+    "chg_pct": 2.39,
+    "turnover_wan": 7295.0,
+    "mktcap_yi": 46.7,
+    "pe": 111.82,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688353",
+   "name": "华盛锂电",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "江苏华盛锂电材料股份有限公司关于以集中竞价交易方式回购股份的预案",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703319.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 60.29,
+    "chg_pct": 0.18,
+    "turnover_wan": 19978.0,
+    "mktcap_yi": 96.2,
+    "pe": 16.64,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603786",
+   "name": "科博达",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "科博达技术股份有限公司关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702849.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 34.95,
+    "chg_pct": -0.71,
+    "turnover_wan": 6172.0,
+    "mktcap_yi": 141.2,
+    "pe": 23.24,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688213",
+   "name": "思特威",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于以集中竞价交易方式回购股份的回购报告书",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702581.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 85.2,
+    "chg_pct": 1.0,
+    "turnover_wan": 89083.0,
+    "mktcap_yi": 375.8,
+    "pe": 32.92,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603883",
+   "name": "老百姓",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702412.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 14.88,
+    "chg_pct": 0.74,
+    "turnover_wan": 15785.0,
+    "mktcap_yi": 114.1,
+    "pe": 24.23,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603079",
+   "name": "圣达生物",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "浙江圣达生物药业股份有限公司关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702376.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 10.32,
+    "chg_pct": 1.08,
+    "turnover_wan": 8581.0,
+    "mktcap_yi": 19.5,
+    "pe": 57.48,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688653",
+   "name": "康希通信",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "康希通信关于以集中竞价交易方式出售部分已回购股份进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702353.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 12.15,
+    "chg_pct": 2.27,
+    "turnover_wan": 11578.0,
+    "mktcap_yi": 51.6,
+    "pe": 115.29,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600739",
+   "name": "辽宁成大",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "辽宁成大股份有限公司关于股份回购进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702345.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 9.68,
+    "chg_pct": -0.72,
+    "turnover_wan": 6316.0,
+    "mktcap_yi": 147.4,
+    "pe": 9.38,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "HK",
+   "code": "09696",
+   "name": "天齊鋰業",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "海外監管公告 - 關於A股股份回購進展情況的公告",
+     "time": "2026-12-02 19:30",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202127_c.pdf"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 20.72,
+    "chg_pct": -1.15,
+    "turnover_wan": 7549.0,
+    "mktcap_yi": 355.0,
+    "pe": 69.93,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301186",
+   "name": "超达装备",
+   "events": {
+    "incentive": {
+     "name": "股权激励/员工持股",
+     "score": 70,
+     "dir": "pos",
+     "tier": "A"
+    },
+    "financing": {
+     "name": "定增/配售/可转债进展",
+     "score": 58,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 70,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于2024年限制性股票激励计划部分第一类限制性股票回购注销完成暨不调整可转债转股价格的公告",
+     "time": "2026-12-02 17:36",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703422.PDF"
+    }
+   ],
+   "score": 70,
+   "quote": {
+    "price": 25.98,
+    "chg_pct": 0.46,
+    "turnover_wan": 4747.0,
+    "mktcap_yi": 29.9,
+    "pe": 67.04,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 86.0,
+   "flags": [
+    "尚未充分反应",
+    "多重事件共振"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301108",
+   "name": "洁雅股份",
+   "events": {
+    "major_order": {
+     "name": "重大合同/中标",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于签署日常经营重大框架协议的公告",
+     "time": "2026-12-02 17:02",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225702904.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 40.2,
+    "chg_pct": 8.01,
+    "turnover_wan": 10589.0,
+    "mktcap_yi": 45.2,
+    "pe": 82.95,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "事件前已大涨",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600276",
+   "name": "恒瑞医药",
+   "events": {
+    "drug_approval": {
+     "name": "药品/器械获批",
+     "score": 85,
+     "dir": "pos",
+     "tier": "S"
+    }
+   },
+   "pos": 85,
+   "neg": 0,
+   "links": [
+    {
+     "title": "恒瑞医药关于药品上市许可申请获受理的提示性公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702859.PDF"
+    },
+    {
+     "title": "恒瑞医药关于获得药物临床试验批准通知书的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702842.PDF"
+    }
+   ],
+   "score": 85,
+   "quote": {
+    "price": 47.74,
+    "chg_pct": -0.91,
+    "turnover_wan": 154970.0,
+    "mktcap_yi": 3168.6,
+    "pe": 35.67,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 85.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大",
+    "近2个交易日内已出现"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300881",
+   "name": "盛德鑫泰",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "盛德鑫泰新材料股份有限公司回购股份方案",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704715.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 22.92,
+    "chg_pct": 0.97,
+    "turnover_wan": 2504.0,
+    "mktcap_yi": 25.2,
+    "pe": 17.02,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002382",
+   "name": "蓝帆医疗",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份出售计划期限届满暨未实施出售的结果公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704673.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 5.04,
+    "chg_pct": -0.4,
+    "turnover_wan": 3348.0,
+    "mktcap_yi": 50.8,
+    "pe": -14.82,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002846",
+   "name": "英联股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704220.PDF"
+    },
+    {
+     "title": "关于首次回购公司股份暨回购股份进展的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704219.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 8.99,
+    "chg_pct": 1.93,
+    "turnover_wan": 5154.0,
+    "mktcap_yi": 37.8,
+    "pe": 86.92,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002466",
+   "name": "天齐锂业",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于A股股份回购进展情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704114.PDF"
+    }
+   ],
+   "trigger": "both",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 33.68,
+    "chg_pct": 0.9,
+    "turnover_wan": 104373.0,
+    "mktcap_yi": 577.0,
+    "pe": 9.81,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 74,
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002972",
+   "name": "科安达",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "股份回购报告书",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704089.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 10.7,
+    "chg_pct": 1.81,
+    "turnover_wan": 3881.0,
+    "mktcap_yi": 26.3,
+    "pe": 34.25,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002492",
+   "name": "恒基达鑫",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于累计回购股份比例达到1%暨回购股份进展的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704084.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 4.72,
+    "chg_pct": 1.29,
+    "turnover_wan": 3529.0,
+    "mktcap_yi": 19.1,
+    "pe": -11.85,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301283",
+   "name": "聚胶股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703664.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 22.14,
+    "chg_pct": 0.77,
+    "turnover_wan": 1542.0,
+    "mktcap_yi": 25.7,
+    "pe": 19.16,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301501",
+   "name": "恒鑫生活",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703585.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 22.52,
+    "chg_pct": -0.22,
+    "turnover_wan": 1816.0,
+    "mktcap_yi": 33.3,
+    "pe": 25.77,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002899",
+   "name": "英派斯",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702990.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 16.69,
+    "chg_pct": 0.85,
+    "turnover_wan": 4227.0,
+    "mktcap_yi": 24.5,
+    "pe": 57.46,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000036",
+   "name": "华联控股",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "华联控股关于股份回购进展情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702888.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.15,
+    "chg_pct": 0.0,
+    "turnover_wan": 5964.0,
+    "mktcap_yi": 43.7,
+    "pe": 68.4,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300141",
+   "name": "和顺电气",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "苏州工业园区和顺电气股份有限公司关于回购股份事项前十名股东及前十名无限售条件股东持股信息的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702791.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 8.1,
+    "chg_pct": 2.02,
+    "turnover_wan": 3916.0,
+    "mktcap_yi": 20.9,
+    "pe": -79.35,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002826",
+   "name": "易明医药",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于股份回购进展情况的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702746.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 15.38,
+    "chg_pct": 2.67,
+    "turnover_wan": 3409.0,
+    "mktcap_yi": 29.3,
+    "pe": 26.62,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "001255",
+   "name": "博菲电气",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702734.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 21.08,
+    "chg_pct": 2.38,
+    "turnover_wan": 3596.0,
+    "mktcap_yi": 18.3,
+    "pe": 211.93,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300259",
+   "name": "新天科技",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于出售回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702423.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.24,
+    "chg_pct": 1.25,
+    "turnover_wan": 5580.0,
+    "mktcap_yi": 37.4,
+    "pe": 21.76,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "301507",
+   "name": "民生健康",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于第三期回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "time": "2026-12-02 18:16",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703666.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 10.6,
+    "chg_pct": 0.66,
+    "turnover_wan": 2694.0,
+    "mktcap_yi": 37.8,
+    "pe": 42.64,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300947",
+   "name": "德必集团",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份进展的公告",
+     "time": "2026-12-02 17:50",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225703179.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 12.29,
+    "chg_pct": 1.99,
+    "turnover_wan": 4032.0,
+    "mktcap_yi": 18.6,
+    "pe": -32.23,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "300240",
+   "name": "飞力达",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于回购股份的进展公告",
+     "time": "2026-12-02 17:10",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225702985.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 4.86,
+    "chg_pct": 0.21,
+    "turnover_wan": 2785.0,
+    "mktcap_yi": 18.1,
+    "pe": 208.06,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600673",
+   "name": "东阳光",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "东阳光关于股份回购实施完成的公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704384.PDF"
+    },
+    {
+     "title": "东阳光关于公司控股股东提议公司回购股份的提示性公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225704383.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 21.93,
+    "chg_pct": 2.72,
+    "turnover_wan": 88424.0,
+    "mktcap_yi": 660.0,
+    "pe": 8549.74,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600080",
+   "name": "ST金花",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "金花企业（集团）股份有限公司出售已回购股份的进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703972.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 3.61,
+    "chg_pct": -0.28,
+    "turnover_wan": 685.0,
+    "mktcap_yi": 13.5,
+    "pe": -24.75,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "成交清淡",
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688032",
+   "name": "禾迈股份",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于以集中竞价交易方式回购股份的方案暨回购报告书",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703910.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 57.06,
+    "chg_pct": -0.14,
+    "turnover_wan": 3843.0,
+    "mktcap_yi": 70.8,
+    "pe": -18.42,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "688525",
+   "name": "佰维存储",
+   "events": {
+    "buyback_hold": {
+     "name": "回购/股东增持",
+     "score": 74,
+     "dir": "pos",
+     "tier": "A"
+    }
+   },
+   "pos": 74,
+   "neg": 0,
+   "links": [
+    {
+     "title": "关于2026年度以集中竞价交易方式回购股份进展公告",
+     "time": "2026-12-03 00:00",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225703632.PDF"
+    }
+   ],
+   "score": 74,
+   "quote": {
+    "price": 147.82,
+    "chg_pct": 2.16,
+    "turnover_wan": 358188.0,
+    "mktcap_yi": 703.0,
+    "pe": 7.33,
+    "pb": null,
+    "industry": null
+   },
+   "final_score": 84.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000932",
+   "name": "华菱钢铁",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：钢铁",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "钢铁"
+   ],
+   "quote": {
+    "price": 3.3,
+    "chg_pct": 0.92,
+    "turnover_wan": 21857.0,
+    "mktcap_yi": 226.1,
+    "pe": 64.48,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "钢铁",
+   "score": 61,
+   "final_score": 73.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000709",
+   "name": "河钢股份",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：钢铁",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "钢铁"
+   ],
+   "quote": {
+    "price": 1.84,
+    "chg_pct": -1.08,
+    "turnover_wan": 6162.0,
+    "mktcap_yi": 190.2,
+    "pe": 21.77,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "钢铁",
+   "score": 61,
+   "final_score": 73.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "601600",
+   "name": "中国铝业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 7.81,
+    "chg_pct": 0.0,
+    "turnover_wan": 101333.0,
+    "mktcap_yi": 1339.8,
+    "pe": 6.79,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600489",
+   "name": "中金黄金",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    },
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "time": "2026-12-03 07:25",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 17.6,
+    "chg_pct": -1.79,
+    "turnover_wan": 111073.0,
+    "mktcap_yi": 853.1,
+    "pe": 12.29,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600188",
+   "name": "兖矿能源",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 16.46,
+    "chg_pct": -3.18,
+    "turnover_wan": 148382.0,
+    "mktcap_yi": 1652.1,
+    "pe": 12.67,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600111",
+   "name": "北方稀土",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 35.72,
+    "chg_pct": -0.31,
+    "turnover_wan": 516179.0,
+    "mktcap_yi": 1291.3,
+    "pe": 29.64,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600019",
+   "name": "宝钢股份",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：钢铁",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "钢铁"
+   ],
+   "quote": {
+    "price": 6.09,
+    "chg_pct": -0.16,
+    "turnover_wan": 42921.0,
+    "mktcap_yi": 1326.5,
+    "pe": 14.54,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "钢铁",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600547",
+   "name": "山东黄金",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    },
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "time": "2026-12-03 07:25",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 24.1,
+    "chg_pct": -1.23,
+    "turnover_wan": 113270.0,
+    "mktcap_yi": 1111.0,
+    "pe": 28.03,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600362",
+   "name": "江西铜业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 30.21,
+    "chg_pct": 0.47,
+    "turnover_wan": 95873.0,
+    "mktcap_yi": 1046.1,
+    "pe": 8.18,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "603993",
+   "name": "洛阳钼业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 12.56,
+    "chg_pct": 0.16,
+    "turnover_wan": 174682.0,
+    "mktcap_yi": 2687.1,
+    "pe": 8.93,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002460",
+   "name": "赣锋锂业",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 34.6,
+    "chg_pct": 0.61,
+    "turnover_wan": 100546.0,
+    "mktcap_yi": 725.5,
+    "pe": 10.99,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "000630",
+   "name": "铜陵有色",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：矿业/金属",
+     "score": 61,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 61,
+   "neg": 0,
+   "links": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "time": "2026-12-03 06:00",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "type": "news",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "time": "2026-12-03 03:53",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "type": "news",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 61,
+   "news": [
+    {
+     "title": "Elevated ocean freight could help support iron ore prices: Vale executive",
+     "url": "https://www.hellenicshippingnews.com/elevated-ocean-freight-could-help-support-iron-ore-prices-vale-executive/",
+     "time": "2026-12-03 06:00",
+     "source": "Hellenic Shipping News"
+    },
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends",
+     "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+     "time": "2026-12-03 03:53",
+     "source": "Renewable Energy World"
+    }
+   ],
+   "news_labels": [
+    "矿业/金属"
+   ],
+   "quote": {
+    "price": 4.47,
+    "chg_pct": 0.45,
+    "turnover_wan": 61523.0,
+    "mktcap_yi": 599.4,
+    "pe": 10.54,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "矿业/金属",
+   "score": 61,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "600460",
+   "name": "士兰微",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：半导体/芯片",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "time": "2026-12-03 07:25",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "time": "2026-12-03 07:25",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "半导体/芯片"
+   ],
+   "quote": {
+    "price": 24.14,
+    "chg_pct": 1.0,
+    "turnover_wan": 119406.0,
+    "mktcap_yi": 401.7,
+    "pe": 68.88,
+    "pb": null,
+    "industry": "semiconductor"
+   },
+   "news_bucket": "semiconductor",
+   "news_label": "半导体/芯片",
+   "score": 59,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002155",
+   "name": "湖南黄金",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：黄金/避险",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "time": "2026-12-03 07:25",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "time": "2026-12-03 07:25",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "黄金/避险"
+   ],
+   "quote": {
+    "price": 17.75,
+    "chg_pct": 0.0,
+    "turnover_wan": 46899.0,
+    "mktcap_yi": 277.4,
+    "pe": 17.12,
+    "pb": null,
+    "industry": "mining"
+   },
+   "news_bucket": "mining",
+   "news_label": "黄金/避险",
+   "score": 59,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  },
+  {
+   "market": "A",
+   "code": "002049",
+   "name": "紫光国微",
+   "events": {
+    "news_catalyst": {
+     "name": "行业新闻：半导体/芯片",
+     "score": 59,
+     "dir": "pos",
+     "tier": "B"
+    }
+   },
+   "pos": 59,
+   "neg": 0,
+   "links": [
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "time": "2026-12-03 07:25",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "type": "news",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "trigger": "news",
+   "news_score": 59,
+   "news": [
+    {
+     "title": "华尔街见闻早餐 | 2026年12月3日",
+     "url": "https://wallstreetcn.com/livenews/3209669",
+     "time": "2026-12-03 07:25",
+     "source": "华尔街见闻快讯"
+    }
+   ],
+   "news_labels": [
+    "半导体/芯片"
+   ],
+   "quote": {
+    "price": 51.62,
+    "chg_pct": 1.06,
+    "turnover_wan": 72732.0,
+    "mktcap_yi": 435.3,
+    "pe": 35.69,
+    "pb": null,
+    "industry": "semiconductor"
+   },
+   "news_bucket": "semiconductor",
+   "news_label": "半导体/芯片",
+   "score": 59,
+   "final_score": 71.0,
+   "flags": [
+    "尚未充分反应",
+    "量能放大"
+   ]
+  }
+ ]
+}

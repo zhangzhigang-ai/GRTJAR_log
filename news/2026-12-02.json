@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-02",
+ "window": {
+  "start": "2026-12-01 08:02",
+  "end": "2026-12-02 10:02"
+ },
+ "counts": {
+  "raw": 588,
+  "in_window": 193,
+  "after_dedupe": 193,
+  "selected": 39
+ },
+ "source_stats": {
+  "Semiconductor Engineering": 10,
+  "Semiconductor Digest": 100,
+  "EE Times": 10,
+  "Mining.com": 36,
+  "International Mining": 12,
+  "Coal Age": 10,
+  "Utility Dive": 10,
+  "POWER Magazine": 0,
+  "Renewable Energy World": 10,
+  "Electrek": 150,
+  "InsideEVs": 20,
+  "Automotive World": 20,
+  "CNBC": 30,
+  "MarketWatch Top Stories": 10,
+  "WSJ Markets": 20,
+  "Hellenic Shipping News": 20,
+  "新浪财经 7×24": 60,
+  "华尔街见闻快讯": 60
+ },
+ "by_industry": {
+  "semiconductor": [
+   {
+    "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+    "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+    "published": "2026-12-01 16:01",
+    "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
+    "source": "Semiconductor Engineering",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining",
+     "power"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
+    "url": "https://www.semiconductor-digest.com/entegris-announces-major-expansion-of-cmp-pad-manufacturing-capacity-in-the-u-s-and-taiwan/?utm_source=rss&utm_medium=rss&utm_campaign=entegris-announces-major-expansion-of-cmp-pad-manufacturing-capacity-in-the-u-s-and-taiwan",
+    "published": "2026-12-02 04:18",
+    "summary": "New capacity will scale NexPlanar pad technology, supporting customer-qualified positions and long-term demand from leading-edge logic, HBM4+ memory and AI advanced packaging customers. The post Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan appeared firs",
+    "source": "Semiconductor Digest",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 1,
+    "score": 11.5
+   },
+   {
+    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+    "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+    "published": "2026-12-02 09:25",
+    "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 1,
+    "score": 10.3
+   },
+   {
+    "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+    "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+    "published": "2026-12-02 06:03",
+    "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+    "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
+    "published": "2026-12-02 05:55",
+    "summary": "This is unlike any other Tuesday in Nvidia's history.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+    "published": "2026-12-01 21:12",
+    "summary": "Nvidia's Kyber Galaxy technology will launch into space next year with SpaceX, Nvidia said.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "semiconductor",
+     "macro"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "Accelerating LLM Inference for Physical AI with Speculative Decoding",
+    "url": "https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
+    "published": "2026-12-01 23:00",
+    "summary": "For Physical AI applications, responsive on-device intelligence is essential, yet traditional Large Language Model (LLM) inference can struggle to deliver fast responses within tight power and memory constraints. Accelerating LLM inference without increasing power consumption is critical for enablin",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 8.4
+   },
+   {
+    "title": "Veeco Ships First Laser Spike Annealing System for 3D NAND Manufacturing",
+    "url": "https://www.semiconductor-digest.com/veeco-ships-first-laser-spike-annealing-system-for-3d-nand-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=veeco-ships-first-laser-spike-annealing-system-for-3d-nand-manufacturing",
+    "published": "2026-12-02 04:29",
+    "summary": "Veeco Instruments Inc. today announced the shipment of its first Laser Spike Annealing (LSA) system to a 3D NAND customer. The post Veeco Ships First Laser Spike Annealing System for 3D NAND Manufacturing appeared first on Semiconductor Digest.",
+    "source": "Semiconductor Digest",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "semiconductor"
+    ],
+    "primary": "semiconductor",
+    "impact_hits": 0,
+    "score": 7.6
+   }
+  ],
+  "mining": [
+   {
+    "title": "Vale trims iron ore outlook as copper ambitions grow",
+    "url": "https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/",
+    "published": "2026-12-01 22:26",
+    "summary": "Production to remain steady for the next year as iron ore demand slows and Vale expands its base metals portfolio.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "Develon adds to wide body mining truck range with the DWT90",
+    "url": "https://im-mining.com/2026/12/01/develon-adds-to-wide-body-mining-truck-range-with-the-dwt90/",
+    "published": "2026-12-01 17:34",
+    "summary": "Chinese OEMs are far ahead in terms of wide body truck development and supply to the mining industry – in fact it was Tonly Heavy Industries that invented the concept. Today large numbers of conventional diesel as well as hybrid and battery models are operating in China and increasingly overseas. As",
+    "source": "International Mining",
+    "region": "UK",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah",
+    "url": "https://www.mining.com/energy-fuels-reaches-rare-earth-magnets-milestone-at-white-mesa-mill-in-utah/",
+    "published": "2026-12-02 04:40",
+    "summary": "Materials are vital to aerospace and critical defense technologies.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Volvo’s Designwerk cuts 127 jobs as development ends",
+    "url": "https://www.automotiveworld.com/news/volvos-designwerk-cuts-127-jobs-as-development-ends/",
+    "published": "2026-12-01 18:53",
+    "summary": "Volvo Group's Swiss subsidiary Designwerk is cutting 127 of its 180 jobs as Volvo focuses electric truck development on one platform The post Volvo’s Designwerk cuts 127 jobs as development ends appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 8.7
+   },
+   {
+    "title": "NexGen reports standout uranium assays",
+    "url": "https://www.mining.com/nexgen-reports-standout-uranium-assays/",
+    "published": "2026-12-01 21:34",
+    "summary": "The company is targeting an initial mineral resource estimate for Patterson Corridor East in 2027.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 8.4
+   },
+   {
+    "title": "Samsung Heavy Wins Two High-Value Ship Orders",
+    "url": "https://www.hellenicshippingnews.com/samsung-heavy-wins-two-high-value-ship-orders/",
+    "published": "2026-12-02 06:00",
+    "summary": "Samsung Heavy Industries is accelerating efforts to strengthen profitability by continuing an order rally centered on high value-added vessels through the end of the year. Samsung Heavy Industries said on Dec. 1 that it had won orders for a total of two ships worth 535.4 billion won ($401.55 million",
+    "source": "Hellenic Shipping News",
+    "region": "GR",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining",
+     "power"
+    ],
+    "industries": [
+     "semiconductor",
+     "mining",
+     "power"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "Glomar Minerals strikes deal with Cobalt Blue on processing technology, refinery",
+    "url": "https://www.mining.com/glomar-minerals-strikes-deal-with-cobalt-blue-on-processing-technology-refinery/",
+    "published": "2026-12-01 08:17",
+    "summary": "Glomar’s subsidiary, UK Seabed Resources, holds two International Seabed Authority exploration contracts in the Pacific’s Clarion-Clipperton Zone.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 1,
+    "score": 7.5
+   },
+   {
+    "title": "Cash crunch keeps Northern Graphite’s Quebec mine idle",
+    "url": "https://www.mining.com/cash-crunch-keeps-northern-graphites-quebec-mine-idle/",
+    "published": "2026-12-02 05:00",
+    "summary": "The company is in talks with the federal and Quebec governments about support for a restart.",
+    "source": "Mining.com",
+    "region": "CA",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "mining"
+    ],
+    "industries": [
+     "mining"
+    ],
+    "primary": "mining",
+    "impact_hits": 0,
+    "score": 7.2
+   }
+  ],
+  "auto": [
+   {
+    "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+    "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
+    "published": "2026-12-02 04:38",
+    "summary": "Factorial Energy (NASDAQ: FAC) has now entered into agreements with 6 of the top 10 global automakers to advance its all-solid-state EV battery platform. Its solid-state battery tech is designed for a potential energy density of up to 450 Wh/kg and has been proven in the real world, achieving over 7",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 10.0
+   },
+   {
+    "title": "Sowing the Seeds of Farm Autonomy",
+    "url": "https://www.eetimes.com/sowing-the-seeds-of-farm-autonomy/",
+    "published": "2026-12-02 00:10",
+    "summary": "Agriculture is a proving ground for autonomous systems. The post Sowing the Seeds of Farm Autonomy appeared first on EE Times.",
+    "source": "EE Times",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "semiconductor"
+    ],
+    "industries": [
+     "auto",
+     "semiconductor"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Nissan autonomous mobility service to run in Tama, Tokyo",
+    "url": "https://www.automotiveworld.com/news/nissan-autonomous-mobility-service-to-run-in-tama-tokyo/",
+    "published": "2026-12-01 14:30",
+    "summary": "The Nissan autonomous mobility service in Tama puts public acceptance ahead of driverless capability, with a safety driver still aboard The post Nissan autonomous mobility service to run in Tama, Tokyo appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "Neolix cleared for Brussels autonomous logistics pilot",
+    "url": "https://www.automotiveworld.com/news/neolix-cleared-for-brussels-autonomous-logistics-pilot/",
+    "published": "2026-12-01 13:25",
+    "summary": "A year-long autonomous logistics pilot gives Neolix the kind of sustained city data that a short demonstration cannot provide The post Neolix cleared for Brussels autonomous logistics pilot appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 9.6
+   },
+   {
+    "title": "小鹏回应机器人出口管制新规，IRON将于2027年下半年开启全球交付",
+    "url": "https://wallstreetcn.com/livenews/3209049",
+    "published": "2026-12-02 09:52",
+    "summary": "小鹏汽车动力总成高级总监顾捷在微博表示，针对商务部、海关总署发布的《对部分腿式机器人相关物项实施出口管制》相关政策，小鹏已对人形机器人IRON完成专项比对分析。顾捷称，IRON现有产品及其关键监管指标符合新规要求，整机出口不受影响。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "auto",
+     "macro",
+     "general"
+    ],
+    "primary": "auto",
+    "impact_hits": 2,
+    "score": 9.4
+   },
+   {
+    "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
+    "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+    "published": "2026-12-02 06:21",
+    "summary": "The Lucid Gravity drove over 623 miles (1,002 km) without stopping to charge, setting a new Guinness World Record for “the longest journey by an electric SUV on a single charge.” more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "mining",
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "BMW begins delivering its new i3, promising ultra-long range and next-gen EV tech",
+    "url": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/",
+    "published": "2026-12-02 02:20",
+    "summary": "The new BMW i3 brings Neue Klasse technology, impressive range, ultra-fast charging, and a tech-loaded cabin. more…",
+    "source": "Electrek",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.8
+   },
+   {
+    "title": "A Major Automotive Supplier Wants You To Forget About Parking And Charging Your EV",
+    "url": "https://insideevs.com/news/817355/mahle-autonomous-park-and-charge-ev/",
+    "published": "2026-12-01 19:23",
+    "summary": "Mahle’s autonomous Park & Charge is now being tested by BMW on a brand-new iX3 SUV.",
+    "source": "InsideEVs",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "auto"
+    ],
+    "primary": "auto",
+    "impact_hits": 0,
+    "score": 8.8
+   }
+  ],
+  "power": [
+   {
+    "title": "FirstEnergy Ohio defends rate hikes ahead of public hearings",
+    "url": "https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985/",
+    "published": "2026-12-01 22:11",
+    "summary": "A PUCO staff report issued Monday recommended steep cuts to the utilities’ requests, including more than $20 million in unattributed miscellaneous general expenses and $394,000 for coffee service.",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power",
+     "macro"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 12.3
+   },
+   {
+    "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
+    "url": "https://www.utilitydive.com/news/duke-energy-indiana-requests-431m-rate-hike-for-coal-plants-grid-upgrades/876004/",
+    "published": "2026-12-01 23:59",
+    "summary": "The utility has yet to sign a large load customer agreement, but its director of rate administration said rapid large load growth is “expected” to raise demand \"substantially.\"",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "mining",
+     "power",
+     "macro"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 12.0
+   },
+   {
+    "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+    "url": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
+    "published": "2026-12-02 02:00",
+    "summary": "PJM’s proposal will slow new generation deployment and customer interconnections across the region, writes John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 8.7
+   },
+   {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "published": "2026-12-02 08:45",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "source": "MarketWatch Top Stories",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "power",
+     "macro"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 7.6
+   },
+   {
+    "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
+    "url": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
+    "published": "2026-12-02 02:30",
+    "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group’s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+    "source": "Utility Dive",
+    "region": "US",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "power"
+    ],
+    "industries": [
+     "power"
+    ],
+    "primary": "power",
+    "impact_hits": 1,
+    "score": 7.5
+   },
+   {
+    "title": "NPL and LR sign agreement to accelerate maritime innovation and assurance",
+    "url": "https://www.hellenicshippingnews.com/npl-and-lr-sign-agreement-to-accelerate-maritime-innovation-and-assurance/",
+    "published": "2026-12-02 06:00",
+    "summary": "NPL, the UK’s National Metrology Institute, and Lloyd’s Register (LR) have signed a Memorandum of Understanding (MoU) to explore joint opportunities that will support the advancement of next-generation complex maritime technologies. The agreement establishes a framework for collaboration across a ra",
+    "source": "Hellenic Shipping News",
+    "region": "GR",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "mining",
+     "power"
+    ],
+    "industries": [
+     "power",
+     "mining"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 5.2
+   },
+   {
+    "title": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺灏股份、西部材料、上海港湾等多股封板，航天环宇、天力复合、星图测控、电科蓝天涨超10%。",
+    "url": "https://wallstreetcn.com/livenews/3209056",
+    "published": "2026-12-02 09:56",
+    "summary": "A股商业航天概念大幅走强，天润科技30cm涨停，航宇微20cm涨停，烽火电子、顺灏股份、西部材料、上海港湾等多股封板，航天环宇、天力复合、星图测控、电科蓝天涨超10%。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "power",
+     "general"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 5.2
+   },
+   {
+    "title": "11月份公募基金调研逾5600次",
+    "url": "https://wallstreetcn.com/livenews/3208983",
+    "published": "2026-12-02 07:33",
+    "summary": "公募排排网数据显示，11月份，共有158家公募机构参与A股公司调研，覆盖28个申万一级行业中的534只个股，合计调研5666次。从行业分布看，11月份共有15个申万一级行业获公募机构调研超百次。其中，电子行业以1224次调研居首，占当月公募机构调研总次数的21.60%，涉及91只个股，调研次数及覆盖个股数量均居各行业首位。机械设备、医药生物行业紧随其后，分别获调研840次、803次，涉及72只、55只个股。电力设备、基础化工、计算机行业获调研次数也均超过200次。（证券日报）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "power",
+     "general"
+    ],
+    "primary": "power",
+    "impact_hits": 0,
+    "score": 5.2
+   }
+  ],
+  "macro": [
+   {
+    "title": "BYD hits two-year high but export growth loses momentum",
+    "url": "https://www.automotiveworld.com/news/byd-hits-two-year-high-but-export-growth-loses-momentum/",
+    "published": "2026-12-02 05:48",
+    "summary": "Exports now account for 40% of BYD's sales, but tariffs, quotas and slowing Chinese export growth will make future growth more difficult. By Stewart Burnett The post BYD hits two-year high but export growth loses momentum appeared first on Automotive World.",
+    "source": "Automotive World",
+    "region": "UK",
+    "lang": "en",
+    "weight": 3,
+    "src_tags": [
+     "auto"
+    ],
+    "industries": [
+     "macro",
+     "auto"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 8.7
+   },
+   {
+    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+    "published": "2026-12-02 09:15",
+    "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "macro"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 7.9
+   },
+   {
+    "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+    "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+    "published": "2026-12-02 05:33",
+    "summary": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
+    "source": "CNBC",
+    "region": "US",
+    "lang": "en",
+    "weight": 2,
+    "src_tags": [
+     "macro"
+    ],
+    "industries": [
+     "macro"
+    ],
+    "primary": "macro",
+    "impact_hits": 2,
+    "score": 7.0
+   },
+   {
+    "title": "中国即将发行或正在发行的国债和政策性金融债",
+    "url": "https://wallstreetcn.com/livenews/3208992",
+    "published": "2026-12-02 08:00",
+    "summary": "中国即将发行或正在发行的国债和政策性金融债",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "macro",
+     "general"
+    ],
+    "primary": "macro",
+    "impact_hits": 1,
+    "score": 6.7
+   }
+  ],
+  "general": [
+   {
+    "title": "埃克森美孚计划明年提高油气产量10% 料创至少50年新高",
+    "url": "https://wallstreetcn.com/livenews/3209000",
+    "published": "2026-12-02 08:10",
+    "summary": "埃克森美孚计划明年将油气产量提高10%，达到至少50年来的最高水平。该公司预计，明年石油和天然气合计日产量将增至约500万桶当量，超过石油输出国组织大多数成员国的产量。这一产量预测的前提是，战争对霍尔木兹海峡造成的扰乱将得到解决。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "超30家券商披露12月金股 药明康德最受青睐",
+    "url": "https://wallstreetcn.com/livenews/3208989",
+    "published": "2026-12-02 07:53",
+    "summary": "近日，超30家券商陆续披露12月金股名单。从行业分布来看，来自电子、医药生物的金股数量较多，机械设备、食品饮料紧随其后。具体到个股，药明康德获9家券商共同推荐，成为12月“人气王”。回顾11月金股表现，根据每市APP数据，最牛金股为山西证券推荐的华丰科技，当月上涨110.5%；中银证券推荐的安集科技、华鑫证券推荐的金丹科技同期则分别上涨55.7%、52%。展望12月，分析师普遍认为，在政策托底之下，市场情绪有所修复，跨年行情有望逐步展开，投资者可积极把握岁末年初的修复窗口。",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   },
+   {
+    "title": "电子布供需紧平衡延续 企业聚力特种高端赛道",
+    "url": "https://wallstreetcn.com/livenews/3208988",
+    "published": "2026-12-02 07:52",
+    "summary": "近期，电子布概念股出现较为明显的反弹，龙头公司本周以来累计涨幅普遍超过10%。对于市场关注的12月份电子布价格走势，电子布头部上市公司告诉记者，12月份价格将延续上涨，涨幅会比较平稳，幅度不会太大。电子布下游需求没有什么变化，供应端还是处于供不应求的状态。记者观察到，近期，不少上市公司积极布局特种电子布产能，从时间轴看，多数上市公司的产能将集中在2027年底达产。（中证报）",
+    "source": "华尔街见闻快讯",
+    "region": "CN",
+    "lang": "zh",
+    "weight": 2,
+    "src_tags": [
+     "general"
+    ],
+    "industries": [
+     "general"
+    ],
+    "primary": "general",
+    "impact_hits": 1,
+    "score": 5.5
+   }
+  ]
+ },
+ "industries": {
+  "semiconductor": "半导体/芯片",
+  "mining": "矿业/金属",
+  "power": "电力/火电/煤炭",
+  "auto": "汽车/新能源车",
+  "macro": "全球宏观/市场",
+  "general": "综合财经"
+ }
+}

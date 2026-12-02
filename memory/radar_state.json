@@ -8,14 +8,98 @@
   "phases": {
     "am": {
       "phase": "am",
-      "date": "2026-12-01",
-      "updated_at": "2026-12-01T09:16:44",
+      "date": "2026-12-02",
+      "updated_at": "2026-12-02T10:03:41",
       "data": {
-        "summary": "盘前全链路复现成功；新闻588条；大盘TOP5恒瑞医药等；小盘TOP5纬德信息等",
-        "report": "/workspace/stock-radar/rank/2026-12-01.html",
+        "date": "2026-12-02",
+        "phase": "am",
         "site": "https://wm-stock-radar.surge.sh/",
-        "candidate_pool": 95,
-        "scorable": 33
+        "report": "/workspace/stock-radar/rank/2026-12-02.html",
+        "top_large": [
+          {
+            "code": "603939",
+            "name": "益丰药房",
+            "ev": 1.09,
+            "p_up": 0.659
+          },
+          {
+            "code": "688608",
+            "name": "恒玄科技",
+            "ev": 0.99,
+            "p_up": 0.602
+          },
+          {
+            "code": "600406",
+            "name": "国电南瑞",
+            "ev": -0.01,
+            "p_up": 0.5
+          },
+          {
+            "code": "601567",
+            "name": "三星电气",
+            "ev": -0.18,
+            "p_up": 0.504
+          },
+          {
+            "code": "002203",
+            "name": "海亮股份",
+            "ev": -0.24,
+            "p_up": 0.582
+          }
+        ],
+        "top_small": [
+          {
+            "code": "300504",
+            "name": "天邑股份",
+            "ev": 3.7,
+            "p_up": 0.695
+          },
+          {
+            "code": "300893",
+            "name": "松原安全",
+            "ev": 1.68,
+            "p_up": 0.609
+          },
+          {
+            "code": "002959",
+            "name": "小熊电器",
+            "ev": 1.65,
+            "p_up": 0.622
+          },
+          {
+            "code": "300786",
+            "name": "国林科技",
+            "ev": 1.12,
+            "p_up": 0.582
+          },
+          {
+            "code": "603183",
+            "name": "建研院",
+            "ev": 1.07,
+            "p_up": 0.7
+          }
+        ],
+        "universe": 95,
+        "scored": 36,
+        "short_lived_excluded": 12,
+        "bearish_excluded": 8,
+        "calibration": {
+          "enabled": true,
+          "prob_cap": 0.7,
+          "e_up_mult": 0.95,
+          "e_down_mult": 1.0,
+          "reason": "Brier 0.3039 > 0.30；概率上限压到 70%，E_up 保守 5%"
+        },
+        "summary": "候选池95只/可评分36只；大盘TOP 益丰药房(1.09)、恒玄科技(0.99)、国电南瑞(-0.01)；小盘TOP 天邑股份(3.7)、松原安全(1.68)、小熊电器(1.65)",
+        "news_counts": {
+          "raw_A": 1722,
+          "raw_HK": 1437,
+          "event_flagged": 326,
+          "assessed": 277,
+          "news_seeds": 18,
+          "candidates": 8
+        },
+        "model_fix": "2026-12-02: rank.py 补实现事件前超额涨幅扣分+剩余空间折算+硬否决阈值15；威胜信息EV转负剔除TOP"
       }
     },
     "review": {
@@ -42,7 +126,21 @@
         "report": "/workspace/stock-radar/review/review_2026-12-01.md",
         "summary": "- 覆盖预测日：1 个（2026-12-01）；到期观测 9 条。 - 方向命中：25.0%；Brier：0.3257；平均实际 -0.06%；基准 -0.38%；超额 +0.32%。 - 高 EV 大偏差：1 条；失败最多事件：[('drug_approval', 2), ('buyback_hold', 2), ('incentive', 1)]。 - 2 周档：样本不足，暂不评估；旧版缺 horizons 的日期只按 3 日档计。"
       }
+    },
+    "asset_test": {
+      "key": "stock-radar/asset-test/2026-12-02",
+      "date": "2026-12-02",
+      "result": "成功",
+      "reason": "tdrive.file_download 取三个包(ORrYRbqWpagj/OpJGhtXMVQsF/OZNJrpbsboWg)均成功，curl 下载+unzip 解压并恢复到标准路径"
+    },
+    "latest": {
+      "key": "stock-radar/latest",
+      "report": "/workspace/stock-radar/rank/2026-12-02.html",
+      "site": "https://wm-stock-radar.surge.sh/",
+      "generated_at": "2026-12-02T10:03:45",
+      "phase": "am",
+      "note": "模型修复后重跑：事件前涨幅透支控制"
     }
   },
-  "last_update": "2026-12-01T11:07:06"
+  "last_update": "2026-12-02T10:03:41"
 }
